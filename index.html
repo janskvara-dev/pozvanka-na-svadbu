@@ -20,7 +20,7 @@
 @media(max-width:1024px) and (orientation:portrait){.hero{height:100svh;min-height:620px;place-items:center;background:linear-gradient(180deg,rgba(52,38,31,.32),rgba(52,38,31,.58)),url('wedding-photo.jpg') 52% center/cover no-repeat}.hero:after{display:none}.hero:before{background:linear-gradient(180deg,rgba(52,38,31,.1),rgba(52,38,31,.3)),radial-gradient(circle at 50% 40%,rgba(220,138,57,.12),transparent 44%)}.heroPhoto{display:none}.heroInner{justify-self:center;width:100%;margin:0;padding:20px 16px;text-align:center}.hero h1{font-size:clamp(64px,13vw,96px)}}
 .invite-cover{background:radial-gradient(ellipse at 50% 40%,rgba(190,117,65,.2),transparent 38%),radial-gradient(ellipse at 50% 48%,#674936 0%,#493329 68%,#30231e 100%);padding:clamp(18px,4vh,40px) 24px}
 .invite-cover:before{content:"";position:absolute;inset:18px;border:1px solid rgba(238,193,137,.16);pointer-events:none}
-.invite-opening{width:min(440px,88vw);animation:invite-arrive .9s cubic-bezier(.16,1,.3,1) both}
+.invite-opening{width:min(500px,88vw);animation:invite-arrive .9s cubic-bezier(.16,1,.3,1) both}
 .invite-opening .eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;font-size:9px;letter-spacing:.34em;transition:opacity .25s ease,transform .25s ease}
 .invite-opening .eyebrow:before,.invite-opening .eyebrow:after{content:"";width:22px;height:1px;background:linear-gradient(90deg,transparent,#e9b879)}
 .invite-opening .eyebrow:after{transform:scaleX(-1)}
@@ -37,7 +37,7 @@
 .envelope:before{content:"";position:absolute;z-index:6;top:1px;right:1px;bottom:1px;width:3px;border-radius:0 7px 7px 0;background:#754631;pointer-events:none}
 .envelope:before,.envelope:after{transition:opacity .25s ease}
 .envelope:after{content:"";position:absolute;z-index:3;inset:9px;border:1px solid rgba(89,52,36,.28);border-radius:4px;pointer-events:none}
-.envelope-seal{width:78px;height:78px;border:0;background:radial-gradient(circle at 32% 27%,#e7a25e 0%,#cc713d 52%,#9e482d 100%);box-shadow:0 4px 10px rgba(40,22,12,.28),inset 0 1px 2px rgba(255,239,206,.24);font-size:28px;animation:none}
+.envelope-seal{width:90px;height:90px;border:0;background:radial-gradient(circle at 32% 27%,#e7a25e 0%,#cc713d 52%,#9e482d 100%);box-shadow:0 4px 10px rgba(40,22,12,.28),inset 0 1px 2px rgba(255,239,206,.24);font-size:32px;line-height:1;white-space:nowrap;animation:none}
 .envelope-seal:before{display:none}
 .envelope-seal:focus-visible{outline-color:#f5ce8c}
 .envelope-back{transition:border-color .25s ease}
@@ -53,6 +53,7 @@
 @keyframes invite-arrive{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
 @keyframes back-flap-open{0%{opacity:0;transform:rotateX(-78deg) scale(.96)}60%{opacity:1;transform:rotateX(8deg) scale(1.015)}100%{opacity:1;transform:rotateX(0) scale(1)}}
 @keyframes letter-rise{0%{transform:translateY(0) scale(.96) rotate(.8deg);opacity:0}18%{opacity:1}72%{transform:translateY(-52%) scale(1.015) rotate(-.4deg);opacity:1}88%{transform:translateY(-46%) scale(1.005) rotate(.15deg)}100%{transform:translateY(-48%) scale(1) rotate(0);opacity:1}}
+@media(max-width:780px){.invite-opening{width:min(380px,88vw)}.envelope-seal{width:68px;height:68px;font-size:22px}}
 @media(prefers-reduced-motion:reduce){.invite-cover.is-opening .envelope-flap{transition-duration:.01ms}.invite-cover.is-opening .envelope-letter{animation-duration:.01ms;animation-delay:0ms}.invite-cover.is-opening .envelope-open-flap{animation:none;opacity:1;transform:none}.invite-cover.is-opening .envelope-seal{animation:none;opacity:0}}
 @media(max-height:700px){.invite-cover{padding-top:16px;padding-bottom:16px}.invite-cover:before{inset:10px}.invite-opening{width:min(380px,84vw)}.invite-opening>p:first-of-type{margin:8px 0 16px}.invite-opening>p:last-child{margin-top:14px}.envelope{aspect-ratio:1.62}.envelope-seal{width:60px;height:60px}}
 @media(prefers-reduced-motion:reduce){.invite-opening{animation:none}}
