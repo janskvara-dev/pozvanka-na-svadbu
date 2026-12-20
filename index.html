@@ -2,6 +2,22 @@
 <html lang="sk"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Júlia a Ján · 22. október 2027</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiM0ZTM0MjgiLz48cGF0aCBmaWxsPSIjZjhlZmUxIiBkPSJNMTIgMTRIMzNWMTZRMjcgMTYgMjcgMjBWMzdDMjcgNTMgNyA1MyA3IDQzQzcgMzggMTQgMzggMTQgNDNRMTQgNDggMTggNDZRMjEgNDUgMjEgMzdWMjBRMjEgMTYgMTIgMTZaTTM0IDE0SDU2VjE2UTUwIDE2IDUwIDIwVjM3QzUwIDU3IDI5IDU3IDI5IDQ2QzI5IDQxIDM2IDQxIDM2IDQ2UTM2IDUxIDQwIDQ5UTQ0IDQ4IDQ0IDM3VjIwUTQ0IDE2IDM0IDE2WiIvPjwvc3ZnPg==">
+<link rel="preconnect" href="https://formsubmit.co" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:url" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/">
+<meta property="og:title" content="Júlia a Ján · 22. októbra 2027">
+<meta property="og:description" content="Berieme sa! Budeme radi, keď pri tom budete s nami.">
+<meta property="og:image" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/julia-jan.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Júlia a Ján pri západe slnka">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Júlia a Ján · 22. októbra 2027">
+<meta name="twitter:description" content="Berieme sa! Budeme radi, keď pri tom budete s nami.">
+<meta name="twitter:image" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/julia-jan.jpg">
 <meta name="theme-color" content="#F8EFE1">
 <meta name="robots" content="noindex,nofollow">
 <style>
@@ -487,6 +503,23 @@ footer{padding-bottom:30px}
 @media(max-width:550px){nav{gap:2vw;flex-wrap:wrap;padding:10px 4px}nav .pill{font-size:10px;padding:8px}nav .langs button{width:30px}nav a{font-size:9px}}
 @media(max-width:355px){nav{letter-spacing:0;gap:4px}nav .pill{letter-spacing:0;padding:6px}}
 @media(max-height:620px){.front>.langs{top:5px;right:6px}.front>.langs button{width:34px;height:26px}#cover .front{--full:min(94vw,86vh)}}
+
+footer{padding:48px 16px 21px}
+footer .count{margin:22px 0 28px}
+footer .count b{font-size:clamp(32px,5vw,66px)}
+footer h2{font-size:clamp(35px,4vw,60px)}
+footer button{margin-top:20px}
+footer .credit{margin:27px auto 0;gap:8px;min-height:44px}
+footer .credit .js-signature{transform:scale(.7);margin:-7px!important}
+footer .credit-copy{gap:1px}
+footer .credit-copy small{font-size:10px}
+footer .credit-copy strong{font-size:14px}
+#notice{position:fixed;z-index:20;bottom:max(15px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(410px,92vw);display:flex;align-items:center;text-align:left;background:#fff9f0;color:var(--ink);border:var(--fine);box-shadow:0 6px 32px #27120633;border-radius:16px;padding:7px 6px 7px 18px;font:14px/1.45 Manrope,Arial,sans-serif}
+#notice button{min-height:42px}
+#noticeText{flex:1}
+#dismiss{font-size:22px;width:40px}
+#details{font-weight:bold;text-decoration:underline;margin-left:10px}
+#notice[hidden]{display:none}
 </style></head>
 <body>
 <dialog id="cover" aria-label="Svadobné oznámenie">
@@ -587,24 +620,25 @@ footer{padding-bottom:30px}
 <dialog id="preview" class="pop" aria-label="Náhľad pozvánky"><button class="close" aria-label="Zavrieť">×</button><img alt="Pozvánka"><a class="line" download="Pozvanka.png">Stiahnuť pozvánku</a></dialog>
 <dialog class="pop" id="answer" aria-labelledby="heading"><button class="close" aria-label="Zavrieť">×</button>
 <div class="tag">Júlia a Ján</div><h3 id="heading">Vaša odpoveď</h3>
-<form id="rsvp" method="post" action="https://formsubmit.co/skv.soma@gmail.com"><div class="trap" aria-hidden="true"><input name="_honey" tabindex="-1" autocomplete="off"></div>
+<form id="rsvp" method="post" action="https://formsubmit.co/ajax/skv.soma@gmail.com"><div class="trap" aria-hidden="true"><input name="_honey" tabindex="-1" autocomplete="off"></div>
 <label>Meno a priezvisko<input name="guest" autocomplete="name" required pattern=".*\S.*" maxlength="100"></label>
 <div class="choices"><label><input type="radio" name="attend" value="yes" checked>Teším sa, prídem</label><label><input type="radio" name="attend" value="no">Žiaľ, neprídem</label></div>
 <label id="people">Počet osôb vrátane vás<input name="total" type="number" min="1" value="1" required></label>
 <label><span id="note">Poznámka pre nás</span> (nepovinné)<textarea rows="2" name="message" maxlength="600"></textarea></label>
 <p style="font-size:13px">Odpoveď pošleme cez FormSubmit e-mailom Júlii aj Jánovi. Citlivé údaje nám, prosím, oznámte osobne.</p>
 <button type="submit" class="pill" id="submitReply">Odoslať odpoveď →</button>
-<p id="progress" role="status" style="text-align:center"></p></form><button type="button" class="line" id="unlock" hidden>Zastaviť čakanie</button>
+<p id="progress" role="status" style="text-align:center"></p></form>
 <div id="result" hidden><p id="msg" role="status" tabindex="-1"></p>
 <p id="reply"></p>
 <a id="mail" class="pill" hidden>Otvoriť e-mail</a>
 <button id="edit" class="line">Upraviť odpoveď</button>
 </div>
 </dialog>
+<div id="notice" hidden><span id="noticeText" role="status"></span><button id="details" hidden>Detail</button><button id="dismiss" aria-label="Zavrieť">×</button></div>
 <script>
 const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
 
-const vocab={"Zastaviť čakanie":"Stop waiting","Júlia a Ján · 22. október 2027": "Júlia & Ján · 22 October 2027", "Svadobné oznámenie": "Wedding invitation", "Júlia a Ján": "Júlia & Ján", "Svadobné oznámenie Júlie Platkovej a Jána Škvaru, 22. októbra 2027 o 14:00 v Plavnici": "Júlia Platková and Ján Škvara, 22 October 2027 at 2:00 pm in Plavnica, Slovakia", "Otvoriť pozvánku": "Open invitation", "Pokračovať": "Continue", "Berieme sa": "We’re getting married", "22. októbra 2027": "22 October 2027", "Piatok · 14:00 · Plavnica": "Friday · 2:00 pm · Plavnica", "Júlia a Ján pri západe slnka": "Júlia and Ján at sunset", "Náš príbeh": "Our story", "Pozvánka": "Invitation", "Program": "Schedule", "Potvrdiť účasť": "RSVP", "Júlia a Ján pri mori": "Júlia and Ján by the sea", "Zásnubný prsteň": "Engagement ring", "„Náhoda to nebola, Boh nás priviedol k sebe a začal písať náš príbeh.“": "“It was no coincidence. God brought us together and began writing our story.”", "Teraz si povieme áno. Budeme radi, keď pri tom budete s nami.": "We’d love to have you by our side as we say “I do.”", "Piatok · 22. októbra 2027": "Friday · 22 October 2027", "Náš svadobný deň": "Our wedding day", "14:00 · Plavnica": "2:00 pm · Plavnica, Slovakia", "Obrad": "Ceremony", "Rímskokatolícky kostol": "Roman Catholic Church of", "Sedembolestnej Panny Márie": "Our Lady of Sorrows", "Mapa obradu ↗": "Ceremony map ↗", "16:30 · Rytro, Poľsko": "4:30 pm · Rytro, Poland", "Hostina": "Reception", "Mapa hostiny ↗": "Reception map ↗", "＋ Pridať do kalendára": "＋ Add to calendar", "Vstupná hala Willa Poprad v Rytre so schodiskom a žltými kreslami": "The lobby at Willa Poprad in Rytro", "Pozvanie k svadobnému stolu": "Wedding reception", "Budete pri tom?": "Will you join us?", "Dajte nám, prosím, vedieť do": "Please let us know by", "22. septembra 2027": "22 September 2027", ", či sa k nám pridáte.": " if you can join us.", "Odpovedať na pozvanie →": "RSVP →", "Naša pozvánka": "Our invitation", "Zväčšiť pozvánku": "Enlarge invitation", "Svadobné oznámenie Júlie a Jána na výšku": "Júlia and Ján’s wedding invitation", "Stiahnuť pozvánku": "Download invitation", "Kým si povieme áno": "Until we say “I do”", "Dní": "Days", "Hodín": "Hours", "Minút": "Minutes", "Sekúnd": "Seconds", "Tešíme sa na vás.": "We can’t wait to see you.", "Otvoriť obálku znova ↑": "Open the envelope again ↑", "Pozvánku vytvoril Ing. Ján Škvara – otvoriť digitálnu vizitku v novej karte": "Invitation by Ing. Ján Škvara – open digital business card in a new tab", "Pozvánku vytvoril": "Invitation by", "Zavrieť": "Close", "Svadobný obrad": "Wedding ceremony", "22. októbra 2027 · 14:00 – 15:00": "22 October 2027 · 2:00–3:00 pm", "Kostol Sedembolestnej Panny Márie": "Church of Our Lady of Sorrows", "Plavnica": "Plavnica, Slovakia", "Apple Kalendár": "Apple Calendar", "Google Kalendár": "Google Calendar", "Otvorte pozvánku v Safari. V náhľade udalosti klepnite na Pridať a potvrďte uloženie.": "Open the invitation in Safari. Tap Add in the event preview and confirm.", "Náhľad pozvánky": "Invitation preview", "Vaša odpoveď": "Your RSVP", "Meno a priezvisko": "Full name", "Teším sa, prídem": "I’ll be there", "Žiaľ, neprídem": "I can’t make it", "Počet osôb vrátane vás": "Number of guests, including you", "Poznámka pre nás": "A note for us", "(nepovinné)": "(optional)", "Odpoveď pošleme cez FormSubmit e-mailom Júlii aj Jánovi. Citlivé údaje nám, prosím, oznámte osobne.": "FormSubmit will email your reply to Júlia and Ján. Please share sensitive details with us in person.", "Odoslať odpoveď →": "Send RSVP →", "Otvoriť e-mail": "Open email", "Upraviť odpoveď": "Edit reply", "Dôvod alebo odkaz pre nás": "Reason or message", "Pripraviť e-mail →": "Prepare email →", "Po otvorení zo súboru sa pripraví e-mail pre Júliu aj Jána. Odošlite ho v e-mailovej aplikácii.": "This offline invitation prepares an email to Júlia and Ján. Send it from your email app.", "Odpoveď je pripravená. Odoslanie dokončite v e-mailovej aplikácii.": "Your reply is ready. Send it from your email app.", "Ak obrázok nevidíte v galérii, podržte prst na pozvánke a vyberte uloženie obrázka.": "If you can’t find the image in your gallery, press and hold the invitation and select Save Image.", "Stiahnuť PNG do súborov": "Save PNG to Files", "V ponuke vyberte Uložiť obrázok, Fotky alebo Galériu.": "Choose Save Image, Photos or Gallery from the menu.", "Svadba 22. 10. 2027 – ": "Wedding, 22 October 2027 – ", "účasť": "attending", "neúčasť": "unable to attend", "Prídem. Počet osôb: ": "I’ll be there. Number of guests: ", "Žiaľ, na svadbu neprídem.": "Unfortunately, I can’t attend.", "Jazyk": "Language"};
+const vocab={"Júlia a Ján · 22. október 2027": "Júlia & Ján · 22 October 2027", "Svadobné oznámenie": "Wedding invitation", "Júlia a Ján": "Júlia & Ján", "Svadobné oznámenie Júlie Platkovej a Jána Škvaru, 22. októbra 2027 o 14:00 v Plavnici": "Júlia Platková and Ján Škvara, 22 October 2027 at 2:00 pm in Plavnica, Slovakia", "Otvoriť pozvánku": "Open invitation", "Pokračovať": "Continue", "Berieme sa": "We’re getting married", "22. októbra 2027": "22 October 2027", "Piatok · 14:00 · Plavnica": "Friday · 2:00 pm · Plavnica", "Júlia a Ján pri západe slnka": "Júlia and Ján at sunset", "Náš príbeh": "Our story", "Pozvánka": "Invitation", "Program": "Schedule", "Potvrdiť účasť": "RSVP", "Júlia a Ján pri mori": "Júlia and Ján by the sea", "Zásnubný prsteň": "Engagement ring", "„Náhoda to nebola, Boh nás priviedol k sebe a začal písať náš príbeh.“": "“It was no coincidence. God brought us together and began writing our story.”", "Teraz si povieme áno. Budeme radi, keď pri tom budete s nami.": "We’d love to have you by our side as we say “I do.”", "Piatok · 22. októbra 2027": "Friday · 22 October 2027", "Náš svadobný deň": "Our wedding day", "14:00 · Plavnica": "2:00 pm · Plavnica, Slovakia", "Obrad": "Ceremony", "Rímskokatolícky kostol": "Roman Catholic Church of", "Sedembolestnej Panny Márie": "Our Lady of Sorrows", "Mapa obradu ↗": "Ceremony map ↗", "16:30 · Rytro, Poľsko": "4:30 pm · Rytro, Poland", "Hostina": "Reception", "Mapa hostiny ↗": "Reception map ↗", "＋ Pridať do kalendára": "＋ Add to calendar", "Vstupná hala Willa Poprad v Rytre so schodiskom a žltými kreslami": "The lobby at Willa Poprad in Rytro", "Pozvanie k svadobnému stolu": "Wedding reception", "Budete pri tom?": "Will you join us?", "Dajte nám, prosím, vedieť do": "Please let us know by", "22. septembra 2027": "22 September 2027", ", či sa k nám pridáte.": " if you can join us.", "Odpovedať na pozvanie →": "RSVP →", "Naša pozvánka": "Our invitation", "Zväčšiť pozvánku": "Enlarge invitation", "Svadobné oznámenie Júlie a Jána na výšku": "Júlia and Ján’s wedding invitation", "Stiahnuť pozvánku": "Download invitation", "Kým si povieme áno": "Until we say “I do”", "Dní": "Days", "Hodín": "Hours", "Minút": "Minutes", "Sekúnd": "Seconds", "Tešíme sa na vás.": "We can’t wait to see you.", "Otvoriť obálku znova ↑": "Open the envelope again ↑", "Pozvánku vytvoril Ing. Ján Škvara – otvoriť digitálnu vizitku v novej karte": "Invitation by Ing. Ján Škvara – open digital business card in a new tab", "Pozvánku vytvoril": "Invitation by", "Zavrieť": "Close", "Svadobný obrad": "Wedding ceremony", "22. októbra 2027 · 14:00 – 15:00": "22 October 2027 · 2:00–3:00 pm", "Kostol Sedembolestnej Panny Márie": "Church of Our Lady of Sorrows", "Plavnica": "Plavnica, Slovakia", "Apple Kalendár": "Apple Calendar", "Google Kalendár": "Google Calendar", "Otvorte pozvánku v Safari. V náhľade udalosti klepnite na Pridať a potvrďte uloženie.": "Open the invitation in Safari. Tap Add in the event preview and confirm.", "Náhľad pozvánky": "Invitation preview", "Vaša odpoveď": "Your RSVP", "Meno a priezvisko": "Full name", "Teším sa, prídem": "I’ll be there", "Žiaľ, neprídem": "I can’t make it", "Počet osôb vrátane vás": "Number of guests, including you", "Poznámka pre nás": "A note for us", "(nepovinné)": "(optional)", "Odpoveď pošleme cez FormSubmit e-mailom Júlii aj Jánovi. Citlivé údaje nám, prosím, oznámte osobne.": "FormSubmit will email your reply to Júlia and Ján. Please share sensitive details with us in person.", "Odoslať odpoveď →": "Send RSVP →", "Otvoriť e-mail": "Open email", "Upraviť odpoveď": "Edit reply", "Dôvod alebo odkaz pre nás": "Reason or message", "Pripraviť e-mail →": "Prepare email →", "Po otvorení zo súboru sa pripraví e-mail pre Júliu aj Jána. Odošlite ho v e-mailovej aplikácii.": "This offline invitation prepares an email to Júlia and Ján. Send it from your email app.", "Odpoveď je pripravená. Odoslanie dokončite v e-mailovej aplikácii.": "Your reply is ready. Send it from your email app.", "Ak obrázok nevidíte v galérii, podržte prst na pozvánke a vyberte uloženie obrázka.": "If you can’t find the image in your gallery, press and hold the invitation and select Save Image.", "Stiahnuť PNG do súborov": "Save PNG to Files", "V ponuke vyberte Uložiť obrázok, Fotky alebo Galériu.": "Choose Save Image, Photos or Gallery from the menu.", "Svadba 22. 10. 2027 – ": "Wedding, 22 October 2027 – ", "účasť": "attending", "neúčasť": "unable to attend", "Prídem. Počet osôb: ": "I’ll be there. Number of guests: ", "Žiaľ, na svadbu neprídem.": "Unfortunately, I can’t attend.", "Jazyk": "Language"};
 let lang=new URLSearchParams(location.search).get('lang');
 if(!['sk','en'].includes(lang)){lang='sk';try{if(localStorage.getItem('jj-lang')==='en')lang='en'}catch{}}
 const t=k=>lang==='en'?(vocab[k]??k):k;
@@ -647,8 +681,8 @@ cover.oncancel=e=>{e.preventDefault();if(cover.classList.contains('opened'))fini
 $('#again').onclick=start;
 $('#download').href=$('#announcement').src;
 
-const receipt=new URLSearchParams(location.search).get('rsvp');
-if(!location.hash&&!receipt)start();else document.body.classList.add('live');
+
+if(!location.hash)start();else document.body.classList.add('live');
 if('IntersectionObserver' in window){
  const obs=new IntersectionObserver(items=>items.forEach(x=>{if(x.isIntersecting){x.target.classList.add('seen');obs.unobserve(x.target)}}),{threshold:.05});
  all('.show').forEach(el=>obs.observe(el));document.body.classList.add('js')
@@ -732,7 +766,7 @@ for(const link of [$('#download'),preview.querySelector('a')]){
  });
 }
 const form=$('#rsvp'),fields=form.elements,reply=$('#reply'),result=$('#result'),msg=$('#msg');
-all('[data-rsvp]').forEach(b=>b.onclick=()=>$('#answer').showModal());
+all('[data-rsvp]').forEach(b=>b.onclick=()=>{notice.hidden=true;answer.showModal()});
 function update(){
  const no=fields.attend.value==='no';
  $('#people').hidden=fields.total.disabled=no;
@@ -743,7 +777,25 @@ const primary='skv.soma@gmail.com',copyTo='juliaplatkova02@gmail.com';
 const submitReply=$('#submitReply'),mail=$('#mail'),progress=$('#progress');
 const onlinePage=['http:','https:'].includes(location.protocol);
 let state="ready",last=null,watchdog;
-const receiptKey='jj-return-v13';
+const notice=$('#notice'),answer=$('#answer');
+const pickText=(sk,en)=>lang==='en'?en:sk;
+function statusText(){
+ if(state==='busy')return pickText('Odosielame odpoveď na pozadí. Pozvánku môžete ďalej prezerať.','Sending your reply in the background. You can keep browsing.');
+ if(state==='ok')return last.yes?pickText('Ďakujeme za odpoveď! Tešíme sa na vás.','Thank you! We can’t wait to see you.'):pickText('Ďakujeme, že ste nám dali vedieť. Budete nám chýbať.','Thank you for letting us know. We’ll miss you.');
+ if(state==='unknown')return pickText('Potvrdenie neprišlo. Odpoveď už mohla doraziť.','No confirmation received. Your reply may have arrived.');
+ return pickText('Odpoveď sa nepodarilo odoslať.','Your reply could not be sent.');
+}
+function notifyGuest(){
+ clearTimeout(watchdog);
+ notice.hidden=false;
+ $('#noticeText').textContent=statusText();
+ $('#details').hidden=!['unknown','error'].includes(state);
+ $('#details').textContent=pickText('Detail','Details');
+ if(state==='ok'||state==='busy')watchdog=setTimeout(()=>notice.hidden=true,5500);
+}
+$('#dismiss').onclick=()=>notice.hidden=true;
+$('#details').onclick=()=>{notice.hidden=true;answer.showModal()};
+
 function applyLanguage(){
  document.documentElement.lang=lang;document.title=t(pageTitle);setters.forEach(f=>f());
 
@@ -768,20 +820,19 @@ all('[data-lang]').forEach(btn=>btn.onclick=()=>{
 
 function renderReply(){
  const english=lang==='en',pick=(sk,en)=>english?en:sk;
- const busy=state==='busy',ok=state==='ok',done=ok||state==='error'||state==='local';
- form.hidden=done;result.hidden=!done;mail.hidden=ok;reply.hidden=ok;
+ const busy=state==='busy',ok=state==='ok',done=state!=='ready';
+ if(!notice.hidden)notifyGuest();
+ form.hidden=done;result.hidden=!done;mail.hidden=ok||busy;reply.hidden=ok||busy;
  form.setAttribute('aria-busy',String(busy));
  for(const field of Array.from(fields))field.disabled=busy;
  if(!busy)update();
  submitReply.textContent=busy?pick('Odosielam…','Sending…'):t(onlinePage?'Odoslať odpoveď →':'Pripraviť e-mail →');
- progress.textContent=busy?pick('Odosielame odpoveď. Ak sa zobrazí overenie, dokončite ho, prosím.','Sending your reply. Please complete any verification that appears.'):'';
+ progress.textContent='';
  if(!done)return;
- $('#edit').textContent=t(ok?'Zavrieť':'Upraviť odpoveď');
- if(ok){
-  msg.textContent=last.yes?pick('Ďakujeme za odpoveď! Tešíme sa na vás.','Thank you! We can’t wait to see you.'):pick('Ďakujeme, že ste nám dali vedieť. Budete nám chýbať.','Thank you for letting us know. We’ll miss you.');
-  return;
- }
- msg.textContent=state==='local'?t('Odpoveď je pripravená. Odoslanie dokončite v e-mailovej aplikácii.'):pick('Odoslanie sa nepodarilo potvrdiť. Vaša odpoveď je pripravená. Otvorte e-mail a odošlite ju priamo nám.','We couldn’t confirm submission. Your reply is ready. Open your email app and send it directly to us.');
+ $('#edit').textContent=t(ok||busy?'Zavrieť':'Upraviť odpoveď');
+ msg.textContent=state==='local'?t('Odpoveď je pripravená. Odoslanie dokončite v e-mailovej aplikácii.'):statusText();
+ if(ok||busy)return;
+ if(state==='unknown')msg.textContent+=pickText(' Pred ďalším odoslaním si to, prosím, overte s nami.',' Please check with us before sending again.');
  const body=[last.name,last.yes?t('Prídem. Počet osôb: ')+last.n:t('Žiaľ, na svadbu neprídem.'),last.note].filter(Boolean).join('\r\n');
  reply.textContent=body;
  mail.href='mailto:'+primary+'?cc='+copyTo+'&subject='+encodeURIComponent(last.subject)+'&body='+encodeURIComponent(body);
@@ -803,62 +854,30 @@ form.onsubmit=e=>{
  if(yes)payload['Osôb']=String(n);
  if(note)payload[yes?'Odkaz':'Poznámka']=note;
 
- const destination=new URL(location.href);
- destination.search='';destination.hash='ucast';
- destination.searchParams.set('lang',lang);
- try{
-  const id=Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-');
-  sessionStorage.setItem(receiptKey,JSON.stringify({id,yes,time:Date.now()}));
-  destination.searchParams.set('rsvp',id);
-  payload._next=destination.href;
- }catch{} // Without session storage use FormSubmit's own confirmation page.
- const post=document.createElement('form');
- post.method='post';post.action=form.action;post.hidden=true;
- for(const [key,value] of Object.entries(payload)){
-  const input=document.createElement('input');
-  input.type='hidden';input.name=key;input.value=value;
-  post.appendChild(input);
- }
- document.body.appendChild(post);
- state='busy';renderReply();
- try{
-  post.submit();
-  watchdog=setTimeout(()=>{
-   if(state!=='busy')return;
-   progress.textContent=lang==='en'?'Still waiting for FormSubmit. Please do not send your reply twice.':'Stále čakáme na FormSubmit. Odpoveď zatiaľ neposielajte znova.';
-   $('#unlock').hidden=false;
-  },15000);
- }catch{showResult('error')}
- finally{setTimeout(()=>post.remove(),1000)}
+ if(navigator.onLine===false){showResult('error');return}
+ state='busy';
+ const send=async()=>{
+  const controller=new AbortController();
+  const limit=setTimeout(()=>controller.abort(),90000);
+  try{
+   const r=await fetch(form.action,{method:'POST',headers:{Accept:'application/json'},body:new URLSearchParams(payload),keepalive:true,signal:controller.signal});
+   const data=await r.json();
+   if(r.ok&&(data.success===true||data.success==='true'))return 'ok';
+   if(data.success===false||data.success==='false')return 'error';
+   return 'unknown';
+  }finally{clearTimeout(limit)}
+ };
+ const finish=next=>{
+  showResult(next);
+  if(!answer.open)notifyGuest();
+ };
+ send().then(finish,()=>finish('unknown'));
+ answer.close();renderReply();notifyGuest();
 };
-function unlockForm(){
- clearTimeout(watchdog);$('#unlock').hidden=true;
- state='ready';renderReply();
-}
-$('#unlock').onclick=()=>{window.stop();unlockForm()};
-window.addEventListener('pageshow',e=>{
- if(e.persisted&&state==='busy')unlockForm()
-});
 $('#edit').onclick=()=>{
- if(state==='ok'){$('#answer').close();return}
- unlockForm();fields.guest.focus()
+ if(state==='busy'||state==='ok'){answer.close();return}
+ notice.hidden=true;state='ready';renderReply();fields.guest.focus()
 };
-$('#answer').addEventListener('close',()=>{
- if(state==='ok'){form.reset();last=null;unlockForm()}
-});
-if(onlinePage&&receipt){
- const clean=new URL(location.href);
- clean.searchParams.delete('rsvp');
- history.replaceState(null,'',clean.href);
- try{
-  const saved=JSON.parse(sessionStorage.getItem(receiptKey));
-  if(saved&&saved.id===receipt&&Date.now()-saved.time<3600000){
-   sessionStorage.removeItem(receiptKey);
-   last={yes:saved.yes};showResult('ok');
-   $('#answer').showModal();msg.focus();
-  }
- }catch{}
-}
 function tick(){
  const left=Math.ceil((Date.parse('2027-10-22T14:00:00+02:00')-Date.now())/1000);
  if(left<=0){$('.count').hidden=true;$('#until').textContent=t('22. októbra 2027');$('footer h2').textContent=t('Júlia a Ján');return}
