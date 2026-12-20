@@ -467,8 +467,6 @@ footer{padding-bottom:30px}
 .save-note button{display:block;margin:10px auto;text-decoration:underline;text-underline-offset:4px;padding:5px}
 #calendarOptions{display:grid;gap:12px;margin:20px auto}
 #calendarOptions a:last-child{border:1px solid var(--ink);color:var(--ink);background:transparent}
-#calendarDialog .line{display:flex;width:fit-content;margin:6px auto}
-#calendarNote:not(:empty){margin:18px auto 0}
 </style></head>
 <body>
 <dialog id="cover" aria-label="Svadobné oznámenie">
@@ -565,9 +563,6 @@ footer{padding-bottom:30px}
 <a class="pill" id="googleEvent" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Svadobn%C3%BD+obrad+J%C3%BAlie+a+J%C3%A1na&amp;dates=20271022T120000Z%2F20271022T130000Z&amp;ctz=Europe%2FBratislava&amp;location=Kostol+Sedembolestnej+Panny+M%C3%A1rie%2C+Plavnica&amp;details=Hostina+o+16%3A30+%E2%80%93+Willa+Poprad%2C+Rytro%2C+Po%C4%BEsko" target="_blank" rel="noopener noreferrer">Google Kalendár</a>
 </div>
 <p id="appleTip" hidden>Otvorte pozvánku v Safari. V náhľade udalosti klepnite na Pridať a potvrďte uloženie.</p>
-<button type="button" class="line" id="sendEvent" hidden>Zdieľať súbor .ics</button>
-<a class="line" id="getEvent" download="Julia-a-Jan.ics">Stiahnuť súbor .ics</a>
-<p id="calendarNote" role="status"></p>
 </dialog>
 <dialog id="preview" class="pop" aria-label="Náhľad pozvánky"><button class="close" aria-label="Zavrieť">×</button><img alt="Pozvánka"><a class="line" download="Pozvanka.png">Stiahnuť pozvánku</a></dialog>
 <dialog class="pop" id="answer" aria-labelledby="heading"><button class="close" aria-label="Zavrieť">×</button>
@@ -621,26 +616,15 @@ if('IntersectionObserver' in window){
  all('.show').forEach(el=>obs.observe(el));document.body.classList.add('js')
 }
 all('.pop').forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.onclick=e=>{if(e.target===d&&e.clientX<d.getBoundingClientRect().left||e.target===d&&e.clientX>d.getBoundingClientRect().right)d.close()}})
-const calendarDialog=$('#calendarDialog'),appleEvent=$('#appleEvent'),sendEvent=$('#sendEvent'),calendarNote=$('#calendarNote');
+const calendarDialog=$('#calendarDialog'),appleEvent=$('#appleEvent');
 const calendarText="BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Julia a Jan//Svadba//SK\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nBEGIN:VEVENT\r\nUID:jan-julia-22102027@example.local\r\nSEQUENCE:3\r\nDTSTAMP:20261220T165000Z\r\nDTSTART:20271022T120000Z\r\nDTEND:20271022T130000Z\r\nSUMMARY:Svadobný obrad Júlie a Jána\r\nLOCATION:Kostol Sedembolestnej Panny Márie\\, Plavnica\r\nDESCRIPTION:Hostina o 16:30 – Willa Poprad\\, Rytro\\, Poľsko\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n";
 const calendarBlob=new Blob([calendarText],{type:'text/calendar;charset=utf-8'});
 const calendarURL=URL.createObjectURL(calendarBlob);
 const isApple=/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
 appleEvent.href=calendarURL;
-$('#getEvent').href=calendarURL;
 if(!isApple)$('#calendarOptions').prepend($('#googleEvent'));
 $('#appleTip').hidden=!isApple;
-$('#calendarBtn').onclick=()=>{calendarNote.textContent='';calendarDialog.showModal()};
-const backupTip='Ak sa náhľad neotvorí, pošlite si súbor .ics ako prílohu a otvorte ju v aplikácii Mail na iPhone.';
-appleEvent.onclick=()=>{calendarNote.textContent=backupTip};
-try{
- const eventFile=new File([calendarText],'Julia-a-Jan.ics',{type:'text/calendar'});
- const data={files:[eventFile]};
- if(navigator.share&&navigator.canShare&&navigator.canShare(data)){
-  sendEvent.hidden=false;
-  sendEvent.onclick=async()=>{try{await navigator.share(data)}catch(err){if(err.name!=='AbortError')calendarNote.textContent=backupTip}};
- }
-}catch{}
+$('#calendarBtn').onclick=()=>calendarDialog.showModal();
 const preview=$('#preview');
 all('[data-img]').forEach(b=>b.onclick=()=>{
  const src=$('#announcement').src;
