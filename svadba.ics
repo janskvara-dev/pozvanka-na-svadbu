@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Julia a Jan//Svadba//SK
+BEGIN:VEVENT
+UID:jan-julia-22102027@example.local
+SEQUENCE:1
+DTSTAMP:20261220T160000Z
+DTSTART:20271022T120000Z
+SUMMARY:Svadba Júlie a Jána
+LOCATION:Kostol Sedembolestnej Panny Márie\, Plavnica
+DESCRIPTION:Hostina o 16:30 – Willa Poprad\, Rytro\, Poľsko
+END:VEVENT
+END:VCALENDAR

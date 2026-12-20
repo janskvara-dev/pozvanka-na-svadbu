@@ -1,101 +1,629 @@
 <!doctype html>
-<html lang="sk">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ján & Júlia</title>
+<html lang="sk"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Júlia a Ján · 22. október 2027</title>
+<meta name="theme-color" content="#F8EFE1">
+<meta name="robots" content="noindex,nofollow">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&display=swap');
-:root{--milk:#f7f1e9;--sand:#ded0c1;--taupe:#b77a52;--brown:#744631;--ink:#34261f;--autumn:#c66a2b;--amber:#dc8a39}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--milk);color:var(--ink);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}.serif{font-family:'Bodoni Moda',Georgia,serif}
-.invite-cover{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow-y:auto;padding:24px;background:radial-gradient(ellipse at 50% 38%,#805336 0%,#553b2d 48%,#34261f 100%);color:#fff8ef;text-align:center;transition:opacity .65s ease,visibility 0s linear .9s}.invite-cover.is-open{opacity:0;visibility:hidden;pointer-events:none}.invite-opening{position:relative;width:min(420px,84vw)}.invite-opening .eyebrow{color:#f0b06d}.invite-opening p{margin:12px 0 28px;color:#f7f1e9;font:italic 18px 'Bodoni Moda',Georgia,serif}.envelope{position:relative;width:100%;aspect-ratio:1.55;perspective:900px;filter:drop-shadow(0 28px 42px #21150f70)}.envelope-back{position:absolute;inset:0;border:1px solid #e6b57766;border-radius:5px;background:linear-gradient(145deg,#a7673e,#754631 75%)}.envelope-letter{position:absolute;z-index:1;left:9%;bottom:8%;width:82%;height:78%;display:grid;align-content:center;gap:8px;background:linear-gradient(135deg,#fffaf2,#f0e2d2);color:#744631;border-radius:3px;box-shadow:0 5px 16px #281a1640;transition:transform .75s cubic-bezier(.16,1,.3,1),opacity .65s ease}.envelope-letter span:first-child{font:500 clamp(24px,7vw,34px) 'Bodoni Moda',Georgia,serif}.envelope-letter span:last-child{font-size:10px;letter-spacing:.24em;text-transform:uppercase}.envelope-flap{position:absolute;z-index:3;inset:0 0 auto;height:62%;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(145deg,#c88345,#8a5033);transform-origin:top;transition:transform .65s ease;filter:drop-shadow(0 3px 4px #34261f30)}.envelope-front{position:absolute;z-index:2;inset:auto 0 0;height:78%;clip-path:polygon(0 0,50% 65%,100% 0,100% 100%,0 100%);border-radius:0 0 5px 5px;background:linear-gradient(145deg,#9a5d39,#744631)}.envelope-seal{position:absolute;z-index:4;left:50%;top:54%;width:70px;height:70px;display:grid;place-items:center;border:1px solid #f3c27b;background:radial-gradient(circle at 35% 30%,#e39652,#a94f2f 70%);border-radius:50%;box-shadow:0 5px 16px #34261f66;color:#fff4df;font:italic 22px 'Bodoni Moda',Georgia,serif;transform:translate(-50%,-50%);cursor:pointer;transition:transform .35s ease,opacity .25s ease}.envelope-back{z-index:0}.envelope-letter{left:10%;width:80%;height:84%;z-index:1}.envelope-fold-left,.envelope-fold-right{position:absolute;z-index:2;inset:0 auto 0 0;width:52%;clip-path:polygon(0 0,100% 50%,0 100%);background:linear-gradient(145deg,#a7673e,#8a5033)}.envelope-fold-right{inset:0 0 0 auto;clip-path:polygon(100% 0,0 50%,100% 100%);background:linear-gradient(215deg,#a7673e,#805035)}.envelope-front{z-index:3;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);background:linear-gradient(145deg,#9a5d39,#744631)}.envelope-flap{z-index:4;height:60%;transform-origin:50% 0;backface-visibility:hidden;transition:transform 1s cubic-bezier(.65,0,.35,1)}.envelope-seal{z-index:5;animation:seal-glow 2.6s ease-in-out infinite}.envelope-seal:hover{transform:translate(-50%,-50%) scale(1.08)}.invite-cover.is-opening .envelope-flap{transform:rotateX(-178deg)}.invite-cover.is-opening .envelope-letter{animation:letter-rise 1.7s cubic-bezier(.16,1,.3,1) .42s both}.invite-cover.is-opening .envelope-seal{animation:seal-release .45s ease-in forwards;pointer-events:none}.envelope-seal:focus-visible{outline:3px solid #fff8ef;outline-offset:5px}.invite-cover.is-open .invite-opening{transform:translateY(-12px);transition:transform .65s ease}@keyframes letter-rise{0%{transform:translateY(0) scale(.98);opacity:1}100%{transform:translateY(-84%) scale(1.02);opacity:1}}@keyframes seal-release{to{transform:translate(-50%,-65%) scale(.6) rotate(-14deg);opacity:0}}@keyframes seal-glow{50%{box-shadow:0 5px 16px #34261f66,0 0 0 9px rgba(243,194,123,.12)}}.hero{height:100svh;min-height:620px;display:grid;place-items:center;position:relative;overflow:hidden;background:#34261f}
-.hero:after{display:none}.hero:before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(135deg,rgba(52,38,31,.18),rgba(52,38,31,.34)),radial-gradient(circle at 74% 28%,rgba(220,138,57,.2),transparent 32%);animation:breathe 9s ease-in-out infinite alternate}.heroPhoto{display:block;position:absolute;inset:0;overflow:hidden;background:url('wedding-photo.jpg') center 46%/cover no-repeat;z-index:1}.heroPhoto:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(52,38,31,.24),rgba(52,38,31,.34)),linear-gradient(135deg,rgba(220,138,57,.18),transparent 55%)}.grain{position:absolute;inset:0;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}.heroInner{text-align:left;justify-self:start;width:min(48%,650px);margin-left:7%;color:#fff8ef;text-shadow:0 2px 20px rgba(23,16,12,.45);z-index:3;animation:rise 1.3s cubic-bezier(.16,1,.3,1)}.eyebrow{font-size:10px;letter-spacing:.45em;text-transform:uppercase;color:#f0b06d;font-weight:500}.hero h1{letter-spacing:-.055em;font:500 clamp(72px,14vw,190px)/.72 'Bodoni Moda',serif;margin:28px 0;color:#fff8ef;text-shadow:0 4px 28px rgba(23,16,12,.4)}.hero h1 i{display:block;font-weight:400;color:#f1ddc6;font-size:.4em;margin:22px}.meta{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#fff8ef;font-weight:500}.down{position:absolute;bottom:28px;z-index:3;color:#fff;font-size:20px;animation:float 2s infinite}
-.story{min-height:92vh;padding:90px 7%;display:grid;grid-template-columns:.8fr 1.2fr;gap:8vw;align-items:center}.kicker{color:var(--taupe);font-size:10px;letter-spacing:.4em;text-transform:uppercase}.story h2{font:500 clamp(48px,7vw,100px)/.92 'Bodoni Moda',serif;margin:18px 0 26px}.story p{color:#806c5e;max-width:410px;line-height:1.9;font-size:13px}.collage{height:600px;position:relative}.ph{position:absolute;overflow:hidden;border:1px solid rgba(255,255,255,.55);border-radius:3px;box-shadow:0 30px 80px #5b40352b;transition:.7s cubic-bezier(.16,1,.3,1)}.ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.96) contrast(1.025);transition:1s}.ph:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(155deg,rgba(255,245,229,.13),transparent 42%,rgba(75,43,26,.14))}.a img{object-position:52% center}.b img{object-position:50% 42%}.ph:hover{transform:translateY(-10px) rotate(0)!important}.ph:hover img{transform:scale(1.055)}.a{width:61%;height:480px;left:0;top:0;transform:rotate(-3deg)}.b{width:48%;height:360px;right:0;bottom:0;transform:rotate(4deg)}.seal{border:1px solid rgba(198,106,43,.35);position:absolute;left:48%;top:43%;z-index:4;width:88px;height:88px;border-radius:50%;display:grid;place-items:center;background:#efe2d5;color:var(--brown);font:italic 22px 'Bodoni Moda';box-shadow:0 18px 40px #4d35242b;animation:float 3s ease-in-out infinite}
-.info{padding:90px 8%;background:linear-gradient(135deg,#754733 0%,#8b5033 55%,#a85e2e 100%);color:#fff;position:relative;overflow:hidden}.info:before{content:'22.10';position:absolute;right:-20px;top:-80px;font:500 240px 'Bodoni Moda';color:#ffffff08}.info h2{font:500 clamp(48px,7vw,100px)/.9 'Bodoni Moda';margin:0 0 55px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1px solid #ffffff30}.card{padding:34px 28px;border-right:1px solid #ffffff30}.card:last-child{border:0}.card small{color:#f0b06d;letter-spacing:.25em}.card h3{font:500 34px 'Bodoni Moda';margin:22px 0 10px}.card p{opacity:.65;font-size:12px;line-height:1.8}.card button,.card .map-link{background:none;border:0;border-bottom:1px solid #e98b3d;color:#fff;padding:0 0 7px;margin-top:12px;letter-spacing:.16em;font-size:9px;cursor:pointer}.card .map-link{text-decoration:none;display:inline-block}
-.final{height:82svh;min-height:570px;background:linear-gradient(135deg,#9a7259,#52392d);color:#fff;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden}.final:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 25%,#e1c2a055,transparent 30%),linear-gradient(#0000,#2b191666);animation:breathe 8s ease-in-out infinite alternate}.finalWrap{z-index:2;width:min(720px,88%)}.final h2{font:italic 500 clamp(58px,9vw,120px)/.9 'Bodoni Moda';margin:18px 0 36px}.countdown{display:grid;grid-template-columns:repeat(4,1fr);background:#ffffff12;border:1px solid #ffffff44;backdrop-filter:blur(14px)}.unit{padding:20px 5px;border-right:1px solid #ffffff2f}.unit:last-child{border:0}.unit b{display:block;font:500 34px 'Bodoni Moda'}.unit span{font-size:8px;letter-spacing:.2em;text-transform:uppercase}.cta{margin-top:32px;padding:16px 30px;border:0;background:linear-gradient(135deg,#f4e6d6,#df9a58);color:#533c30;font-size:10px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:.3s}.cta:hover{transform:translateY(-4px);background:#c66a2b;color:#fff}.action-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.action-row a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}.download-hint{min-height:1.2em;margin:14px auto 0;font-size:10px;letter-spacing:.04em;opacity:.78}.calendar-btn{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}.calendar-btn:hover{border-color:#df9a58;background:#c66a2b}.reveal{opacity:0;transform:translateY(70px) scale(.97);filter:blur(12px);transition:1.15s cubic-bezier(.16,1,.3,1)}.reveal.on{opacity:1;transform:none;filter:none}.heroInner{will-change:transform}.hero h1 span{animation:letterFloat 6s ease-in-out infinite}.hero h1 span:nth-child(3){animation-delay:-2s}@keyframes letterFloat{50%{transform:translateY(-7px)}}
-.modal{position:fixed;inset:0;display:grid;place-items:center;overflow-y:auto;padding:16px;background:#281a16cc;backdrop-filter:blur(14px);z-index:20;opacity:0;visibility:hidden;transition:.35s}.modal.on{opacity:1;visibility:visible}.box{position:relative;width:min(480px,100%);max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;background:#f7f1e9;padding:clamp(24px,6vw,48px);color:var(--ink);box-shadow:0 24px 80px #1c100c66;transform:scale(.94) translateY(18px);transition:.4s}.modal.on .box{transform:none}.box h3{font:500 clamp(34px,8vw,42px)/1.05 'Bodoni Moda';margin:0 0 22px;padding-right:28px}.box form{min-width:0}.box input:not([type="radio"]){display:block;width:100%;min-width:0;max-width:100%;padding:14px;border:1px solid #d5c5b7;border-radius:3px;background:#fffaf4;margin:10px 0;font:inherit;font-size:16px;color:var(--ink)}.choice-group{min-width:0;border:0;padding:0;margin:20px 0 14px}.choice-group legend{margin-bottom:10px;color:#806c5e;font-size:12px;letter-spacing:.08em}.choice-options{display:grid;gap:8px}.choice-group label{display:flex;align-items:center;gap:10px;min-height:44px;padding:10px 12px;border:1px solid #d5c5b7;border-radius:3px;background:#fffaf4;font-size:13px;cursor:pointer}.choice-group input[type="radio"]{width:18px;height:18px;flex:0 0 auto;margin:0;accent-color:var(--brown)}.choice-group.people .choice-options{grid-template-columns:repeat(4,minmax(0,1fr))}.choice-group.people label{justify-content:center;padding:8px}.box .cta{width:100%;margin-top:18px;background:var(--brown);color:#fff}.x{position:absolute;top:16px;right:16px;display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:50%;background:#eadfd4;color:var(--ink);font:inherit;font-size:22px;cursor:pointer}
-@keyframes rise{0%{opacity:0;transform:translateY(55px) scale(.96);filter:blur(14px)}100%{opacity:1;transform:none;filter:none}}@keyframes breathe{to{transform:scale(1.05)}}@keyframes float{50%{transform:translateY(-9px)}}
-@media(max-width:780px){.invite-cover{padding:20px}.invite-opening{width:min(380px,88vw)}.envelope-seal{width:64px;height:64px}.story{grid-template-columns:1fr;padding:70px 7%}.collage{height:470px}.a img{object-position:52% center}.b img{object-position:50% 42%}.a{height:370px}.b{height:280px}.grid{grid-template-columns:1fr}.card{border-right:0;border-bottom:1px solid #ffffff2a;padding-left:0}.info{padding:75px 7%}.info .grid{gap:12px;border-top:0}.info .card,.info .card:last-child{display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:16px;align-items:start;padding:22px 18px;border:1px solid #ffffff30;background:#ffffff08}.info .card small{grid-column:1;grid-row:1 / span 3;padding-top:5px}.info .card h3{grid-column:2;grid-row:1;margin:0 0 8px;font-size:30px}.info .card p{grid-column:2;grid-row:2;margin:0}.info .card button,.info .card .map-link{grid-column:2;grid-row:3;justify-self:start;margin-top:14px}.hero h1{font-size:74px}}
-@media(prefers-reduced-motion:reduce){.invite-cover,.envelope-flap,.envelope-letter,.envelope-seal{transition-duration:.01ms!important}.invite-cover.is-opening .envelope-letter,.invite-cover.is-opening .envelope-fold-left,.invite-cover.is-opening .envelope-fold-right{animation-duration:.01ms;animation-delay:0ms}}
-@media(min-aspect-ratio:3/2){.hero{background-position:center,center 8%}}
-@media(max-width:1024px) and (orientation:portrait){.hero{height:100svh;min-height:620px;place-items:center;background:linear-gradient(180deg,rgba(52,38,31,.32),rgba(52,38,31,.58)),url('wedding-photo.jpg') 52% center/cover no-repeat}.hero:after{display:none}.hero:before{background:linear-gradient(180deg,rgba(52,38,31,.1),rgba(52,38,31,.3)),radial-gradient(circle at 50% 40%,rgba(220,138,57,.12),transparent 44%)}.heroPhoto{display:none}.heroInner{justify-self:center;width:100%;margin:0;padding:20px 16px;text-align:center}.hero h1{font-size:clamp(64px,13vw,96px)}}
-.invite-cover{background:radial-gradient(ellipse at 50% 40%,rgba(190,117,65,.2),transparent 38%),radial-gradient(ellipse at 50% 48%,#674936 0%,#493329 68%,#30231e 100%);padding:clamp(18px,4vh,40px) 24px}
-.invite-cover:before{content:"";position:absolute;inset:18px;border:1px solid rgba(238,193,137,.16);pointer-events:none}
-.invite-opening{width:min(500px,88vw);animation:invite-arrive .9s cubic-bezier(.16,1,.3,1) both}
-.invite-opening .eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;font-size:9px;letter-spacing:.34em;transition:opacity .25s ease,transform .25s ease}
-.invite-opening .eyebrow:before,.invite-opening .eyebrow:after{content:"";width:22px;height:1px;background:linear-gradient(90deg,transparent,#e9b879)}
-.invite-opening .eyebrow:after{transform:scaleX(-1)}
-.invite-opening>p:first-of-type{margin:14px 0 25px;font-size:19px;transition:opacity .25s ease,transform .25s ease}
-.invite-opening>p:last-child{max-width:290px;max-height:4em;margin:23px auto 0;overflow:hidden;font:400 12px/1.8 Manrope,Arial,sans-serif;letter-spacing:.035em;color:rgba(255,248,239,.8);transition:max-height .4s ease,margin .4s ease,opacity .25s ease,transform .25s ease}
-.invite-opening>p:last-child:before{content:"";display:block;width:34px;height:1px;margin:0 auto 13px;background:#d89a5c}
-.envelope{aspect-ratio:1.52;filter:drop-shadow(0 22px 32px rgba(20,12,8,.38))}
-.envelope-back{border:1px solid #754631;border-radius:8px;background:radial-gradient(ellipse at 42% 0%,#98603f 0%,#805039 52%,#744631 100%);box-shadow:inset 0 1px rgba(255,241,220,.16),inset 0 -12px 28px rgba(49,27,17,.14)}
-.envelope-open-flap{position:absolute;z-index:2;left:1px;right:1px;bottom:calc(100% - 1px);height:62%;clip-path:polygon(0 100%,50% 0,100% 100%);background:linear-gradient(145deg,#b87945,#895235 68%,#70432f);filter:drop-shadow(0 8px 10px rgba(28,16,10,.22));opacity:0;transform:rotateX(-78deg) scale(.96);transform-origin:50% 100%;backface-visibility:hidden;pointer-events:none}
-.envelope-letter{left:7%;width:86%;height:86%;bottom:6%;z-index:3;border:1px solid #fff9f0;border-radius:4px;background:linear-gradient(135deg,#fffdf8,#f1e4d5);box-shadow:0 10px 24px rgba(39,23,14,.2);align-content:start;padding-top:12px;opacity:0}
-.envelope-fold-left,.envelope-fold-right{display:none}
-.envelope-front{inset:1px;z-index:4;clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%);border-radius:7px;background:linear-gradient(145deg,#a66a45,#895339 58%,#754631);box-shadow:none;height:auto}
-.envelope-flap{height:66%;clip-path:polygon(0 0,100% 0,50% 100%);background:linear-gradient(145deg,#d08d50 0%,#bd7740 54%,#9a5c37 100%);filter:none}
-.envelope:before{content:"";position:absolute;z-index:6;top:1px;right:1px;bottom:1px;width:3px;border-radius:0 7px 7px 0;background:#754631;pointer-events:none}
-.envelope:before,.envelope:after{transition:opacity .25s ease}
-.envelope:after{content:"";position:absolute;z-index:3;inset:9px;border:1px solid rgba(89,52,36,.28);border-radius:4px;pointer-events:none}
-.envelope-seal{width:90px;height:90px;border:0;background:radial-gradient(circle at 32% 27%,#e7a25e 0%,#cc713d 52%,#9e482d 100%);box-shadow:0 4px 10px rgba(40,22,12,.28),inset 0 1px 2px rgba(255,239,206,.24);font-size:32px;line-height:1;white-space:nowrap;animation:none}
-.envelope-seal:before{display:none}
-.envelope-seal:focus-visible{outline-color:#f5ce8c}
-.envelope-back{transition:border-color .25s ease}
-.invite-cover.is-opening .envelope:before,.invite-cover.is-opening .envelope:after{opacity:0}
-.invite-cover.is-opening .invite-opening>.eyebrow{opacity:0;transform:translateY(-8px)}
-.invite-cover.is-opening .invite-opening>p:first-of-type{opacity:0;transform:translateY(-8px)}
-.invite-cover.is-opening .envelope-back{border-color:transparent;background:linear-gradient(145deg,#71472f,#603b2c 78%)}
-.invite-cover.is-opening .envelope-flap{transform:rotateX(-178deg);opacity:0;transition:transform 1.25s cubic-bezier(.65,0,.35,1),opacity .4s ease .45s}
-.invite-cover.is-opening .envelope-open-flap{animation:back-flap-open 1.05s cubic-bezier(.16,1,.3,1) .18s both}
-.invite-cover.is-opening .envelope-letter{animation:letter-rise 2s cubic-bezier(.22,1,.36,1) .62s both}
-.invite-cover.is-opening .envelope-seal{animation:seal-release .65s ease-in .18s forwards;pointer-events:none}
-.invite-cover.is-open .invite-opening{transform:translateY(-8px)}
-@keyframes invite-arrive{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
-@keyframes back-flap-open{0%{opacity:0;transform:rotateX(-78deg) scale(.96)}60%{opacity:1;transform:rotateX(8deg) scale(1.015)}100%{opacity:1;transform:rotateX(0) scale(1)}}
-@keyframes letter-rise{0%{transform:translateY(0) scale(.96) rotate(.8deg);opacity:0}18%{opacity:1}72%{transform:translateY(-52%) scale(1.015) rotate(-.4deg);opacity:1}88%{transform:translateY(-46%) scale(1.005) rotate(.15deg)}100%{transform:translateY(-48%) scale(1) rotate(0);opacity:1}}
-@media(max-width:780px){.invite-opening{width:min(380px,88vw)}.envelope-seal{width:68px;height:68px;font-size:22px}}
-@media(prefers-reduced-motion:reduce){.invite-cover.is-opening .envelope-flap{transition-duration:.01ms}.invite-cover.is-opening .envelope-letter{animation-duration:.01ms;animation-delay:0ms}.invite-cover.is-opening .envelope-open-flap{animation:none;opacity:1;transform:none}.invite-cover.is-opening .envelope-seal{animation:none;opacity:0}}
-@media(max-height:700px){.invite-cover{padding-top:16px;padding-bottom:16px}.invite-cover:before{inset:10px}.invite-opening{width:min(380px,84vw)}.invite-opening>p:first-of-type{margin:8px 0 16px}.invite-opening>p:last-child{margin-top:14px}.envelope{aspect-ratio:1.62}.envelope-seal{width:60px;height:60px}}
-@media(prefers-reduced-motion:reduce){.invite-opening{animation:none}}
-@media(min-width:781px){.invite-opening{width:min(800px,88vw)}.envelope-seal{width:132px;height:132px;font-size:44px}.envelope-letter span:first-child{font-size:42px}.envelope-letter span:last-child{font-size:13px}}
-@media(min-width:781px){.invite-cover.is-opening .invite-opening{animation:none;transition:transform .65s ease;transform:translateY(150px)}.invite-cover.is-opening .invite-opening>p:last-child{opacity:0;transform:translateY(8px);max-height:0;margin-top:0}.invite-cover.is-open .invite-opening{transform:translateY(-8px)}}
-@media(min-width:781px) and (max-height:900px){.invite-cover.is-opening .invite-opening{transform:translateY(130px)}}
-@media(min-width:781px) and (max-height:800px){.invite-opening{width:min(620px,84vw)}.envelope-seal{width:104px;height:104px;font-size:36px}.envelope-letter span:first-child{font-size:36px}.envelope-letter span:last-child{font-size:11px}.invite-cover.is-opening .invite-opening{transform:translateY(125px)}}
-@media(min-width:781px) and (max-height:600px){.invite-opening{width:min(520px,84vw)}.envelope-seal{width:100px;height:100px;font-size:34px}.envelope-letter span:first-child{font-size:34px}.envelope-letter span:last-child{font-size:11px}.invite-cover.is-opening .invite-opening{transform:translateY(70px)}}
-</style>
-</head>
+@font-face{font-family:CG;src:url('CormorantGaramond_400Regular.ttf')}
+@font-face{font-family:CG;src:url('CormorantGaramond_400Regular_Italic.ttf');font-style:italic}
+:root{--ink:#4E3428;--paper:#F8EFE1;--sand:#DCC7A8;--fine:1px solid #97765564;--curve:cubic-bezier(.22,.72,.24,1)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,blockquote{margin:0;font-weight:400}
+body{background:var(--paper);color:var(--ink);font:16px/1.65 Arial,sans-serif;text-align:center}
+html{scroll-behavior:smooth}
+html:has(dialog[open]){overflow:hidden}
+button,a,input,textarea,select{font:inherit;color:inherit}
+button,a{cursor:pointer;text-decoration:none;touch-action:manipulation}
+button{border:0;background:none;padding:0}
+:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+img{display:block;width:100%}
+h1,h2,h3,blockquote,.serif{font-family:CG,Georgia,serif;line-height:1.04;letter-spacing:-.037em}
+h2{font-size:clamp(44px,5.6vw,88px)}
+.tag,.pill,.line,nav{font:normal 11px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.21em}
+.pill,.line{display:inline-flex;align-items:center;justify-content:center;gap:14px;letter-spacing:.14em;transition:.3s}
+.pill{background:var(--ink);color:var(--paper);border-radius:50px;padding:16px 27px;min-height:50px}
+.pill:hover{transform:translateY(-3px);box-shadow:0 7px 20px #371a1529}
+.line{border-bottom:1px solid;padding:9px 0}
+.line:hover{letter-spacing:.19em}
+dialog{color:inherit;border:0;padding:0;background:var(--paper);max-width:100%;max-height:100%}
+dialog::backdrop{background:#25190999;backdrop-filter:blur(6px)}
+#cover{margin:auto;inset:0;width:100%;height:100%;overflow:hidden;outline:none;background:linear-gradient(#fff9ee38,#fff9ee35),url('linen.webp') center/cover}
+.front{--w:min(87vw,65vh,680px);--full:min(92vw,103vh,1030px);position:absolute;inset:0;isolation:isolate}
+.front header{position:absolute;bottom:calc(45% + var(--w)*.406);width:100%;transition:opacity .32s,transform .52s}
+.front .tag{font-size:clamp(10px,1.4vh,13px);letter-spacing:.31em;display:block}
+.front h2{width:min(80vw,61vh,640px);margin:1vh auto .4vh}
+.env{position:absolute;width:var(--w);height:calc(var(--w)*.69);left:50%;top:55%;transform:translate(-50%,-50%);animation:appearEnv .9s var(--curve)}
+@keyframes appearEnv{from{opacity:0;transform:translate(-50%,-45%)}}
+.shell{position:absolute;inset:0;pointer-events:none}
+.lining,.flap,.face,.inside,.pocket,.sides,#open{position:absolute;inset:0;border-radius:4px}
+.lining{background:linear-gradient(180deg,#ead8bf,#c2a684 85%);box-shadow:0 2px 3px #37170038,0 13px 22px -8px #502d1166,0 36px 64px -22px #502d1159}
+.sides{z-index:3;background:linear-gradient(120deg,#f7eddb,#e9d7bb 48%,#fff5e4);clip-path:polygon(0 0,50% 49%,100% 0,100% 100%,0 100%)}
+.pocket{z-index:4;filter:drop-shadow(0 -2px 3px #6b4c302b)}
+.pocket:before,.face:before,.inside:before{content:"";position:absolute;inset:0;border-radius:4px}
+.pocket:before{background:linear-gradient(23deg,#f2e3cc,#fff8eb 50%,#ddc6a9);clip-path:polygon(0 100%,47% 45%,50% 44%,53% 45%,100% 100%)}
+.flap{z-index:5;transform-origin:center top;filter:drop-shadow(0 5px 5px #5a392d42)}
+.face:before,.inside:before{clip-path:polygon(0 0,100% 0,53% 58%,51% 59.4%,49% 59.4%,47% 58%);background:linear-gradient(155deg,#fffcf4 4%,#f2e4cd 55%,#e0caac)}
+.inside{visibility:hidden}
+.inside:before{background:linear-gradient(to bottom,#dfc9ac,#fff7e8 65%)}
+.lining:after,.sides:after,.pocket:after,.face:after,.inside:after{content:"";position:absolute;inset:0;background:url('grain.svg');opacity:.13;mix-blend-mode:multiply;clip-path:inherit}
+.pocket:after{clip-path:polygon(0 100%,47% 45%,50% 44%,53% 45%,100% 100%)}
+.face:after,.inside:after{clip-path:polygon(0 0,100% 0,53% 58%,51% 59.4%,49% 59.4%,47% 58%)}
+.seal{width:18.6%;position:absolute;left:40.7%;top:42%;z-index:6;filter:drop-shadow(0 4px 3px #36160663);transition:transform .35s,opacity .28s}
+#open{overflow:visible;background:transparent;appearance:none;width:100%;height:100%;z-index:7;outline:none;-webkit-tap-highlight-color:transparent}
+#open span{position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 4vh);white-space:nowrap;display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:10px 0}
+#open span:before,#open span:after{content:"";height:1px;width:28px;background:currentColor;opacity:.5}
+#open:focus-visible span{border-bottom:1px solid}
+@media(hover:hover){.env:hover .seal{transform:scale(1.055) rotate(-4deg)}}
+.letter{visibility:hidden;position:absolute;z-index:2;width:90%;height:auto;left:5%;top:4%;box-shadow:0 4px 14px #452a1230}
+.continue{position:absolute;top:calc(47% + var(--full)*.355 + 3vh);width:100%;animation:appear .5s var(--curve)}
+.opening header,.opened header{opacity:0;transform:translateY(-15px)}
+.env .seal{pointer-events:none}.opening .seal{opacity:0;transform:scale(.85)}
+
+.opening .face{animation:hideFace .01s .575s steps(1) forwards}
+.opening .inside{animation:showFace .01s .575s steps(1) forwards}
+@keyframes hideFace{to{visibility:hidden}}
+@keyframes showFace{to{visibility:visible}}
+@keyframes unfold{0%{transform:scaleY(1)}49.9%{transform:scaleY(.001);z-index:5}50%{transform:scaleY(-.001);z-index:1}100%{transform:scaleY(-1);z-index:1}}
+.opening .shell{display:contents}
+.opening .lining,.opening .flap,.opening .sides,.opening .pocket{animation:slideOut 2.45s var(--curve) forwards}
+.opening .flap{animation:slideOut 2.45s var(--curve) forwards,unfold .86s .15s ease-in-out forwards}
+@keyframes slideOut{0%{translate:0 0}40%{translate:0 17%}76%{translate:0 72%;opacity:1}100%{translate:0 160%;opacity:0}}
+.opening .letter{visibility:hidden;animation:drawCard 2.45s var(--curve) forwards}
+@keyframes drawCard{
+ 0%{visibility:hidden;transform:translateY(0)}20%{visibility:hidden}21%,100%{visibility:visible}
+ 40%{transform:translateY(18.9%)}
+ 76%{transform:translateY(-40%);width:90%;left:5%;top:4%;z-index:2}
+ 77%{z-index:8}
+ 100%{transform:translate(-50%,-50%);left:50%;top:calc(50% - 8vh);width:var(--full);z-index:8}
+}
+.opened .shell{display:none}
+.opened .letter{visibility:visible;transform:translate(-50%,-50%);left:50%;top:calc(50% - 8vh);width:var(--full);box-shadow:0 14px 45px #4e34282b}
+@media(max-aspect-ratio:3/4){
+ #cover{background-position:30% center}
+ .front{background:linear-gradient(90deg,transparent,#f8efe177 18% 82%,transparent);--w:min(90vw,61vh);--full:min(95vw,100vh)}
+ .front header{bottom:calc(45% + var(--w)*.41)}
+ .front h2{width:min(89vw,57vh);margin:2.5vh auto 1vh}
+}
+@media(max-height:520px){.front{--w:min(80vw,57vh);--full:min(90vw,88vh)}.front h2{width:47vh;margin:0 auto}.front .tag,#open span{font-size:9px}#open span{top:101%}.continue .pill{min-height:32px;padding:8px 18px}}
+@keyframes appear{from{opacity:0;transform:translateY(25px)}}
+.hero{min-height:100svh;display:grid;grid-template-columns:52% 48%;position:relative;background:radial-gradient(ellipse at 2% 5%,#dcc7a86b,transparent 55%)}
+.heroText{align-self:center;padding:100px 4% 110px}
+.hero h1{margin:38px auto;max-width:780px}
+.hero h1 i{display:block;font-size:.55em;margin:.1em auto}
+.date{font-size:clamp(28px,3vw,54px);margin-bottom:18px}
+.photo{position:relative;overflow:hidden}
+.photo img{height:100%;position:absolute;object-fit:cover;object-position:55% 58%}
+.live .photo img{animation:zoom 9s ease-out both}
+@keyframes zoom{from{transform:scale(1.09)}}
+.live .heroText{animation:appear 1s var(--curve)}
+.next{position:absolute;bottom:32px;left:26%;transform:translateX(-50%);white-space:nowrap;display:flex;align-items:center;gap:12px}
+.next span{font-size:20px;animation:down 2s infinite}
+@keyframes down{50%{transform:translateY(5px)}}
+nav{display:flex;justify-content:center;align-items:center;gap:5vw;padding:16px 10px;background:var(--paper);border-bottom:var(--fine);position:sticky;top:0;z-index:3;letter-spacing:.12em}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav .pill{min-height:40px;padding:10px 19px}
+section{scroll-margin:74px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center;margin:auto;max-width:1500px;padding:10vw 9vw}
+.stack{position:relative;padding:0 18% 12% 0}
+.stack img:first-child{border-radius:50% 50% 0 0}
+.stack img+img{position:absolute;right:0;bottom:0;width:44%;border:7px solid var(--paper);transform:rotate(6deg);box-shadow:0 7px 19px #48280e22}
+blockquote{font-size:clamp(34px,4vw,70px);font-style:italic;line-height:1.13;margin:28px 0}
+.story p{max-width:390px;margin:auto}
+.plan{padding:95px 5%;background:var(--ink);color:var(--paper)}
+.plan h2,.rsvp h2,.files h2{margin:18px 0 40px}
+.plan .tag,.count .tag{color:var(--sand)}
+.schedule{max-width:1020px;margin:0 auto 48px;display:grid;grid-template-columns:1fr 1fr}
+.schedule article{padding:22px}
+.schedule article+article{border-left:1px solid #dcc7a866}
+h3{font-size:clamp(34px,3.8vw,60px);margin:15px 0}
+.schedule p{margin:18px auto;color:#f8efe1d9}
+.plan .pill{background:var(--paper);color:var(--ink)}
+.rsvp{display:grid;grid-template-columns:44% 56%;align-items:stretch}
+.rsvp>div{padding:100px 7%}
+.rsvp h2{margin-bottom:20px}
+.rsvp p{max-width:380px;margin:0 auto 30px}
+.rsvp .photo{min-height:min(53vw,820px)}
+.rsvp .photo img{object-position:center 55%;animation:none}
+.rsvp>div{align-self:center}
+.files{background:#efe1cd;padding:85px 5%}
+.prints{width:min(100%,430px,45rem);margin:auto}
+.prints button{box-shadow:0 12px 32px #4e342825;transition:transform .4s;width:100%;display:block}
+.prints button:hover{transform:translateY(-4px)}
+.prints a{margin-top:32px}
+footer{padding:85px 20px;color:var(--paper);background:linear-gradient(#301e17a1,#241912c9),url('wedding-photo.jpg') center 53%/cover}
+.count{display:flex;justify-content:center;gap:4vw;margin:35px 0 50px}
+.count b{font-size:clamp(36px,6vw,88px);font-weight:400;display:block;min-width:1.3em}
+footer h2{font-style:italic}
+footer button{margin-top:38px}
+.js .show{opacity:0;transform:translateY(32px);transition:opacity .85s,transform .85s var(--curve)}
+.js .seen{opacity:1;transform:none}
+.pop{width:min(475px,94vw);max-height:92svh;padding:45px 30px 32px;border-radius:12px}
+.pop[open]{animation:appear .38s var(--curve)}
+.close{position:absolute;top:8px;right:9px;font-size:26px;width:42px;height:42px;border-radius:50%;background:var(--paper);z-index:2}
+#preview{width:fit-content;padding:0}
+#preview img{max-height:80svh;object-fit:contain}
+form{text-align:left;font-size:14px}
+input,select,textarea{width:100%;margin:5px 0 15px;border:var(--fine);border-radius:8px;background:#fffbf5;padding:11px;font-size:16px}
+textarea{resize:vertical}
+form .pill,.pop .pill{width:100%}
+.choices{display:flex;gap:8px;margin:6px 0 16px}
+.choices label{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;border:var(--fine);border-radius:8px;padding:12px 4px}
+.choices input{width:auto;margin:0;accent-color:var(--ink)}
+.choices label:has(:checked){background:#dcc7a873;border-color:var(--ink)}
+.pop p{font-size:14px;margin-bottom:16px}
+#reply{white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;background:#fff9;padding:14px}
+[hidden]{display:none!important}
+@media(max-width:740px){
+.tag,.line,.pill{font-size:10px}
+.hero,.story,.rsvp,.schedule{grid-template-columns:1fr}
+.hero{grid-template-rows:48svh auto}
+.hero .photo{grid-row:1}
+.heroText{padding:32px 12px 85px}
+.hero h1{font-size:16vw;margin:22px 0}
+.hero h1 i{display:inline;margin:0 10px}
+.next{left:50%;bottom:18px}
+nav{gap:4vw;font-size:10px;letter-spacing:.06em}
+nav .pill{padding:8px 12px;letter-spacing:.04em}
+.story{padding:65px 8%;gap:45px}
+.stack{max-width:390px;margin:auto}
+.plan,.files,.rsvp>div{padding:62px 6%}
+.schedule article+article{border:0;border-top:1px solid #dcc7a866}
+.schedule article{padding:30px 0}
+.schedule{margin-bottom:20px}
+.plan h2{margin-bottom:8px}
+.rsvp .photo{height:auto;min-height:0;aspect-ratio:3/4;width:100%}
+.pop{padding:40px 18px 22px}
+.count{gap:6vw}
+}
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+.js .show{opacity:1;transform:none}
+}
+footer{padding-bottom:30px}
+.credit{display:flex;align-items:center;justify-content:center;gap:12px;width:fit-content;margin:58px auto 0;text-align:left;border-radius:4px}
+.credit:focus-visible{outline-color:var(--sand)}
+.credit-copy{display:grid;gap:4px}
+.credit-copy small{color:var(--sand);font:10px/1.3 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.credit-copy strong{font:normal 20px/1.1 CG,Georgia,serif;color:var(--paper)}
+.credit .js-signature {
+    position: relative;
+    display: inline-grid !important;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 54px !important;
+    height: 54px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: 0 !important;
+    text-decoration: none !important;
+
+    isolation: isolate;
+    overflow: visible;
+    cursor: pointer;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* VONKAJSI ANIMOVANY RAM */
+
+.js-signature .js-orbit {
+    position: absolute;
+    inset: 8px;
+
+    border: 1px solid rgba(99,153,224,.47);
+    border-radius: 7px;
+
+    transform: rotate(45deg);
+    pointer-events: none;
+
+    animation:
+        jsSignatureOrbit 8s ease-in-out infinite;
+}
+
+/* VNUTORNY RAM */
+
+.js-signature .js-orbit-inner {
+    position: absolute;
+    inset: 5px;
+
+    border: 1px solid rgba(99,153,224,.27);
+    border-radius: 7px;
+
+    pointer-events: none;
+
+    animation:
+        jsSignatureGlow 6s ease-in-out infinite;
+}
+
+/* INICIALY JS */
+
+.js-signature .js-monogram {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    width: 36px;
+    height: 36px;
+
+    padding-right: 2px;
+
+    background: linear-gradient(
+        140deg,
+        #1A3963,
+        #0B1C33
+    );
+
+    border: 1px solid rgba(133,190,255,.35);
+    border-radius: 7px;
+
+    color: #F4F8FF !important;
+
+    font-family:
+        'Plus Jakarta Sans',
+        Arial,
+        sans-serif;
+
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -2px;
+
+    box-shadow:
+        0 0 12px rgba(80,150,255,.10);
+
+    transition:
+        box-shadow .35s ease,
+        border-color .35s ease;
+
+    animation:
+        jsSignatureFloat 7s ease-in-out infinite;
+}
+
+.js-signature .js-monogram > span {
+    color: #66B8FC !important;
+}
+
+/* SVETELNE BODY */
+
+.js-signature .js-dot {
+    position: absolute;
+    z-index: 3;
+
+    width: 2px;
+    height: 2px;
+
+    border-radius: 50%;
+    background: #85C8FF;
+
+    box-shadow: 0 0 7px #6DC1FF;
+
+    pointer-events: none;
+
+    animation:
+        jsSignaturePulse 4s ease-in-out infinite;
+}
+
+.js-signature .js-dot-one {
+    top: 4px;
+    right: 6px;
+}
+
+.js-signature .js-dot-two {
+    bottom: 4px;
+    left: 6px;
+
+    animation-delay: -2s;
+}
+
+/* HOVER EFEKT */
+
+.js-signature:hover .js-monogram {
+    border-color: #85BEFF;
+
+    box-shadow:
+        0 0 12px rgba(70,157,255,.25),
+        0 0 25px rgba(70,157,255,.15);
+}
+
+/* PRISTUPNOST KLAVESNICOU */
+
+.js-signature:focus-visible {
+    outline: 2px solid #85BEFF !important;
+    outline-offset: 4px;
+    border-radius: 9px;
+}
+
+/* ==================================================
+   ANIMACIE
+================================================== */
+
+@keyframes jsSignatureOrbit {
+
+    0%, 100% {
+        transform: rotate(45deg);
+        opacity: .55;
+    }
+
+    50% {
+        transform: rotate(135deg);
+        opacity: 1;
+    }
+}
+
+@keyframes jsSignatureGlow {
+
+    0%, 100% {
+        transform: scale(1);
+        opacity: .8;
+    }
+
+    50% {
+        transform: scale(.94);
+        opacity: .3;
+    }
+}
+
+@keyframes jsSignatureFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-2px);
+    }
+}
+
+@keyframes jsSignaturePulse {
+
+    0%, 100% {
+        opacity: .4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* ==================================================
+   MOBILNE ZARIADENIA
+   ANIMACIE ZOSTAVAJU AKTIVNE
+================================================== */
+
+@media (max-width: 767px) {
+
+    .dmm-credit .dmm-credit-inner {
+        gap: 10px !important;
+        padding-block: 8px !important;
+    }
+
+    .credit .js-signature {
+        width: 48px !important;
+        height: 48px !important;
+    }
+
+    .js-signature .js-monogram {
+        width: 32px;
+        height: 32px;
+        font-size: 19px;
+
+        animation:
+            jsSignatureFloat
+            7s ease-in-out infinite;
+    }
+
+    .js-signature .js-orbit {
+        inset: 7px;
+
+        animation:
+            jsSignatureOrbit
+            8s ease-in-out infinite;
+    }
+
+    .js-signature .js-orbit-inner {
+        inset: 4px;
+
+        animation:
+            jsSignatureGlow
+            6s ease-in-out infinite;
+    }
+
+    .js-signature .js-dot {
+        animation:
+            jsSignaturePulse
+            4s ease-in-out infinite;
+    }
+
+    .js-signature .js-dot-two {
+        animation-delay: -2s;
+    }
+}
+
+/* ==================================================
+   PRISTUPNOST – OBMEDZENIE POHYBU
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .js-signature,
+    .js-signature * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+</style></head>
 <body>
-<div class="invite-cover" id="inviteCover" role="dialog" aria-modal="true" aria-labelledby="inviteWelcome">
-<div class="invite-opening"><div class="eyebrow" id="inviteWelcome">Ján & Júlia · 22. 10. 2027</div><p>Pre vás, s láskou</p>
-<div class="envelope"><div class="envelope-back"></div><div class="envelope-open-flap"></div><div class="envelope-letter"><span>Ján & Júlia</span><span>Naše svadobné oznámenie</span></div><div class="envelope-fold-left"></div><div class="envelope-fold-right"></div><div class="envelope-flap"></div><div class="envelope-front"></div><button class="envelope-seal" id="openInvite" type="button" aria-label="Otvoriť svadobnú pozvánku">J + J</button></div>
-<p>Klepnite alebo kliknite na pečať a otvorte pozvánku</p></div></div>
-<section class="hero"><div class="heroPhoto" aria-hidden="true"></div><div class="grain"></div><div class="heroInner" tabindex="-1"><div class="eyebrow">berieme sa</div><h1>Ján<i>&</i>Júlia</h1><div class="meta">22 · 10 · 2027&nbsp;&nbsp;&nbsp; Stará Ľubovňa</div></div><div class="down">⌄</div></section>
-<section class="story"><div class="reveal"><div class="kicker">jeden výnimočný deň</div><h2>Naše navždy<br>začína tu.</h2><p>Prišiel čas osláviť jednu z najkrajších kapitol nášho príbehu. Budeme radi, ak ju začnete spolu s nami.</p></div><div class="collage reveal"><div class="ph a"><img src="wedding-ring.jpg" alt="Zásnubný prsteň"></div><div class="ph b"><img src="wedding-couple.jpg" alt="Ján a Júlia pri mori"></div><div class="seal">J + J</div></div></section>
-<section class="info"><div class="reveal"><div class="kicker" style="color:#e0c1aa">zapíšte si dátum</div><h2>Budeme sa<br>na vás tešiť.</h2><div class="grid"><div class="card"><small>01</small><h3>Obrad</h3><p>15:00<br>Nový kostol<br>Plavnica</p><a class="map-link" href="https://maps.app.goo.gl/8ZGg7NubkTofsJgt9" target="_blank" rel="noopener noreferrer">OTVORIŤ MAPU ↗</a></div><div class="card"><small>02</small><h3>Hostina</h3><p>16:30<br>Willa Poprad<br>Rytro, Poľsko</p><a class="map-link" href="https://maps.app.goo.gl/joBCbVMmpRNu33jD9" target="_blank" rel="noopener noreferrer">OTVORIŤ MAPU ↗</a></div><div class="card"><small>03</small><h3>RSVP</h3><p>Dajte nám vedieť do<br>22. septembra 2027.</p><button onclick="modal(true)">POTVRDIŤ ÚČASŤ →</button></div><div class="card"><small>04</small><h3>Ubytovanie</h3><p>Willa Poprad<br>Rytro, Poľsko</p><a class="map-link" href="https://maps.app.goo.gl/joBCbVMmpRNu33jD9" target="_blank" rel="noopener noreferrer">ZOBRAZIŤ UBYTOVANIE ↗</a></div></div></div></section>
-<section class="final"><div class="grain"></div><div class="finalWrap reveal"><div class="eyebrow">kým si povieme áno</div><h2>Tešíme sa na vás.</h2><div class="countdown"><div class="unit"><b id="d">00</b><span>dní</span></div><div class="unit"><b id="h">00</b><span>hodín</span></div><div class="unit"><b id="m">00</b><span>minút</span></div><div class="unit"><b id="s">00</b><span>sekúnd</span></div></div><div class="action-row"><button class="cta" onclick="modal(true)">Potvrdiť účasť</button><button class="cta calendar-btn" onclick="addToCalendar()">＋ Pridať do kalendára</button><a class="cta" href="pozvanka-na-svadbu-A5-300dpi.png" download="Pozvanka-Jan-a-Julia-A5.png" onclick="shareInvitation(event)">Stiahnuť pozvánku PNG</a></div><p class="download-hint" id="inviteStatus" aria-live="polite">Na mobile si v ponuke zdieľania vyberte „Uložiť obrázok“ alebo Fotky.</p></div></section>
-<div class="modal" id="modal" onclick="if(event.target===this)modal(false)"><div class="box"><button class="x" type="button" aria-label="Zavrieť" onclick="modal(false)">×</button><div class="kicker">RSVP</div><h3>Budete pri tom?</h3><form onsubmit="event.preventDefault();this.querySelector('button[type=submit]').textContent='ĎAKUJEME ♡';setTimeout(()=>modal(false),1400)"><input required placeholder="Meno a priezvisko"><fieldset class="choice-group"><legend>Potvrdíte účasť?</legend><div class="choice-options"><label><input required type="radio" name="attendance" value="yes"><span>Áno, radi prídeme</span></label><label><input type="radio" name="attendance" value="no"><span>Žiaľ, nemôžeme prísť</span></label></div></fieldset><fieldset class="choice-group people"><legend>Počet osôb</legend><div class="choice-options"><label><input type="radio" name="guests" value="1"><span>1</span></label><label><input type="radio" name="guests" value="2"><span>2</span></label><label><input type="radio" name="guests" value="3"><span>3</span></label><label><input type="radio" name="guests" value="4"><span>4</span></label></div></fieldset><input placeholder="Poznámka / stravovacie obmedzenia"><button class="cta" type="submit">Potvrdiť účasť</button></form></div></div>
+<dialog id="cover" aria-label="Svadobné oznámenie">
+<div class="front">
+<header><span class="tag">Svadobné oznámenie</span>
+<h2><img src="podpis.svg" alt="Júlia a Ján"></h2>
+<span class="tag">22 · 10 · 2027</span></header>
+<div class="env">
+<div class="shell">
+<div class="lining"></div>
+<div class="flap"><div class="face"></div><div class="inside"></div></div>
+<div class="sides"></div><div class="pocket"></div>
+<img class="seal" src="wax.png" alt="">
+</div>
+<img class="letter" src="oznamenie.png" alt="Svadobné oznámenie Júlie Platkovej a Jána Škvaru, 22. októbra 2027 o 14:00 v Plavnici">
+<button type="button" id="open"><span>Otvoriť pozvánku</span></button>
+</div>
+<div class="continue" hidden><button class="pill" id="go">Pokračovať <span aria-hidden="true">→</span></button></div>
+</div></dialog>
+<main>
+<section class="hero" id="uvod">
+<div class="heroText"><div class="tag">Berieme sa</div>
+<h1 tabindex="-1" style="outline:none"><img src="podpis.svg" alt="Júlia a Ján"></h1>
+<p class="serif date">22. októbra 2027</p>
+<p class="tag">Piatok · 14:00 · Plavnica</p></div>
+<figure class="photo"><img src="wedding-sunset.jpg" alt="Júlia a Ján pri západe slnka"></figure>
+<a href="#pribeh" class="tag next">Náš príbeh <span>↓</span></a>
+</section>
+<nav aria-label="Pozvánka"><a href="#program">Program</a><a href="#subory">Pozvánka</a><button class="pill" data-rsvp>Potvrdiť účasť</button></nav>
+<section id="pribeh" class="story">
+<div class="stack show"><img src="wedding-couple.jpg" alt="Júlia a Ján pri mori"><img src="wedding-ring.jpg" alt="Zásnubný prsteň"></div>
+<div class="show"><div class="tag">Júlia Platková &amp; Ján Škvara</div>
+<blockquote>„Náhoda to nebola, Boh nás priviedol k sebe a začal písať náš príbeh.“</blockquote>
+<p>Teraz si povieme áno. Budeme radi, keď pri tom budete s nami.</p></div></section>
+<section class="plan" id="program">
+<div class="show"><div class="tag">Piatok · 22. októbra 2027</div><h2>Náš svadobný deň</h2>
+<div class="schedule">
+<article><div class="tag">14:00 · Plavnica</div><h3>Obrad</h3>
+<p>Rímskokatolícky kostol<br>Sedembolestnej Panny Márie</p>
+<a class="line" href="https://maps.app.goo.gl/8ZGg7NubkTofsJgt9" target="_blank" rel="noopener noreferrer">Mapa obradu ↗</a></article>
+<article><div class="tag">16:30 · Rytro, Poľsko</div><h3>Hostina</h3>
+<p>Willa Poprad<br>Tu je aj miesto ubytovania.</p>
+<a class="line" href="https://maps.app.goo.gl/joBCbVMmpRNu33jD9" target="_blank" rel="noopener noreferrer">Mapa hostiny ↗</a></article>
+</div><a class="pill" download="Julia-a-Jan.ics" href="svadba.ics">＋ Pridať do kalendára</a></div>
+</section>
+<section class="rsvp"><figure class="photo"><img src="willa.webp" loading="lazy" alt="Vstupná hala Willa Poprad v Rytre so schodiskom a žltými kreslami"></figure>
+<div class="show"><span class="tag">Pozvanie k svadobnému stolu</span><h2>Budete pri tom?</h2>
+<p>Dajte nám, prosím, vedieť do <strong>22. septembra 2027</strong>, či sa k nám pridáte.</p>
+<button data-rsvp class="pill">Odpovedať na pozvanie →</button></div></section>
+<section id="subory" class="files"><div class="show">
+<h2>Naša pozvánka</h2>
+<figure class="prints">
+<button data-img="oznam" type="button" aria-label="Zväčšiť pozvánku"><img src="oznamenie-mobil.png" id="announcement" alt="Svadobné oznámenie Júlie a Jána na výšku"></button>
+<a class="pill" id="download" download="Pozvanka_Julia_a_Jan_A6.png">Stiahnuť pozvánku</a>
+</figure></div></section>
+<footer><div class="tag" id="until">Kým si povieme áno</div><div class="count">
+<div><b class="serif">00</b><span class="tag">Dní</span></div><div><b class="serif">00</b><span class="tag">Hodín</span></div><div><b class="serif">00</b><span class="tag">Minút</span></div><div><b class="serif">00</b><span class="tag">Sekúnd</span></div>
+</div><h2>Tešíme sa na vás.</h2><button class="line" id="again">Otvoriť obálku znova ↑</button>
+<a class="credit show" href="https://janskvara-dev.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Pozvánku vytvoril Ing. Ján Škvara – otvoriť digitálnu vizitku v novej karte">
+  <span class="js-signature" aria-hidden="true"><span
+                    class="js-orbit"
+                    aria-hidden="true">
+                </span>
+
+                <span
+                    class="js-orbit-inner"
+                    aria-hidden="true">
+                </span>
+
+                <span
+                    class="js-monogram"
+                    aria-hidden="true">J<span>Š</span></span>
+
+                <span
+                    class="js-dot js-dot-one"
+                    aria-hidden="true">
+                </span>
+
+                <span
+                    class="js-dot js-dot-two"
+                    aria-hidden="true">
+                </span></span>
+  <span class="credit-copy"><small>Pozvánku vytvoril</small><strong>Ing. Ján Škvara</strong></span>
+</a>
+</footer>
+</main>
+<dialog id="preview" class="pop" aria-label="Náhľad pozvánky"><button class="close" aria-label="Zavrieť">×</button><img alt="Pozvánka"><a class="line" download="Pozvanka.png">Stiahnuť pozvánku</a></dialog>
+<dialog class="pop" id="answer" aria-labelledby="heading"><button class="close" aria-label="Zavrieť">×</button>
+<div class="tag">Júlia a Ján</div><h3 id="heading">Vaša odpoveď</h3>
+<form id="rsvp">
+<label>Meno a priezvisko<input name="guest" autocomplete="name" required pattern=".*\S.*" maxlength="100"></label>
+<div class="choices"><label><input type="radio" name="attend" value="yes" checked>Teším sa, prídem</label><label><input type="radio" name="attend" value="no">Žiaľ, neprídem</label></div>
+<label id="people">Počet osôb vrátane vás<input name="total" type="number" min="1" value="1" required></label>
+<label><span id="note">Poznámka alebo stravovacie obmedzenia</span> (nepovinné)<textarea rows="2" name="message" maxlength="600"></textarea></label>
+<button class="pill">Pripraviť odpoveď →</button></form>
+<div id="result" hidden><p id="reply"></p><p>Správa ešte nebola odoslaná. Pošlite ju Júlii alebo Jánovi cez svoju obľúbenú aplikáciu.</p>
+<button id="share" class="pill">Zdieľať správu</button>
+<button id="copy" class="line">Kopírovať správu</button> · <button id="edit" class="line">Upraviť</button><p role="status" id="msg"></p></div>
+</dialog>
 <script>
-const inviteCover=document.getElementById('inviteCover');document.body.style.overflow='hidden';document.getElementById('openInvite').addEventListener('click',()=>{if(inviteCover.classList.contains('is-opening'))return;inviteCover.classList.add('is-opening');const openDelay=matchMedia('(prefers-reduced-motion: reduce)').matches?100:3200;setTimeout(()=>{inviteCover.classList.add('is-open');inviteCover.setAttribute('aria-hidden','true');document.body.style.overflow='';document.querySelector('.heroInner').focus({preventScroll:true})},openDelay)});
-const obs=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.12});document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));
-function modal(x){document.getElementById('modal').classList.toggle('on',x);document.body.style.overflow=x?'hidden':''}
-function downloadInvitationFile(url,filename){const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove()}
-async function shareInvitation(event){
- const link=event.currentTarget,status=document.getElementById('inviteStatus');
- if(!navigator.share||!navigator.canShare)return;
- event.preventDefault();status.textContent='';
- try{
-  const response=await fetch(link.href);if(!response.ok)throw new Error(`Pozvánku sa nepodarilo načítať (${response.status}).`);
-  const file=new File([await response.blob()],link.download,{type:'image/png'}),data={files:[file],title:'Svadobná pozvánka Ján a Júlia'};
-  if(!navigator.canShare(data)){downloadInvitationFile(link.href,link.download);status.textContent='Pozvánka sa sťahuje. Otvorte ju a vyberte uloženie do Fotiek alebo Galérie.';return}
-  status.textContent='V ponuke zdieľania vyberte „Uložiť obrázok“ alebo Fotky.';
-  try{await navigator.share(data)}catch(error){if(error.name==='AbortError'){status.textContent='Zdieľanie bolo zrušené.';return}throw error}
- }catch(error){console.error('Zdieľanie pozvánky zlyhalo:',error);link.removeAttribute('onclick');status.textContent='Zdieľanie zlyhalo. Klepnite ešte raz na tlačidlo pre priame stiahnutie PNG.'}
+const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s);
+const cover=$('#cover'),openBtn=$('#open'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+const proceed=$('#go'), original=$('.letter');
+function start(){
+ window.scrollTo({top:0,behavior:'instant'});
+ cover.classList.remove('opening','opened');
+ $('.continue').hidden=true;openBtn.hidden=false;
+ document.body.classList.remove('live');
+ cover.showModal();
 }
-const target=new Date('2027-10-22T15:00:00').getTime();function tick(){let x=Math.max(0,target-Date.now()),v=[Math.floor(x/864e5),Math.floor(x%864e5/36e5),Math.floor(x%36e5/6e4),Math.floor(x%6e4/1e3)];['d','h','m','s'].forEach((id,i)=>document.getElementById(id).textContent=String(v[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
-function addToCalendar(){
- const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Jan a Julia//Svadba//SK','BEGIN:VEVENT','UID:jan-julia-22102027@example.local','DTSTAMP:20261125T080000Z','DTSTART:20271022T130000Z','DTEND:20271022T2900Z','SUMMARY:Svadba - Ján a Júlia','LOCATION:Willa Poprad, Rytro, Poľsko','DESCRIPTION:Svadobný deň Jána a Júlie','END:VEVENT','END:VCALENDAR'].join('\r\n');
- const blob=new Blob([ics],{type:'text/calendar;charset=utf-8'}); const url=URL.createObjectURL(blob); const a=document.createElement('a'); a.href=url; a.download='svadba-Jan-a-Julia-22-10-2027.ics'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),1000);
+function showCard(){
+ cover.classList.remove('opening');cover.classList.add('opened');
+ $('.continue').hidden=false;proceed.focus({preventScroll:true})
 }
-document.addEventListener('mousemove',e=>{let a=document.querySelector('.a'),b=document.querySelector('.b');if(innerWidth>780){let x=(e.clientX/innerWidth-.5)*10,y=(e.clientY/innerHeight-.5)*10;a.style.translate=`${x}px ${y}px`;b.style.translate=`${-x}px ${-y}px`}});
-</script>
-</body></html>
+function enter(){
+ if(openBtn.hidden)return;
+ openBtn.hidden=true;
+ if(motion.matches){showCard();return}
+ cover.classList.add('opening');
+ setTimeout(showCard,2460)
+}
+function finish(){
+ cover.close();document.body.classList.add('live');$('h1').focus({preventScroll:true})
+}
+openBtn.onclick=enter;proceed.onclick=finish;
+cover.oncancel=e=>{e.preventDefault();if(cover.classList.contains('opened'))finish();else enter()};
+$('#again').onclick=start;
+$('#download').href=$('#announcement').src;
+if(!location.hash)start();else document.body.classList.add('live');
+if('IntersectionObserver' in window){
+ const obs=new IntersectionObserver(items=>items.forEach(x=>{if(x.isIntersecting){x.target.classList.add('seen');obs.unobserve(x.target)}}),{threshold:.05});
+ all('.show').forEach(el=>obs.observe(el));document.body.classList.add('js')
+}
+all('.pop').forEach(d=>{d.querySelector('.close').onclick=()=>d.close();d.onclick=e=>{if(e.target===d&&e.clientX<d.getBoundingClientRect().left||e.target===d&&e.clientX>d.getBoundingClientRect().right)d.close()}})
+const preview=$('#preview');
+all('[data-img]').forEach(b=>b.onclick=()=>{
+ const src=$('#announcement').src;
+ preview.querySelector('img').src=src;preview.querySelector('a').href=src;preview.showModal()
+});
+const form=$('#rsvp'),fields=form.elements,reply=$('#reply'),result=$('#result'),msg=$('#msg');
+all('[data-rsvp]').forEach(b=>b.onclick=()=>$('#answer').showModal());
+function update(){
+ const no=fields.attend.value==='no';
+ $('#people').hidden=fields.total.disabled=no;
+ $('#note').textContent=no?'Dôvod alebo odkaz pre nás':'Poznámka alebo stravovacie obmedzenia'
+}
+form.onchange=update;update();
+form.onsubmit=e=>{
+ e.preventDefault();const n=Number(fields.total.value);
+ const text=fields.attend.value==='no'?'Žiaľ, na svadbu neprídem.':n===1?'Teším sa, prídem!':'Tešíme sa, prídeme! Počet osôb: '+n+'.';
+ reply.textContent=['Svadba Júlie a Jána · 22. 10. 2027',fields.guest.value.trim(),text,fields.message.value.trim()].filter(Boolean).join('\n');
+ form.hidden=true;result.hidden=false;msg.textContent='';$('#copy').focus()
+};
+$('#edit').onclick=()=>{result.hidden=true;form.hidden=false;fields.guest.focus()};
+$('#share').hidden=!navigator.share;
+$('#share').onclick=async()=>{try{await navigator.share({text:reply.textContent})}catch(e){if(e.name!=='AbortError')msg.textContent='Skopírujte správu a pošlite ju ručne.'}};
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(reply.textContent);msg.textContent='Skopírované. Vložte text do správy a odošlite ju.'}catch{
+ const r=document.createRange();r.selectNodeContents(reply);getSelection().removeAllRanges();getSelection().addRange(r);msg.textContent='Skopírujte označený text ručne.'
+}};
+function tick(){
+ const left=Math.ceil((Date.parse('2027-10-22T14:00:00+02:00')-Date.now())/1000);
+ if(left<=0){$('.count').hidden=true;$('#until').textContent='22. októbra 2027';$('footer h2').textContent='Júlia a Ján';return}
+ const values=[Math.floor(left/86400),Math.floor(left/3600)%24,Math.floor(left/60)%60,left%60];
+ all('.count b').forEach((el,i)=>el.textContent=String(values[i]).padStart(2,'0'));setTimeout(tick,1000)
+}tick();
+</script></body></html>
