@@ -740,3 +740,83 @@ html:lang(sk) .reception .message[lang=sk],html:lang(en) .reception .message[lan
 }
 .hero .photo img{animation:none;transform:none;filter:url(#jj-detail)}
 .reception .message .verse{line-height:1.45}
+
+/* =========================================
+   JÚLIA & JÁN – ZÁVEREČNÁ FOTOGRAFIA
+   ========================================= */
+
+.jj-zaver {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #241912;
+}
+
+/* Vycentrovanie postáv */
+
+.jj-zaver img {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+
+    width: 108%;
+    max-width: none;
+    height: auto;
+
+    display: block;
+
+    transform: translate(-53.2%, -56%);
+}
+
+/* Jemný farebný prechod */
+
+.jj-zaver::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background: linear-gradient(
+        180deg,
+        rgba(36, 25, 18, .86) 0%,
+        rgba(78, 52, 40, .28) 10%,
+        rgba(176, 122, 76, .07) 22%,
+        rgba(176, 122, 76, .04) 65%,
+        rgba(78, 52, 40, .22) 100%
+    );
+}
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 1024px) {
+
+    .jj-zaver {
+        aspect-ratio: 4 / 3;
+    }
+
+    .jj-zaver img {
+        width: 120%;
+    }
+
+}
+
+/* =========================================
+   MOBIL
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .jj-zaver {
+        aspect-ratio: 4 / 5;
+    }
+
+    .jj-zaver img {
+        width: 200%;
+    }
+
+}
