@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="sk">
 <head>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -21,7 +22,6 @@ if (location.hash) {
 <title>Júlia a Ján · 22. október 2027</title>
 
 <link rel="icon" type="image/svg+xml" href="./jj/ikona.svg">
-<link rel="preconnect" href="https://formsubmit.co" crossorigin>
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="sk_SK">
@@ -48,21 +48,26 @@ if (location.hash) {
 
 <body>
 
-<!-- ÚVODNÁ OBÁLKA -->
+<!-- ========================================
+     ÚVODNÁ SVADOBNÁ OBÁLKA
+========================================= -->
 
 <dialog id="cover" aria-label="Svadobné oznámenie">
 
     <div class="front">
 
         <div class="langs" role="group" aria-label="Jazyk">
-            <button type="button" lang="sk"
-                    data-lang="sk" aria-label="Slovenčina">
-                SK
-            </button>
-            <button type="button" lang="en"
-                    data-lang="en" aria-label="English">
-                EN
-            </button>
+
+            <button type="button"
+                    lang="sk"
+                    data-lang="sk"
+                    aria-label="Slovenčina">SK</button>
+
+            <button type="button"
+                    lang="en"
+                    data-lang="en"
+                    aria-label="English">EN</button>
+
         </div>
 
         <header>
@@ -70,7 +75,8 @@ if (location.hash) {
             <span class="tag">Svadobné oznámenie</span>
 
             <h2>
-                <img src="./jj/mena.svg" alt="Júlia &amp; Ján">
+                <img src="./jj/mena.svg"
+                     alt="Júlia &amp; Ján">
             </h2>
 
             <span class="tag">22 · 10 · 2027</span>
@@ -89,6 +95,7 @@ if (location.hash) {
                 </div>
 
                 <div class="sides"></div>
+
                 <div class="pocket"></div>
 
                 <img class="seal"
@@ -96,8 +103,6 @@ if (location.hash) {
                      alt="">
 
             </div>
-
-            <!-- SVADOBNÉ OZNÁMENIE NA ŠÍRKU -->
 
             <img class="letter"
                  src="./Pozvanka/Final/Julia-Jan-A6-sirka.png"
@@ -123,21 +128,23 @@ if (location.hash) {
 
 <main>
 
-<!-- HLAVNÁ SEKCIA -->
+<!-- ========================================
+     HLAVNÁ SEKCIA
+========================================= -->
 
 <section class="hero" id="uvod">
 
     <div class="langs" role="group" aria-label="Jazyk">
 
-        <button type="button" lang="sk"
-                data-lang="sk" aria-label="Slovenčina">
-            SK
-        </button>
+        <button type="button"
+                lang="sk"
+                data-lang="sk"
+                aria-label="Slovenčina">SK</button>
 
-        <button type="button" lang="en"
-                data-lang="en" aria-label="English">
-            EN
-        </button>
+        <button type="button"
+                lang="en"
+                data-lang="en"
+                aria-label="English">EN</button>
 
     </div>
 
@@ -146,7 +153,10 @@ if (location.hash) {
         <div class="tag">Berieme sa</div>
 
         <h1 tabindex="-1" style="outline:none">
-            <img src="./jj/mena.svg" alt="Júlia &amp; Ján">
+
+            <img src="./jj/mena.svg"
+                 alt="Júlia &amp; Ján">
+
         </h1>
 
         <p class="serif date">22. októbra 2027</p>
@@ -156,8 +166,10 @@ if (location.hash) {
     </div>
 
     <figure class="photo">
+
         <img src="./jj/par.jpg"
              alt="Júlia a Ján pri západe slnka">
+
     </figure>
 
     <a href="#pribeh" class="tag next">
@@ -166,7 +178,9 @@ if (location.hash) {
 
 </section>
 
-<!-- NAVIGÁCIA -->
+<!-- ========================================
+     NAVIGÁCIA
+========================================= -->
 
 <nav aria-label="Pozvánka">
 
@@ -174,27 +188,25 @@ if (location.hash) {
 
     <a href="#subory">Pozvánka</a>
 
-    <button class="pill" data-rsvp>
-        Potvrdiť účasť
-    </button>
-
     <div class="langs" role="group" aria-label="Jazyk">
 
-        <button type="button" lang="sk"
-                data-lang="sk" aria-label="Slovenčina">
-            SK
-        </button>
+        <button type="button"
+                lang="sk"
+                data-lang="sk"
+                aria-label="Slovenčina">SK</button>
 
-        <button type="button" lang="en"
-                data-lang="en" aria-label="English">
-            EN
-        </button>
+        <button type="button"
+                lang="en"
+                data-lang="en"
+                aria-label="English">EN</button>
 
     </div>
 
 </nav>
 
-<!-- NÁŠ PRÍBEH -->
+<!-- ========================================
+     NÁŠ PRÍBEH
+========================================= -->
 
 <section id="pribeh" class="story">
 
@@ -222,7 +234,9 @@ if (location.hash) {
 
 </section>
 
-<!-- PROGRAM -->
+<!-- ========================================
+     SVADOBNÝ PROGRAM
+========================================= -->
 
 <section class="plan" id="program">
 
@@ -282,9 +296,11 @@ if (location.hash) {
 
 </section>
 
-<!-- POTVRDENIE ÚČASTI -->
+<!-- ========================================
+     POZVANIE K SVADOBNÉMU STOLU
+========================================= -->
 
-<section class="rsvp" id="ucast">
+<section class="reception" id="ucast">
 
     <figure class="photo">
 
@@ -296,21 +312,103 @@ if (location.hash) {
 
     <div class="show">
 
-        <span class="tag">Pozvanie k svadobnému stolu</span>
+        <!-- SLOVENSKÁ VERZIA -->
 
-        <h2>Budete pri tom?</h2>
+        <div class="message" lang="sk">
 
-        <p>Dajte nám, prosím, vedieť do <strong>22. septembra 2027</strong>, či sa k nám pridáte.</p>
+            <span class="tag">
+                Pozvanie k svadobnému stolu
+            </span>
 
-        <button data-rsvp class="pill">
-            Odpovedať na pozvanie →
-        </button>
+            <h2>Budete pri tom?</h2>
+
+            <p>
+                Srdečne vás pozývame k svadobnému stolu.
+                Budeme sa tešiť, ak si s nami pripijete,
+                zatancujete a oslávite začiatok nášho manželstva.
+            </p>
+
+            <p>
+                Prosíme, dajte nám osobne alebo telefonicky
+                vedieť do <strong>22. septembra 2027</strong>,
+                či sa k nám pridáte.
+            </p>
+
+            <h3>Naše malé želanie</h3>
+
+            <p class="verse">
+
+                <span>
+                    Kvietky nech si v záhradke kvitnú pre radosť,<br>
+                    žreby tiež nám netreba, šťastia máme dosť.
+                </span>
+
+                <span>
+                    Ak nás chcete potešiť a malý darček dať,<br>
+                    prispejte nám na domček, čo sme začali stavať.
+                </span>
+
+                <span>
+                    A keď raz v ňom budeme spolu bývať,<br>
+                    s láskou na vás budeme spomínať.
+                </span>
+
+            </p>
+
+        </div>
+
+        <!-- ANGLICKÁ VERZIA -->
+
+        <div class="message" lang="en">
+
+            <span class="tag">
+                Wedding reception
+            </span>
+
+            <h2>Will you join us?</h2>
+
+            <p>
+                We’d love to have you at our wedding reception.
+                Come raise a glass, share a dance and celebrate
+                the start of our marriage with us.
+            </p>
+
+            <p>
+                Please let us know in person or by phone by
+                <strong>22 September 2027</strong>
+                whether you can join us.
+            </p>
+
+            <h3>A little wish</h3>
+
+            <p class="verse">
+
+                <span>
+                    Let flowers bloom beneath the sun,<br>
+                    no lottery tickets — we’ve already won!
+                </span>
+
+                <span>
+                    If you’d like to give, a gift of any size<br>
+                    will help the walls of our new home rise.
+                </span>
+
+                <span>
+                    And when we step through our front door,<br>
+                    we’ll think of you with love once more.
+                </span>
+
+            </p>
+
+        </div>
 
     </div>
 
 </section>
 
-<!-- SVADOBNÉ OZNÁMENIE NA VÝŠKU -->
+<!-- ========================================
+     SVADOBNÉ OZNÁMENIE NA STIAHNUTIE
+========================================= -->
 
 <section id="subory" class="files">
 
@@ -342,7 +440,9 @@ if (location.hash) {
 
 </section>
 
-<!-- PÄTIČKA -->
+<!-- ========================================
+     PÄTIČKA A ODPOČÍTAVANIE
+========================================= -->
 
 <footer>
 
@@ -389,25 +489,32 @@ if (location.hash) {
         <span class="js-signature" aria-hidden="true">
 
             <span class="js-orbit"
-                  aria-hidden="true"></span>
+                  aria-hidden="true">
+            </span>
 
             <span class="js-orbit-inner"
-                  aria-hidden="true"></span>
+                  aria-hidden="true">
+            </span>
 
             <span class="js-monogram"
                   aria-hidden="true">J<span>Š</span></span>
 
             <span class="js-dot js-dot-one"
-                  aria-hidden="true"></span>
+                  aria-hidden="true">
+            </span>
 
             <span class="js-dot js-dot-two"
-                  aria-hidden="true"></span>
+                  aria-hidden="true">
+            </span>
 
         </span>
 
         <span class="credit-copy">
+
             <small>Pozvánku vytvoril</small>
+
             <strong>Ing. Ján Škvara</strong>
+
         </span>
 
     </a>
@@ -416,7 +523,9 @@ if (location.hash) {
 
 </main>
 
-<!-- KALENDÁR -->
+<!-- ========================================
+     KALENDÁR
+========================================= -->
 
 <dialog class="pop"
         id="calendarDialog"
@@ -459,13 +568,16 @@ if (location.hash) {
 
 </dialog>
 
-<!-- NÁHĽAD POZVÁNKY -->
+<!-- ========================================
+     ZVÄČŠENÝ NÁHĽAD POZVÁNKY
+========================================= -->
 
 <dialog id="preview"
         class="pop"
         aria-label="Náhľad pozvánky">
 
-    <button class="close" aria-label="Zavrieť">×</button>
+    <button class="close"
+            aria-label="Zavrieť">×</button>
 
     <img alt="Pozvánka">
 
@@ -475,112 +587,9 @@ if (location.hash) {
 
 </dialog>
 
-<!-- FORMULÁR -->
-
-<dialog class="pop"
-        id="answer"
-        aria-labelledby="heading">
-
-    <button class="close" aria-label="Zavrieť">×</button>
-
-    <div class="tag">Júlia a Ján</div>
-
-    <h3 id="heading">Vaša odpoveď</h3>
-
-    <form id="rsvp"
-          method="post"
-          action="https://formsubmit.co/ajax/skv.soma@gmail.com">
-
-        <div class="trap" aria-hidden="true">
-            <input name="_honey"
-                   tabindex="-1"
-                   autocomplete="off">
-        </div>
-
-        <label>Meno a priezvisko<input
-            name="guest"
-            autocomplete="name"
-            required
-            pattern=".*\S.*"
-            maxlength="100"></label>
-
-        <div class="choices">
-
-            <label>
-                <input type="radio"
-                       name="attend"
-                       value="yes"
-                       checked>Teším sa, prídem
-            </label>
-
-            <label>
-                <input type="radio"
-                       name="attend"
-                       value="no">Žiaľ, neprídem
-            </label>
-
-        </div>
-
-        <label id="people">Počet osôb vrátane vás<input
-            name="total"
-            type="number"
-            min="1"
-            value="1"
-            required></label>
-
-        <label>
-            <span id="note">Poznámka pre nás</span>
-            (nepovinné)
-            <textarea rows="2"
-                      name="message"
-                      maxlength="600"></textarea>
-        </label>
-
-        <p style="font-size:13px">Odpoveď pošleme cez FormSubmit e-mailom Júlii aj Jánovi. Citlivé údaje nám, prosím, oznámte osobne.</p>
-
-        <button type="submit"
-                class="pill"
-                id="submitReply">
-            Odoslať odpoveď →
-        </button>
-
-        <p id="progress"
-           role="status"
-           style="text-align:center"></p>
-
-    </form>
-
-    <div id="result" hidden>
-
-        <p id="msg" role="status" tabindex="-1"></p>
-
-        <p id="reply"></p>
-
-        <a id="mail" class="pill" hidden>
-            Otvoriť e-mail
-        </a>
-
-        <button id="edit" class="line">
-            Upraviť odpoveď
-        </button>
-
-    </div>
-
-</dialog>
-
-<!-- NOTIFIKÁCIE -->
-
-<div id="notice" hidden>
-
-    <span id="noticeText" role="status"></span>
-
-    <button id="details" hidden>Detail</button>
-
-    <button id="dismiss" aria-label="Zavrieť">×</button>
-
-</div>
-
-<!-- JAVASCRIPT -->
+<!-- ========================================
+     JAVASCRIPT
+========================================= -->
 
 <script src="./jj/app.js"></script>
 

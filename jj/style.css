@@ -199,7 +199,7 @@ section{scroll-margin:74px}
 blockquote{font-size:clamp(34px,4vw,70px);font-style:italic;line-height:1.13;margin:28px 0}
 .story p{max-width:390px;margin:auto}
 .plan{padding:95px 5%;background:var(--ink);color:var(--paper)}
-.plan h2,.rsvp h2,.files h2{margin:18px 0 40px}
+.plan h2,.reception h2,.files h2{margin:18px 0 40px}
 .plan .tag,.count .tag{color:var(--sand)}
 .schedule{max-width:1020px;margin:0 auto 48px;display:grid;grid-template-columns:1fr 1fr}
 .schedule article{padding:22px}
@@ -207,13 +207,13 @@ blockquote{font-size:clamp(34px,4vw,70px);font-style:italic;line-height:1.13;mar
 h3{font-size:clamp(34px,3.8vw,60px);margin:15px 0}
 .schedule p{margin:18px auto;color:#f8efe1d9}
 .plan .pill{background:var(--paper);color:var(--ink)}
-.rsvp{display:grid;grid-template-columns:44% 56%;align-items:stretch}
-.rsvp>div{padding:100px 7%}
-.rsvp h2{margin-bottom:20px}
-.rsvp p{max-width:380px;margin:0 auto 30px}
-.rsvp .photo{min-height:min(53vw,820px)}
-.rsvp .photo img{object-position:center 55%;animation:none}
-.rsvp>div{align-self:center}
+.reception{display:grid;grid-template-columns:44% 56%;align-items:stretch}
+.reception>div{padding:100px 7%}
+.reception h2{margin-bottom:20px}
+.reception p{max-width:380px;margin:0 auto 30px}
+.reception .photo{min-height:min(53vw,820px)}
+.reception .photo img{object-position:center 55%;animation:none}
+.reception>div{align-self:center}
 .files{background:#efe1cd;padding:85px 5%}
 .prints{width:min(100%,430px,45rem);margin:auto}
 .prints button{box-shadow:0 12px 32px #4e342825;transition:transform .4s;width:100%;display:block}
@@ -231,20 +231,20 @@ footer button{margin-top:38px}
 .close{position:absolute;top:8px;right:9px;font-size:26px;width:42px;height:42px;border-radius:50%;background:var(--paper);z-index:2}
 #preview{width:fit-content;padding:0}
 #preview img{max-height:80svh;object-fit:contain}
-form{text-align:left;font-size:14px}
-input,select,textarea{width:100%;margin:5px 0 15px;border:var(--fine);border-radius:8px;background:#fffbf5;padding:11px;font-size:16px}
+
+
 textarea{resize:vertical}
 form .pill,.pop .pill{width:100%}
-.choices{display:flex;gap:8px;margin:6px 0 16px}
-.choices label{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;border:var(--fine);border-radius:8px;padding:12px 4px}
-.choices input{width:auto;margin:0;accent-color:var(--ink)}
-.choices label:has(:checked){background:#dcc7a873;border-color:var(--ink)}
+
+
+
+
 .pop p{font-size:14px;margin-bottom:16px}
-#reply{white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;background:#fff9;padding:14px}
+
 [hidden]{display:none!important}
 @media(max-width:740px){
 .tag,.line,.pill{font-size:10px}
-.hero,.story,.rsvp,.schedule{grid-template-columns:1fr}
+.hero,.story,.reception,.schedule{grid-template-columns:1fr}
 .hero{grid-template-rows:48svh auto}
 .hero .photo{grid-row:1}
 .heroText{padding:32px 12px 85px}
@@ -255,12 +255,12 @@ nav{gap:4vw;font-size:10px;letter-spacing:.06em}
 nav .pill{padding:8px 12px;letter-spacing:.04em}
 .story{padding:65px 8%;gap:45px}
 .stack{max-width:390px;margin:auto}
-.plan,.files,.rsvp>div{padding:62px 6%}
+.plan,.files,.reception>div{padding:62px 6%}
 .schedule article+article{border:0;border-top:1px solid #dcc7a866}
 .schedule article{padding:30px 0}
 .schedule{margin-bottom:20px}
 .plan h2{margin-bottom:8px}
-.rsvp .photo{height:auto;min-height:0;aspect-ratio:3/4;width:100%}
+.reception .photo{height:auto;min-height:0;aspect-ratio:3/4;width:100%}
 .pop{padding:40px 18px 22px}
 .count{gap:6vw}
 }
@@ -562,13 +562,13 @@ footer{padding-bottom:30px}
 .langs button{font:500 11px/1 Arial,sans-serif;letter-spacing:.1em;width:40px;height:32px;border-radius:24px;transition:background .25s,color .25s}
 .langs button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .front>.langs,.hero>.langs{position:absolute;z-index:16;top:max(12px,env(safe-area-inset-top));right:clamp(12px,3vw,42px)}
-#submitReply:disabled{opacity:.76;cursor:wait;transform:none}
-#progress:empty{display:none}
-#progress{margin:12px auto 0}
-#reply{border-radius:10px;border:var(--fine);line-height:1.75}
-#result .line{margin:10px auto}
+
+
+
+
+
 #msg:focus{outline:none}
-#answer .trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+
 #preview img{width:auto;max-width:100%;margin:auto}
 #preview{max-width:94vw}
 #cover .front{--full:min(94vw,94vh,1030px)}
@@ -586,12 +586,12 @@ footer .credit .js-signature{transform:scale(.7);margin:-7px!important}
 footer .credit-copy{gap:1px}
 footer .credit-copy small{font-size:10px}
 footer .credit-copy strong{font-size:14px}
-#notice{position:fixed;z-index:20;bottom:max(15px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(410px,92vw);display:flex;align-items:center;text-align:left;background:#fff9f0;color:var(--ink);border:var(--fine);box-shadow:0 6px 32px #27120633;border-radius:16px;padding:7px 6px 7px 18px;font:14px/1.45 Manrope,Arial,sans-serif}
-#notice button{min-height:42px}
-#noticeText{flex:1}
-#dismiss{font-size:22px;width:40px}
-#details{font-weight:bold;text-decoration:underline;margin-left:10px}
-#notice[hidden]{display:none}
+
+
+
+
+
+
 /* =========================================
    JÚLIA & JÁN – VOSKOVÁ PEČAŤ V2
    ========================================= */
@@ -725,3 +725,11 @@ footer .credit-copy strong{font-size:14px}
         top: calc(120% + 55vh);
     }
 }
+
+.reception .message[lang]{display:none}
+html:lang(sk) .reception .message[lang=sk],html:lang(en) .reception .message[lang=en]{display:block}
+.reception .message p{max-width:470px;margin:0 auto 18px;text-wrap:pretty}
+.reception .message h3{font-size:clamp(34px,3.4vw,48px);margin:0 0 20px}
+.reception .message h3::before{content:"";display:block;width:75px;border-top:var(--fine);margin:32px auto}
+.reception .message .verse{font:italic 400 clamp(18px,1.52vw,25px)/1.4 CG,Georgia,serif;text-wrap:balance;margin-bottom:0;max-width:590px}
+.reception .verse span{display:block;margin-top:12px}
