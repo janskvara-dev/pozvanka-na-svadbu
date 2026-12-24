@@ -628,6 +628,139 @@ footer .credit-copy strong{font-size:14px}
 #dismiss{font-size:22px;width:40px}
 #details{font-weight:bold;text-decoration:underline;margin-left:10px}
 #notice[hidden]{display:none}
+/* =========================================
+   JÚLIA & JÁN – VOSKOVÁ PEČAŤ V2
+   ========================================= */
+
+/* Odstránenie pôvodných iniciál */
+#cover .env::after {
+    content: none;
+}
+
+/* Nové elegantné iniciály */
+#cover .shell::after {
+    content: "J&J";
+
+    position: absolute;
+    z-index: 6;
+
+    left: 42.38%;
+    top: 46.32%;
+    width: 14.56%;
+    aspect-ratio: 1;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    pointer-events: none;
+
+    background: radial-gradient(
+        ellipse at 34% 24%,
+        #5b2b1c,
+        #391509 87%
+    );
+
+    box-shadow:
+        inset 0 1px 3px #240a04;
+
+    /* Krémová farba z pozvánky */
+    color: var(--paper);
+
+    font-family: CG, Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: calc(var(--w) * .064);
+    line-height: 1;
+
+    text-shadow: 0 1px 1px #250c04;
+
+    transition:
+        transform .35s,
+        opacity .28s;
+}
+
+/* Jemná animácia pečate */
+
+@media (hover: hover) {
+    #cover:not(.opening) .env:hover .shell::after {
+        transform: scale(1.055) rotate(-4deg);
+    }
+}
+
+/* Zmiznutie pečate pri otvorení */
+
+#cover.opening .shell::after,
+#cover.opening .seal {
+    opacity: 0;
+    transform: scale(.85);
+}
+
+
+/* =========================================
+   OPRAVA ANIMÁCIE OBÁLKY – MOBIL A PC
+   ========================================= */
+
+/* Spoločný pohyb celej obálky */
+
+#cover.opening .shell {
+    display: block;
+    bottom: auto;
+    height: 100%;
+
+    animation:
+        jjEnvelope 2.45s var(--curve) forwards;
+}
+
+/* Vypnutie samostatného pohybu vrstiev */
+
+#cover.opening .lining,
+#cover.opening .sides,
+#cover.opening .pocket {
+    animation: none;
+}
+
+/* Odstránenie prebytočného obdĺžnika */
+
+#cover.opening .lining {
+    box-shadow: none;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 1%,
+        50% 50%,
+        0 1%
+    );
+}
+
+/* Zachovanie otvárania hornej časti */
+
+#cover.opening .flap {
+    animation:
+        unfold .86s .15s ease-in-out forwards;
+}
+
+/* Plynulý odchod obálky mimo obrazovky */
+
+@keyframes jjEnvelope {
+
+    0% {
+        top: 0;
+    }
+
+    40% {
+        top: 17%;
+    }
+
+    76% {
+        top: 72%;
+    }
+
+    100% {
+        top: calc(120% + 55vh);
+    }
+}
 </style></head>
 <body>
 <dialog id="cover" aria-label="Svadobné oznámenie">
