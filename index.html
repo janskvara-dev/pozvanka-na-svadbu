@@ -131,17 +131,86 @@ if (location.hash) {
 
                 <!-- VOSKOVÁ PEČAŤ J&J -->
 
-                <div class="seal" aria-hidden="true">
+                <!-- VOSKOVÁ PEČAŤ J&J -->
 
-                    <img src="./jj/wax.png" alt="">
+<div class="seal" aria-hidden="true">
 
-                    <span class="jj-monogram">
-                        <span>J</span>
-                        <i>&amp;</i>
-                        <span>J</span>
-                    </span>
+    <img src="./jj/wax.png" alt="">
 
-                </div>
+    <svg xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 0 300 300"
+         style="
+            position:absolute;
+            left:9.5%;
+            top:12.1%;
+            width:79%;
+            height:79%;
+         ">
+
+        <defs>
+            <radialGradient id="jj-wax"
+                            cx="36%"
+                            cy="28%"
+                            r="75%">
+
+                <stop stop-color="#592919"/>
+                <stop offset="1" stop-color="#381308"/>
+
+            </radialGradient>
+        </defs>
+
+        <circle cx="150"
+                cy="150"
+                r="149"
+                fill="url(#jj-wax)"/>
+
+        <g stroke="#F8EFE1"
+           fill="none"
+           stroke-width="5"
+           stroke-linecap="round"
+           stroke-linejoin="round">
+
+            <!-- PRVÉ J -->
+
+            <g transform="translate(33 24) scale(0.86)">
+
+                <path d="M75 82C38 102 73 43 118 24C164 5 168 39 134 88C103 131 63 170 26 172C-10 174 31 130 90 107C122 94 151 87 169 78"/>
+
+                <path d="M118 24C164 5 168 39 134 88C103 131 63 170 26 172"
+                      stroke-linecap="butt"
+                      stroke-width="8"
+                      stroke-dasharray="0 38 116 400"/>
+
+            </g>
+
+            <!-- DRUHÉ J -->
+
+            <g transform="translate(106 111) scale(0.86)">
+
+                <path d="M75 82C38 102 73 43 118 24C164 5 168 39 134 88C103 131 63 170 26 172C-10 174 31 130 90 107C122 94 151 87 169 78"/>
+
+                <path d="M118 24C164 5 168 39 134 88C103 131 63 170 26 172"
+                      stroke-linecap="butt"
+                      stroke-width="8"
+                      stroke-dasharray="0 38 116 400"/>
+
+            </g>
+
+            <!-- KALIGRAFICKÉ & -->
+
+            <g transform="translate(119 122) scale(.89)"
+               stroke="#EDD4AE"
+               stroke-width="5.2">
+
+                <path d="M55 25C42 16 32 56 12 53C-3 50 4 35 26 24C51 11 43 -5 30 3C10 17 33 55 49 47"/>
+
+            </g>
+
+        </g>
+
+    </svg>
+
+</div>
 
             </div>
 
