@@ -182,7 +182,7 @@ dialog::backdrop{background:#25190999;backdrop-filter:blur(6px)}
 .date{font-size:clamp(28px,3vw,54px);margin-bottom:18px}
 .photo{position:relative;overflow:hidden}
 .photo img{height:100%;position:absolute;object-fit:cover;object-position:55% 58%}
-.live .photo img{animation:zoom 9s ease-out both}
+.live .photo img{animation:none}
 @keyframes zoom{from{transform:scale(1.09)}}
 .live .heroText{animation:appear 1s var(--curve)}
 .next{position:absolute;bottom:32px;left:26%;transform:translateX(-50%);white-space:nowrap;display:flex;align-items:center;gap:12px}
@@ -603,7 +603,7 @@ footer .credit-copy strong{font-size:14px}
 
 /* Nové elegantné iniciály */
 #cover .shell::after {
-    content: "J&J";
+    content: "";
 
     position: absolute;
     z-index: 6;
@@ -733,3 +733,10 @@ html:lang(sk) .reception .message[lang=sk],html:lang(en) .reception .message[lan
 .reception .message h3::before{content:"";display:block;width:75px;border-top:var(--fine);margin:32px auto}
 .reception .message .verse{font:italic 400 clamp(18px,1.52vw,25px)/1.4 CG,Georgia,serif;text-wrap:balance;margin-bottom:0;max-width:590px}
 .reception .verse span{display:block;margin-top:12px}
+
+#cover .shell::after{
+ content:"";
+ background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTYwIj4KPGcgZmlsbC1ydWxlPSJldmVub2RkIiBmaWxsPSIjRjhFRkUxIj4KPHBhdGggaWQ9ImoiIGQ9Ik0yNSA2N0MxMiA1OCAzMSAzOSA1NiA0MUM2NCA0MiA2NSA0NSA2MCA0OUM1NCA1NiA0OSA4MyA0MCAxMDFDMzUgMTEyIDI3IDExOSAxOSAxMTRDMTEgMTA5IDE4IDk4IDI4IDkzTDM5IDg3UTQ2IDYwIDU1IDQ1QzM2IDQzIDIwIDU3IDI3IDY1Wk0zOCA5MUMxNSAxMDQgMTcgMTE0IDIzIDExMlEzMiAxMDkgMzggOTEiLz4KCjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgwIDApIiBkPSJNMjUgNjdDMTIgNTggMzEgMzkgNTYgNDFDNjQgNDIgNjUgNDUgNjAgNDlDNTQgNTYgNDkgODMgNDAgMTAxQzM1IDExMiAyNyAxMTkgMTkgMTE0QzExIDEwOSAxOCA5OCAyOCA5M0wzOSA4N1E0NiA2MCA1NSA0NUMzNiA0MyAyMCA1NyAyNyA2NVpNMzggOTFDMTUgMTA0IDE3IDExNCAyMyAxMTJRMzIgMTA5IDM4IDkxIi8+CjwvZz4KPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjhFRkUxIiBzdHJva2Utd2lkdGg9IjMuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMTA4IDc2Qzk1IDYyIDgxIDExMCA2MSAxMDZDNDcgMTAzIDU0IDg3IDc2IDc2QzEwMiA2MyA5NCA0NiA4MSA1NUM2MCA2OSA4NCAxMDggMTAxIDk5Ii8+CjxwYXRoIGZpbGw9IiNGOEVGRTEiIGQ9Ik03OCA1NUM1NyA3MyA4MyAxMTEgMTAxIDEwMEM3OCAxMDUgNjggNjQgODQgNTNaTTczIDc2UTM5IDkxIDU2IDEwNkw2NSAxMDdRNDMgMTAyIDczIDc2Ii8+Cjwvc3ZnPgo=") center/contain no-repeat,radial-gradient(ellipse at 34% 24%,#5b2b1c,#391509 87%);
+}
+.hero .photo img{animation:none;transform:none;filter:url(#jj-detail)}
+.reception .message .verse{line-height:1.45}
