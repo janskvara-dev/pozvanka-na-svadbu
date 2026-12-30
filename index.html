@@ -21,14 +21,15 @@ if (location.hash) {
 
 <title>Júlia a Ján · 22. október 2027</title>
 
-<link rel="icon" type="image/svg+xml" href="./jj/ikona.svg">
+<link rel="icon" type="image/svg+xml" href="./images/ikona.svg">
 
+<!-- Pri zmene domény aktualizujte og:url, og:image a twitter:image. -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="sk_SK">
 <meta property="og:url" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/">
 <meta property="og:title" content="Júlia a Ján · 22. októbra 2027">
 <meta property="og:description" content="Berieme sa! Budeme radi, keď pri tom budete s nami.">
-<meta property="og:image" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/julia-jan.jpg">
+<meta property="og:image" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/images/julia-jan.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -37,12 +38,1801 @@ if (location.hash) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Júlia a Ján · 22. októbra 2027">
 <meta name="twitter:description" content="Berieme sa! Budeme radi, keď pri tom budete s nami.">
-<meta name="twitter:image" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/julia-jan.jpg">
+<meta name="twitter:image" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/images/julia-jan.jpg">
 
 <meta name="theme-color" content="#F8EFE1">
 <meta name="robots" content="noindex,nofollow">
 
-<link rel="stylesheet" href="./jj/style.css">
+<!-- ŠTÝLY -->
+<style>
+/* =========================================
+   JÚLIA & JÁN
+   SVADOBNÁ POZVÁNKA 22.10.2027
+   ========================================= */
+
+/* FONTY */
+
+@font-face {
+    font-family: CG;
+    src: url("./fonts/regular.ttf");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: CG;
+    src: url("./fonts/italic.ttf");
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Manrope;
+    src: url("./fonts/regular.woff") format("woff");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Manrope;
+    src: url("./fonts/bold.woff") format("woff");
+    font-weight: 700;
+    font-display: swap;
+}
+
+/* =========================================
+   ZÁKLADNÉ NASTAVENIA
+   ========================================= */
+
+:root {
+    --ink: #4E3428;
+    --paper: #F8EFE1;
+    --sand: #DCC7A8;
+    --fine: 1px solid #97765564;
+    --curve: cubic-bezier(.22,.72,.24,1);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--paper);
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+figure,
+blockquote {
+    margin: 0;
+    font-weight: 400;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.65 Arial, sans-serif;
+    text-align: center;
+}
+
+html:has(dialog[open]) {
+    overflow: hidden;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+button,
+a {
+    cursor: pointer;
+    text-decoration: none;
+    touch-action: manipulation;
+}
+
+button {
+    border: 0;
+    background: none;
+    padding: 0;
+}
+
+:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 5px;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+h1,
+h2,
+h3,
+blockquote,
+.serif {
+    font-family: CG, Georgia, serif;
+    line-height: 1.04;
+    letter-spacing: -.037em;
+}
+
+h2 {
+    font-size: clamp(44px, 5.6vw, 88px);
+}
+
+h3 {
+    font-size: clamp(34px, 3.8vw, 60px);
+    margin: 15px 0;
+}
+
+.tag,
+.pill,
+.line,
+nav {
+    font: normal 11px/1.5 Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .21em;
+}
+
+section {
+    scroll-margin: 74px;
+}
+
+/* =========================================
+   TLAČIDLÁ
+   ========================================= */
+
+.pill,
+.line {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    letter-spacing: .14em;
+    transition: .3s;
+}
+
+.pill {
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 50px;
+    padding: 16px 27px;
+    min-height: 50px;
+}
+
+.pill:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px #371a1529;
+}
+
+.line {
+    border-bottom: 1px solid;
+    padding: 9px 0;
+}
+
+.line:hover {
+    letter-spacing: .19em;
+}
+
+/* =========================================
+   OPRAVA PREBLIKÁVANIA PRI NAČÍTANÍ
+   ========================================= */
+
+body:not(.live) > :not(#cover) {
+    visibility: hidden;
+}
+
+html:has(body:not(.live)) {
+    overflow: hidden;
+    scroll-behavior: auto;
+}
+
+dialog {
+    color: inherit;
+    border: 0;
+    padding: 0;
+    background: var(--paper);
+    max-width: 100%;
+    max-height: 100%;
+}
+
+dialog::backdrop {
+    background: #25190999;
+    backdrop-filter: blur(6px);
+}
+
+#cover::backdrop {
+    background: var(--paper);
+    backdrop-filter: none;
+}
+
+/* =========================================
+   ÚVODNÁ OBÁLKA
+   ========================================= */
+
+#cover {
+    margin: auto;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    outline: none;
+
+    background:
+        linear-gradient(#fff9ee38, #fff9ee35),
+        url("./images/linen.webp") center / cover;
+
+    background-color: var(--paper);
+}
+
+.front {
+    --w: min(87vw, 65vh, 680px);
+    --full: min(94vw, 94vh, 1030px);
+
+    position: absolute;
+    inset: 0;
+    isolation: isolate;
+}
+
+.front header {
+    position: absolute;
+    bottom: calc(45% + var(--w) * .406);
+    width: 100%;
+    transition:
+        opacity .32s,
+        transform .52s;
+}
+
+.front .tag {
+    font-size: clamp(10px, 1.4vh, 13px);
+    letter-spacing: .31em;
+    display: block;
+}
+
+.front h2 {
+    width: min(80vw, 61vh, 640px);
+    margin: 1vh auto .4vh;
+}
+
+.env {
+    position: absolute;
+    width: var(--w);
+    height: calc(var(--w) * .69);
+    left: 50%;
+    top: 55%;
+    transform: translate(-50%, -50%);
+}
+
+.shell {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.lining,
+.flap,
+.face,
+.inside,
+.pocket,
+.sides,
+#open {
+    position: absolute;
+    inset: 0;
+    border-radius: 4px;
+}
+
+.lining {
+    background: linear-gradient(
+        180deg,
+        #ead8bf,
+        #c2a684 85%
+    );
+
+    box-shadow:
+        0 2px 3px #37170038,
+        0 13px 22px -8px #502d1166,
+        0 36px 64px -22px #502d1159;
+}
+
+.sides {
+    z-index: 3;
+
+    background: linear-gradient(
+        120deg,
+        #f7eddb,
+        #e9d7bb 48%,
+        #fff5e4
+    );
+
+    clip-path: polygon(
+        0 0,
+        50% 49%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+.pocket {
+    z-index: 4;
+    filter: drop-shadow(0 -2px 3px #6b4c302b);
+}
+
+.pocket::before,
+.face::before,
+.inside::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 4px;
+}
+
+.pocket::before {
+    background: linear-gradient(
+        23deg,
+        #f2e3cc,
+        #fff8eb 50%,
+        #ddc6a9
+    );
+
+    clip-path: polygon(
+        0 100%,
+        47% 45%,
+        50% 44%,
+        53% 45%,
+        100% 100%
+    );
+}
+
+.flap {
+    z-index: 5;
+    transform-origin: center top;
+    filter: drop-shadow(0 5px 5px #5a392d42);
+}
+
+.face::before,
+.inside::before {
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        53% 58%,
+        51% 59.4%,
+        49% 59.4%,
+        47% 58%
+    );
+
+    background: linear-gradient(
+        155deg,
+        #fffcf4 4%,
+        #f2e4cd 55%,
+        #e0caac
+    );
+}
+
+.inside {
+    visibility: hidden;
+}
+
+.inside::before {
+    background: linear-gradient(
+        to bottom,
+        #dfc9ac,
+        #fff7e8 65%
+    );
+}
+
+/* TEXTÚRA PAPIERA */
+
+.lining::after,
+.sides::after,
+.pocket::after,
+.face::after,
+.inside::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./images/grain.svg");
+    opacity: .13;
+    mix-blend-mode: multiply;
+    clip-path: inherit;
+}
+
+.pocket::after {
+    clip-path: polygon(
+        0 100%,
+        47% 45%,
+        50% 44%,
+        53% 45%,
+        100% 100%
+    );
+}
+
+.face::after,
+.inside::after {
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        53% 58%,
+        51% 59.4%,
+        49% 59.4%,
+        47% 58%
+    );
+}
+
+/* =========================================
+   VOSKOVÁ PEČAŤ J&J
+   ========================================= */
+
+#cover .seal {
+    position: absolute;
+    width: 18.6%;
+    left: 40.7%;
+    top: 42%;
+    z-index: 6;
+
+    aspect-ratio: 1;
+    pointer-events: none;
+
+    filter: drop-shadow(0 4px 3px #36160663);
+
+    transition:
+        transform .35s ease,
+        opacity .28s ease;
+}
+
+#cover .seal img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#cover .seal .seal-mark {
+    position: absolute;
+    left: 9.5%;
+    top: 12.1%;
+    width: 79%;
+    height: 79%;
+}
+
+@media (hover: hover) {
+
+    #cover:not(.opening) .env:hover .seal {
+        transform: scale(1.045);
+    }
+
+}
+
+#cover.opening .seal {
+    opacity: 0;
+    transform: scale(.85);
+}
+
+/* =========================================
+   OTVORENIE POZVÁNKY
+   ========================================= */
+
+#open {
+    overflow: visible;
+    background: transparent;
+    appearance: none;
+    width: 100%;
+    height: 100%;
+    z-index: 7;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+#open span {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: calc(100% + 4vh);
+
+    white-space: nowrap;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    font-size: 11px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+
+    padding: 10px 0;
+}
+
+#open span::before,
+#open span::after {
+    content: "";
+    height: 1px;
+    width: 28px;
+    background: currentColor;
+    opacity: .5;
+}
+
+#open:focus-visible span {
+    border-bottom: 1px solid;
+}
+
+.letter {
+    visibility: hidden;
+    position: absolute;
+    z-index: 2;
+
+    width: 90%;
+    height: auto;
+
+    left: 5%;
+    top: 4%;
+
+    box-shadow: 0 4px 14px #452a1230;
+}
+
+.continue {
+    position: absolute;
+    top: calc(47% + var(--full) * .355 + 3vh);
+    width: 100%;
+    animation: appear .5s var(--curve);
+}
+
+.opening header,
+.opened header {
+    opacity: 0;
+    transform: translateY(-15px);
+}
+
+.opening .face {
+    animation: hideFace .01s .575s steps(1) forwards;
+}
+
+.opening .inside {
+    animation: showFace .01s .575s steps(1) forwards;
+}
+
+@keyframes hideFace {
+    to {
+        visibility: hidden;
+    }
+}
+
+@keyframes showFace {
+    to {
+        visibility: visible;
+    }
+}
+
+/* OTVORENIE HORNEJ ČASTI OBÁLKY */
+
+@keyframes unfold {
+
+    0% {
+        transform: scaleY(1);
+    }
+
+    49.9% {
+        transform: scaleY(.001);
+        z-index: 5;
+    }
+
+    50% {
+        transform: scaleY(-.001);
+        z-index: 1;
+    }
+
+    100% {
+        transform: scaleY(-1);
+        z-index: 1;
+    }
+
+}
+
+/* SPOLOČNÝ POHYB OBÁLKY */
+
+#cover.opening .shell {
+    display: block;
+    bottom: auto;
+    height: 100%;
+
+    animation:
+        jjEnvelope 2.45s var(--curve) forwards;
+}
+
+#cover.opening .lining,
+#cover.opening .sides,
+#cover.opening .pocket {
+    animation: none;
+}
+
+#cover.opening .lining {
+    box-shadow: none;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 1%,
+        50% 50%,
+        0 1%
+    );
+}
+
+#cover.opening .flap {
+    animation:
+        unfold .86s .15s ease-in-out forwards;
+}
+
+@keyframes jjEnvelope {
+
+    0% {
+        top: 0;
+    }
+
+    40% {
+        top: 17%;
+    }
+
+    76% {
+        top: 72%;
+    }
+
+    100% {
+        top: calc(120% + 55vh);
+    }
+
+}
+
+/* VYTIAHNUTIE POZVÁNKY */
+
+.opening .letter {
+    visibility: hidden;
+
+    animation:
+        drawCard 2.45s var(--curve) forwards;
+}
+
+@keyframes drawCard {
+
+    0% {
+        visibility: hidden;
+        transform: translateY(0);
+    }
+
+    20% {
+        visibility: hidden;
+    }
+
+    21% {
+        visibility: visible;
+    }
+
+    40% {
+        transform: translateY(18.9%);
+    }
+
+    76% {
+        transform: translateY(-40%);
+        width: 90%;
+        left: 5%;
+        top: 4%;
+        z-index: 2;
+    }
+
+    77% {
+        z-index: 8;
+    }
+
+    100% {
+        visibility: visible;
+        transform: translate(-50%, -50%);
+        left: 50%;
+        top: calc(50% - 8vh);
+        width: var(--full);
+        z-index: 8;
+    }
+
+}
+
+.opened .shell {
+    display: none;
+}
+
+.opened .letter {
+    visibility: visible;
+
+    transform: translate(-50%, -50%);
+
+    left: 50%;
+    top: calc(50% - 8vh);
+
+    width: var(--full);
+
+    box-shadow: 0 14px 45px #4e34282b;
+}
+
+/* =========================================
+   ANIMÁCIE STRÁNKY
+   ========================================= */
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+}
+
+@keyframes down {
+
+    50% {
+        transform: translateY(5px);
+    }
+
+}
+
+.js .show {
+    opacity: 0;
+    transform: translateY(32px);
+
+    transition:
+        opacity .85s,
+        transform .85s var(--curve);
+}
+
+.js .seen {
+    opacity: 1;
+    transform: none;
+}
+
+/* =========================================
+   HLAVNÁ SEKCIA
+   ========================================= */
+
+.hero {
+    min-height: 100svh;
+
+    display: grid;
+    grid-template-columns: 52% 48%;
+
+    position: relative;
+
+    background: radial-gradient(
+        ellipse at 2% 5%,
+        #dcc7a86b,
+        transparent 55%
+    );
+}
+
+.heroText {
+    align-self: center;
+    padding: 100px 4% 110px;
+}
+
+.hero h1 {
+    margin: 38px auto;
+    max-width: 780px;
+}
+
+.date {
+    font-size: clamp(28px, 3vw, 54px);
+    margin-bottom: 18px;
+}
+
+.photo {
+    position: relative;
+    overflow: hidden;
+}
+
+.photo img {
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    object-position: 55% 58%;
+}
+
+/* DOOSTRENIE FOTOGRAFIE */
+
+.hero .photo img {
+    animation: none;
+    transform: none;
+    filter: url(#jj-detail);
+}
+
+.live .heroText {
+    animation: appear 1s var(--curve);
+}
+
+.next {
+    position: absolute;
+    bottom: 32px;
+    left: 26%;
+
+    transform: translateX(-50%);
+
+    white-space: nowrap;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.next span {
+    font-size: 20px;
+    animation: down 2s infinite;
+}
+
+/* =========================================
+   NAVIGÁCIA
+   ========================================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5vw;
+    padding: 16px 10px;
+
+    background: var(--paper);
+    border-bottom: var(--fine);
+
+    position: sticky;
+    top: 0;
+    z-index: 3;
+
+    letter-spacing: .12em;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+/* =========================================
+   PREPÍNAČ JAZYKOV
+   ========================================= */
+
+.langs {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 3px;
+
+    background: #fff9f0ee;
+
+    border: 1px solid #91694755;
+    border-radius: 30px;
+
+    color: var(--ink);
+
+    box-shadow: 0 2px 10px #4e34280b;
+}
+
+.langs button {
+    font: 500 11px/1 Arial, sans-serif;
+    letter-spacing: .1em;
+
+    width: 40px;
+    height: 32px;
+
+    border-radius: 24px;
+
+    transition:
+        background .25s,
+        color .25s;
+}
+
+.langs button[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+.front > .langs,
+.hero > .langs {
+    position: absolute;
+    z-index: 16;
+
+    top: max(12px, env(safe-area-inset-top));
+    right: clamp(12px, 3vw, 42px);
+}
+
+/* =========================================
+   NÁŠ PRÍBEH
+   ========================================= */
+
+.story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 8vw;
+    align-items: center;
+
+    margin: auto;
+    max-width: 1500px;
+
+    padding: 10vw 9vw;
+}
+
+.stack {
+    position: relative;
+    padding: 0 18% 12% 0;
+}
+
+.stack img:first-child {
+    border-radius: 50% 50% 0 0;
+}
+
+.stack img + img {
+    position: absolute;
+
+    right: 0;
+    bottom: 0;
+
+    width: 44%;
+
+    border: 7px solid var(--paper);
+
+    transform: rotate(6deg);
+
+    box-shadow: 0 7px 19px #48280e22;
+}
+
+blockquote {
+    font-size: clamp(34px, 4vw, 70px);
+    font-style: italic;
+    line-height: 1.13;
+    margin: 28px 0;
+}
+
+.story p {
+    max-width: 390px;
+    margin: auto;
+}
+
+/* =========================================
+   SVADOBNÝ PROGRAM
+   ========================================= */
+
+.plan {
+    padding: 95px 5%;
+    background: var(--ink);
+    color: var(--paper);
+}
+
+.plan h2,
+.reception h2,
+.files h2 {
+    margin: 18px 0 40px;
+}
+
+.plan .tag,
+.count .tag {
+    color: var(--sand);
+}
+
+.schedule {
+    max-width: 1020px;
+    margin: 0 auto 48px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.schedule article {
+    padding: 22px;
+}
+
+.schedule article + article {
+    border-left: 1px solid #dcc7a866;
+}
+
+.schedule p {
+    margin: 18px auto;
+    color: #f8efe1d9;
+}
+
+.plan .pill {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+/* =========================================
+   POZVANIE K SVADOBNÉMU STOLU
+   ========================================= */
+
+.reception {
+    display: grid;
+    grid-template-columns: 44% 56%;
+    align-items: stretch;
+}
+
+.reception > div {
+    padding: 100px 7%;
+    align-self: center;
+}
+
+.reception h2 {
+    margin-bottom: 20px;
+}
+
+.reception .photo {
+    min-height: min(53vw, 820px);
+}
+
+.reception .photo img {
+    object-position: center 55%;
+    animation: none;
+}
+
+/* SLOVENSKÁ A ANGLICKÁ VERZIA */
+
+.reception .message[lang] {
+    display: none;
+}
+
+html:lang(sk) .reception .message[lang="sk"],
+html:lang(en) .reception .message[lang="en"] {
+    display: block;
+}
+
+.reception .message p {
+    max-width: 470px;
+    margin: 0 auto 18px;
+    text-wrap: pretty;
+}
+
+.reception .message h3 {
+    font-size: clamp(34px, 3.4vw, 48px);
+    margin: 0 0 20px;
+}
+
+.reception .message h3::before {
+    content: "";
+    display: block;
+    width: 75px;
+
+    border-top: var(--fine);
+
+    margin: 32px auto;
+}
+
+/* BÁSNIČKA */
+
+.reception .message .verse {
+    font-family: CG, Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(18px, 1.52vw, 25px);
+    line-height: 1.45;
+
+    text-wrap: balance;
+
+    margin-bottom: 0;
+    max-width: 590px;
+}
+
+.reception .verse span {
+    display: block;
+    margin-top: 12px;
+}
+
+/* =========================================
+   POZVÁNKA NA STIAHNUTIE
+   ========================================= */
+
+.files {
+    background: #efe1cd;
+    padding: 85px 5%;
+}
+
+.prints {
+    width: min(100%, 430px, 45rem);
+    margin: auto;
+}
+
+.prints button {
+    width: 100%;
+    display: block;
+
+    box-shadow: 0 12px 32px #4e342825;
+
+    transition: transform .4s;
+}
+
+.prints button:hover {
+    transform: translateY(-4px);
+}
+
+.prints a {
+    margin-top: 32px;
+}
+
+/* =========================================
+   FOOTER – FOTOGRAFIA ZA ODPOČÍTAVANÍM
+   ========================================= */
+
+footer {
+    position: relative;
+    isolation: isolate;
+
+    overflow: hidden;
+
+    padding: 48px 16px 21px;
+
+    background: #241912;
+    color: var(--paper);
+}
+
+/* PÔVODNÁ VÝŠKA FOOTERA ZOSTÁVA */
+
+footer::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    left: -7.456%;
+    width: 108%;
+
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(48, 30, 23, .63),
+            rgba(36, 25, 18, .79)
+        ),
+        url("./images/zaver.png")
+        53.2% 36% / cover no-repeat;
+}
+
+/* ODPOČÍTAVANIE */
+
+.count {
+    display: flex;
+    justify-content: center;
+
+    gap: 4vw;
+
+    margin: 22px 0 28px;
+}
+
+.count b {
+    font-size: clamp(32px, 5vw, 66px);
+    font-weight: 400;
+
+    display: block;
+    min-width: 1.3em;
+}
+
+footer h2 {
+    font-size: clamp(35px, 4vw, 60px);
+    font-style: italic;
+}
+
+footer button {
+    margin-top: 20px;
+}
+
+/* =========================================
+   AUTORSKÝ PODPIS
+   ========================================= */
+
+.credit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: fit-content;
+
+    margin: 27px auto 0;
+    gap: 8px;
+    min-height: 44px;
+
+    text-align: left;
+    border-radius: 4px;
+}
+
+.credit:focus-visible {
+    outline-color: var(--sand);
+}
+
+.credit-copy {
+    display: grid;
+    gap: 1px;
+
+    font-family: Manrope, system-ui, sans-serif;
+    line-height: 1.35;
+}
+
+.credit-copy small {
+    color: var(--sand);
+    font-size: 10px;
+    letter-spacing: .025em;
+    font-weight: 400;
+}
+
+.credit-copy strong {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: -.018em;
+    color: var(--paper);
+}
+
+/* ANIMOVANÉ LOGO JŠ */
+
+.credit .js-signature {
+    position: relative;
+
+    display: inline-grid !important;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    width: 54px !important;
+    height: 54px !important;
+
+    padding: 0 !important;
+    margin: -7px !important;
+
+    background: transparent !important;
+
+    border: 0 !important;
+    text-decoration: none !important;
+
+    isolation: isolate;
+    overflow: visible;
+
+    cursor: pointer;
+
+    transform: scale(.7);
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+.js-signature .js-orbit {
+    position: absolute;
+    inset: 8px;
+
+    border: 1px solid rgba(99,153,224,.47);
+    border-radius: 7px;
+
+    transform: rotate(45deg);
+
+    pointer-events: none;
+
+    animation:
+        jsSignatureOrbit 8s ease-in-out infinite;
+}
+
+.js-signature .js-orbit-inner {
+    position: absolute;
+    inset: 5px;
+
+    border: 1px solid rgba(99,153,224,.27);
+    border-radius: 7px;
+
+    pointer-events: none;
+
+    animation:
+        jsSignatureGlow 6s ease-in-out infinite;
+}
+
+.js-signature .js-monogram {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    width: 36px;
+    height: 36px;
+
+    padding-right: 2px;
+
+    background: linear-gradient(
+        140deg,
+        #1A3963,
+        #0B1C33
+    );
+
+    border: 1px solid rgba(133,190,255,.35);
+    border-radius: 7px;
+
+    color: #F4F8FF !important;
+
+    font-family:
+        "Plus Jakarta Sans",
+        Arial,
+        sans-serif;
+
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -2px;
+
+    box-shadow:
+        0 0 12px rgba(80,150,255,.10);
+
+    transition:
+        box-shadow .35s ease,
+        border-color .35s ease;
+
+    animation:
+        jsSignatureFloat 7s ease-in-out infinite;
+}
+
+.js-signature .js-monogram > span {
+    color: #66B8FC !important;
+}
+
+.js-signature .js-dot {
+    position: absolute;
+    z-index: 3;
+
+    width: 2px;
+    height: 2px;
+
+    border-radius: 50%;
+
+    background: #85C8FF;
+
+    box-shadow: 0 0 7px #6DC1FF;
+
+    pointer-events: none;
+
+    animation:
+        jsSignaturePulse 4s ease-in-out infinite;
+}
+
+.js-signature .js-dot-one {
+    top: 4px;
+    right: 6px;
+}
+
+.js-signature .js-dot-two {
+    bottom: 4px;
+    left: 6px;
+    animation-delay: -2s;
+}
+
+.js-signature:hover .js-monogram {
+    border-color: #85BEFF;
+
+    box-shadow:
+        0 0 12px rgba(70,157,255,.25),
+        0 0 25px rgba(70,157,255,.15);
+}
+
+/* ANIMÁCIE PODPISU */
+
+@keyframes jsSignatureOrbit {
+
+    0%, 100% {
+        transform: rotate(45deg);
+        opacity: .55;
+    }
+
+    50% {
+        transform: rotate(135deg);
+        opacity: 1;
+    }
+
+}
+
+@keyframes jsSignatureGlow {
+
+    0%, 100% {
+        transform: scale(1);
+        opacity: .8;
+    }
+
+    50% {
+        transform: scale(.94);
+        opacity: .3;
+    }
+
+}
+
+@keyframes jsSignatureFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-2px);
+    }
+
+}
+
+@keyframes jsSignaturePulse {
+
+    0%, 100% {
+        opacity: .4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+/* =========================================
+   DIALÓGOVÉ OKNÁ
+   ========================================= */
+
+.pop {
+    width: min(475px, 94vw);
+    max-height: 92svh;
+
+    padding: 45px 30px 32px;
+
+    border-radius: 12px;
+}
+
+.pop[open] {
+    animation: appear .38s var(--curve);
+}
+
+.close {
+    position: absolute;
+
+    top: 8px;
+    right: 9px;
+
+    font-size: 26px;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: var(--paper);
+
+    z-index: 2;
+}
+
+.pop .pill {
+    width: 100%;
+}
+
+.pop p {
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+#preview {
+    width: fit-content;
+    max-width: 94vw;
+    padding: 0;
+}
+
+#preview img {
+    width: auto;
+    max-width: 100%;
+    max-height: 80svh;
+
+    margin: auto;
+
+    object-fit: contain;
+
+    -webkit-touch-callout: default;
+    user-select: auto;
+}
+
+/* ULOŽENIE POZVÁNKY */
+
+.save-note {
+    margin: 12px auto 16px;
+    max-width: 380px;
+
+    padding: 0 12px;
+
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.save-note:empty {
+    display: none;
+}
+
+.save-note button {
+    display: block;
+    margin: 10px auto;
+
+    text-decoration: underline;
+    text-underline-offset: 4px;
+
+    padding: 5px;
+}
+
+/* KALENDÁR */
+
+#calendarOptions {
+    display: grid;
+    gap: 12px;
+    margin: 20px auto;
+}
+
+#calendarOptions a:last-child {
+    border: 1px solid var(--ink);
+    color: var(--ink);
+    background: transparent;
+}
+
+/* =========================================
+   RESPONZÍVNA OBÁLKA
+   ========================================= */
+
+@media (max-aspect-ratio: 3/4) {
+
+    #cover {
+        background-position: 30% center;
+    }
+
+    .front {
+        background: linear-gradient(
+            90deg,
+            transparent,
+            #f8efe177 18% 82%,
+            transparent
+        );
+
+        --w: min(90vw, 61vh);
+    }
+
+    .front header {
+        bottom: calc(45% + var(--w) * .41);
+    }
+
+    .front h2 {
+        width: min(89vw, 57vh);
+        margin: 2.5vh auto 1vh;
+    }
+
+}
+
+@media (max-height: 620px) {
+
+    .front > .langs {
+        top: 5px;
+        right: 6px;
+    }
+
+    .front > .langs button {
+        width: 34px;
+        height: 26px;
+    }
+
+    #cover .front {
+        --full: min(94vw, 86vh);
+    }
+
+}
+
+@media (max-height: 520px) {
+
+    .front {
+        --w: min(80vw, 57vh);
+    }
+
+    .front h2 {
+        width: 47vh;
+        margin: 0 auto;
+    }
+
+    .front .tag,
+    #open span {
+        font-size: 9px;
+    }
+
+    #open span {
+        top: 101%;
+    }
+
+    .continue .pill {
+        min-height: 32px;
+        padding: 8px 18px;
+    }
+
+}
+
+/* =========================================
+   MOBILNÉ ZARIADENIA
+   ========================================= */
+
+@media (max-width: 767px) {
+
+    .credit .js-signature {
+        width: 48px !important;
+        height: 48px !important;
+    }
+
+    .js-signature .js-monogram {
+        width: 32px;
+        height: 32px;
+        font-size: 19px;
+    }
+
+    .js-signature .js-orbit {
+        inset: 7px;
+    }
+
+    .js-signature .js-orbit-inner {
+        inset: 4px;
+    }
+
+}
+
+@media (max-width: 740px) {
+
+    .tag,
+    .line,
+    .pill {
+        font-size: 10px;
+    }
+
+    .hero,
+    .story,
+    .reception,
+    .schedule {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        grid-template-rows: 48svh auto;
+    }
+
+    .hero .photo {
+        grid-row: 1;
+    }
+
+    .heroText {
+        padding: 32px 12px 85px;
+    }
+
+    .hero h1 {
+        font-size: 16vw;
+        margin: 22px 0;
+    }
+
+    .next {
+        left: 50%;
+        bottom: 18px;
+    }
+
+    nav {
+        gap: 4vw;
+        font-size: 10px;
+        letter-spacing: .06em;
+    }
+
+    .story {
+        padding: 65px 8%;
+        gap: 45px;
+    }
+
+    .stack {
+        max-width: 390px;
+        margin: auto;
+    }
+
+    .plan,
+    .files,
+    .reception > div {
+        padding: 62px 6%;
+    }
+
+    .schedule article + article {
+        border: 0;
+        border-top: 1px solid #dcc7a866;
+    }
+
+    .schedule article {
+        padding: 30px 0;
+    }
+
+    .schedule {
+        margin-bottom: 20px;
+    }
+
+    .plan h2 {
+        margin-bottom: 8px;
+    }
+
+    .reception .photo {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 3 / 4;
+        width: 100%;
+    }
+
+    .pop {
+        padding: 40px 18px 22px;
+    }
+
+    .count {
+        gap: 6vw;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    nav {
+        gap: 2vw;
+        flex-wrap: wrap;
+        padding: 10px 4px;
+    }
+
+    nav .langs button {
+        width: 30px;
+    }
+
+    nav a {
+        font-size: 9px;
+    }
+
+}
+
+@media (max-width: 355px) {
+
+    nav {
+        letter-spacing: 0;
+        gap: 4px;
+    }
+
+}
+
+/* =========================================
+   PRÍSTUPNOSŤ – OBMEDZENIE POHYBU
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .js .show {
+        opacity: 1;
+        transform: none;
+    }
+
+    .js-signature,
+    .js-signature * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+</style>
 
 </head>
 
@@ -84,156 +1874,55 @@ if (location.hash) {
 ========================================= -->
 
 <dialog id="cover" aria-label="Svadobné oznámenie">
-
     <div class="front">
-
         <div class="langs" role="group" aria-label="Jazyk">
-
             <button type="button"
                     lang="sk"
                     data-lang="sk"
                     aria-label="Slovenčina">SK</button>
-
             <button type="button"
                     lang="en"
                     data-lang="en"
                     aria-label="English">EN</button>
-
         </div>
-
         <header>
-
             <span class="tag">Svadobné oznámenie</span>
-
             <h2>
-                <img src="./jj/mena.svg"
+                <img src="./images/mena.svg"
                      alt="Júlia &amp; Ján">
             </h2>
-
             <span class="tag">22 · 10 · 2027</span>
-
         </header>
-
         <div class="env">
-
             <div class="shell">
-
                 <div class="lining"></div>
-
                 <div class="flap">
                     <div class="face"></div>
                     <div class="inside"></div>
                 </div>
-
                 <div class="sides"></div>
-
                 <div class="pocket"></div>
 
-                <!-- VOSKOVÁ PEČAŤ J&J -->
-
-                <!-- VOSKOVÁ PEČAŤ J&J -->
-
-<div class="seal" aria-hidden="true">
-
-    <img src="./jj/wax.png" alt="">
-
-    <svg xmlns="http://www.w3.org/2000/svg"
-         viewBox="0 0 300 300"
-         style="
-            position:absolute;
-            left:9.5%;
-            top:12.1%;
-            width:79%;
-            height:79%;
-         ">
-
-        <defs>
-            <radialGradient id="jj-wax"
-                            cx="36%"
-                            cy="28%"
-                            r="75%">
-
-                <stop stop-color="#592919"/>
-                <stop offset="1" stop-color="#381308"/>
-
-            </radialGradient>
-        </defs>
-
-        <circle cx="150"
-                cy="150"
-                r="149"
-                fill="url(#jj-wax)"/>
-
-        <g stroke="#F8EFE1"
-           fill="none"
-           stroke-width="5"
-           stroke-linecap="round"
-           stroke-linejoin="round">
-
-            <!-- PRVÉ J -->
-
-            <g transform="translate(33 24) scale(0.86)">
-
-                <path d="M75 82C38 102 73 43 118 24C164 5 168 39 134 88C103 131 63 170 26 172C-10 174 31 130 90 107C122 94 151 87 169 78"/>
-
-                <path d="M118 24C164 5 168 39 134 88C103 131 63 170 26 172"
-                      stroke-linecap="butt"
-                      stroke-width="8"
-                      stroke-dasharray="0 38 116 400"/>
-
-            </g>
-
-            <!-- DRUHÉ J -->
-
-            <g transform="translate(106 111) scale(0.86)">
-
-                <path d="M75 82C38 102 73 43 118 24C164 5 168 39 134 88C103 131 63 170 26 172C-10 174 31 130 90 107C122 94 151 87 169 78"/>
-
-                <path d="M118 24C164 5 168 39 134 88C103 131 63 170 26 172"
-                      stroke-linecap="butt"
-                      stroke-width="8"
-                      stroke-dasharray="0 38 116 400"/>
-
-            </g>
-
-            <!-- KALIGRAFICKÉ & -->
-
-            <g transform="translate(119 122) scale(.89)"
-               stroke="#EDD4AE"
-               stroke-width="5.2">
-
-                <path d="M55 25C42 16 32 56 12 53C-3 50 4 35 26 24C51 11 43 -5 30 3C10 17 33 55 49 47"/>
-
-            </g>
-
-        </g>
-
-    </svg>
-
-</div>
-
+                <!-- Vosková pečať J&J -->
+                <div class="seal" aria-hidden="true">
+                    <img src="./images/wax.png" alt="">
+                    <img class="seal-mark" src="./images/monogram.svg" alt="">
+                </div>
             </div>
 
             <!-- POZVÁNKA NA ŠÍRKU -->
-
             <img class="letter"
-                 src="./Pozvanka/Final/Julia-Jan-A6-sirka.png"
+                 src="./images/sk-sirka.png"
                  alt="Svadobné oznámenie Júlie Platkovej a Jána Škvaru, 22. októbra 2027 o 14:00 v Plavnici">
-
             <button type="button" id="open">
                 <span>Otvoriť pozvánku</span>
             </button>
-
         </div>
-
         <div class="continue" hidden>
-
             <button class="pill" id="go">
                 Pokračovať <span aria-hidden="true">→</span>
             </button>
-
         </div>
-
     </div>
 
 </dialog>
@@ -245,46 +1934,30 @@ if (location.hash) {
 ========================================= -->
 
 <section class="hero" id="uvod">
-
     <div class="langs" role="group" aria-label="Jazyk">
-
         <button type="button"
                 lang="sk"
                 data-lang="sk"
                 aria-label="Slovenčina">SK</button>
-
         <button type="button"
                 lang="en"
                 data-lang="en"
                 aria-label="English">EN</button>
-
     </div>
-
     <div class="heroText">
-
         <div class="tag">Berieme sa</div>
-
         <h1 tabindex="-1" style="outline:none">
-
-            <img src="./jj/mena.svg"
+            <img src="./images/mena.svg"
                  alt="Júlia &amp; Ján">
-
         </h1>
-
         <p class="serif date">22. októbra 2027</p>
-
         <p class="tag">Piatok · 14:00 · Plavnica</p>
-
     </div>
-
     <figure class="photo">
-
         <img fetchpriority="high"
-             src="./jj/par.jpg"
+             src="./images/par.jpg"
              alt="Júlia a Ján pri západe slnka">
-
     </figure>
-
     <a href="#pribeh" class="tag next">
         Náš príbeh <span>↓</span>
     </a>
@@ -296,23 +1969,17 @@ if (location.hash) {
 ========================================= -->
 
 <nav aria-label="Pozvánka">
-
     <a href="#program">Program</a>
-
     <a href="#subory">Pozvánka</a>
-
     <div class="langs" role="group" aria-label="Jazyk">
-
         <button type="button"
                 lang="sk"
                 data-lang="sk"
                 aria-label="Slovenčina">SK</button>
-
         <button type="button"
                 lang="en"
                 data-lang="en"
                 aria-label="English">EN</button>
-
     </div>
 
 </nav>
@@ -322,27 +1989,19 @@ if (location.hash) {
 ========================================= -->
 
 <section id="pribeh" class="story">
-
     <div class="stack show">
-
-        <img src="./jj/more.jpg"
+        <img src="./images/more.jpg"
              alt="Júlia a Ján pri mori">
-
-        <img src="./jj/prsten.jpg"
+        <img src="./images/prsten.jpg"
              alt="Zásnubný prsteň">
-
     </div>
-
     <div class="show">
-
         <div class="tag">
             Júlia Platková &amp; Ján Škvara
         </div>
 
         <blockquote>„Náhoda to nebola, Boh nás priviedol k sebe a začal písať náš príbeh.“</blockquote>
-
         <p>Teraz si povieme áno. Budeme radi, keď pri tom budete s nami.</p>
-
     </div>
 
 </section>
@@ -352,51 +2011,33 @@ if (location.hash) {
 ========================================= -->
 
 <section class="plan" id="program">
-
     <div class="show">
-
         <div class="tag">Piatok · 22. októbra 2027</div>
-
         <h2>Náš svadobný deň</h2>
-
         <div class="schedule">
-
             <article>
-
                 <div class="tag">14:00 · Plavnica</div>
-
                 <h3>Obrad</h3>
-
                 <p>Rímskokatolícky kostol<br>Sedembolestnej Panny Márie</p>
-
                 <a class="line"
                    href="https://maps.app.goo.gl/8ZGg7NubkTofsJgt9"
                    target="_blank"
                    rel="noopener noreferrer">
                     Mapa obradu ↗
                 </a>
-
             </article>
-
             <article>
-
                 <div class="tag">16:30 · Rytro, Poľsko</div>
-
                 <h3>Hostina</h3>
-
                 <p>Willa Poprad</p>
-
                 <a class="line"
                    href="https://maps.app.goo.gl/joBCbVMmpRNu33jD9"
                    target="_blank"
                    rel="noopener noreferrer">
                     Mapa hostiny ↗
                 </a>
-
             </article>
-
         </div>
-
         <button type="button"
                 class="pill"
                 id="calendarBtn"
@@ -404,7 +2045,6 @@ if (location.hash) {
                 aria-controls="calendarDialog">
             ＋ Pridať do kalendára
         </button>
-
     </div>
 
 </section>
@@ -414,80 +2054,55 @@ if (location.hash) {
 ========================================= -->
 
 <section class="reception" id="ucast">
-
     <figure class="photo">
-
-        <img src="./jj/willa.webp"
+        <img src="./images/willa.webp"
              loading="lazy"
              alt="Vstupná hala Willa Poprad v Rytre so schodiskom a žltými kreslami">
-
     </figure>
-
     <div class="show">
 
         <!-- SLOVENSKÁ VERZIA -->
-
         <div class="message" lang="sk">
-
             <h2>Pozvanie k svadobnému stolu</h2>
-
             <p>Oslávte s nami náš veľký deň!</p>
-
             <p>
                 Účasť nám, prosím, potvrďte osobne alebo
                 telefonicky do <strong>22. septembra 2027</strong>.
             </p>
-
             <h3>Naše malé želanie</h3>
-
             <p class="verse">
-
                 <span>
                     Kvietky nech si v záhradke kvitnú pre radosť,<br>
                     žreby tiež nám netreba, šťastia máme dosť.
                 </span>
-
                 <span>
                     Ak nám chcete darček dať,<br>
                     pomôžte nám domček dostavať.
                 </span>
-
             </p>
-
         </div>
 
         <!-- ANGLICKÁ VERZIA -->
-
         <div class="message" lang="en">
-
             <h2>Wedding reception</h2>
-
             <p>Come celebrate our big day with us!</p>
-
             <p>
                 Please RSVP by
                 <strong>22 September 2027</strong>,
                 in person or by phone.
             </p>
-
             <h3>A little wish</h3>
-
             <p class="verse">
-
                 <span>
                     Let flowers bloom beneath the sun,<br>
                     no lottery tickets — we’ve already won!
                 </span>
-
                 <span>
                     A gift, however big or small,<br>
                     would help us build our home, wall by wall.
                 </span>
-
             </p>
-
         </div>
-
     </div>
 
 </section>
@@ -497,31 +2112,22 @@ if (location.hash) {
 ========================================= -->
 
 <section id="subory" class="files">
-
     <div class="show">
-
         <h2>Naša pozvánka</h2>
-
         <figure class="prints">
-
             <button data-img="oznam"
                     type="button"
                     aria-label="Zväčšiť pozvánku">
-
-                <img src="./Pozvanka/Final/Julia-Jan-A6-vyska.png"
+                <img src="./images/sk-vyska.png"
                      id="announcement"
                      alt="Svadobné oznámenie Júlie a Jána na výšku">
-
             </button>
-
             <a class="pill"
                id="download"
                download="Pozvanka_Julia_a_Jan_A6.png">
                 Stiahnuť pozvánku
             </a>
-
         </figure>
-
     </div>
 
 </section>
@@ -531,76 +2137,55 @@ if (location.hash) {
 ========================================= -->
 
 <footer>
-
     <div class="tag" id="until">
         Kým si povieme áno
     </div>
-
     <div class="count">
-
         <div>
             <b class="serif">00</b>
             <span class="tag">Dní</span>
         </div>
-
         <div>
             <b class="serif">00</b>
             <span class="tag">Hodín</span>
         </div>
-
         <div>
             <b class="serif">00</b>
             <span class="tag">Minút</span>
         </div>
-
         <div>
             <b class="serif">00</b>
             <span class="tag">Sekúnd</span>
         </div>
-
     </div>
-
     <h2>Tešíme sa na vás.</h2>
-
     <button class="line" id="again">
         Otvoriť obálku znova ↑
     </button>
 
     <!-- AUTORSKÝ PODPIS -->
-
     <a class="credit show"
        href="https://janskvara-dev.github.io/"
        target="_blank"
        rel="noopener noreferrer"
        aria-label="Pozvánku vytvoril Ing. Ján Škvara – otvoriť digitálnu vizitku v novej karte">
-
         <span class="js-signature" aria-hidden="true">
-
             <span class="js-orbit"
                   aria-hidden="true"></span>
-
             <span class="js-orbit-inner"
                   aria-hidden="true"></span>
-
             <span class="js-monogram"
                   aria-hidden="true">J<span>Š</span></span>
-
             <span class="js-dot js-dot-one"
                   aria-hidden="true"></span>
-
             <span class="js-dot js-dot-two"
                   aria-hidden="true"></span>
-
         </span>
-
         <span class="credit-copy">
 
             <small>Pozvánku vytvoril</small>
-
             <strong>Ing. Ján Škvara</strong>
-
         </span>
-
     </a>
 
 </footer>
@@ -614,30 +2199,23 @@ if (location.hash) {
 <dialog class="pop"
         id="calendarDialog"
         aria-labelledby="calendarTitle">
-
     <button class="close"
             type="button"
             aria-label="Zavrieť">×</button>
-
     <div class="tag">Júlia a Ján</div>
-
     <h3 id="calendarTitle">Svadobný obrad</h3>
-
     <p>
         <strong>22. októbra 2027 · 14:00 – 15:00</strong>
         <br>Kostol Sedembolestnej Panny Márie
         <br>Plavnica
     </p>
-
     <div id="calendarOptions">
-
         <a class="pill"
            id="appleEvent"
            target="_blank"
            rel="noopener">
             Apple Kalendár
         </a>
-
         <a class="pill"
            id="googleEvent"
            href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Svadobn%C3%BD+obrad+J%C3%BAlie+a+J%C3%A1na&amp;dates=20271022T120000Z%2F20271022T130000Z&amp;ctz=Europe%2FBratislava&amp;location=Kostol+Sedembolestnej+Panny+M%C3%A1rie%2C+Plavnica&amp;details=Hostina+o+16%3A30+%E2%80%93+Willa+Poprad%2C+Rytro%2C+Po%C4%BEsko"
@@ -645,9 +2223,7 @@ if (location.hash) {
            rel="noopener noreferrer">
             Google Kalendár
         </a>
-
     </div>
-
     <p id="appleTip" hidden>Otvorte pozvánku v Safari. V náhľade udalosti klepnite na Pridať a potvrďte uloženie.</p>
 
 </dialog>
@@ -659,12 +2235,9 @@ if (location.hash) {
 <dialog id="preview"
         class="pop"
         aria-label="Náhľad pozvánky">
-
     <button class="close"
             aria-label="Zavrieť">×</button>
-
     <img alt="Pozvánka">
-
     <a class="line" download="Pozvanka.png">
         Stiahnuť pozvánku
     </a>
@@ -673,7 +2246,343 @@ if (location.hash) {
 
 <!-- JAVASCRIPT -->
 
-<script src="./jj/app.js"></script>
+<script>
+const $ = s => document.querySelector(s),
+  all = s => document.querySelectorAll(s);
+
+// Preklady pre anglickú verziu
+const vocab = {
+  "Júlia a Ján · 22. október 2027": "Júlia & Ján · 22 October 2027",
+  "Svadobné oznámenie": "Wedding invitation",
+  "Júlia a Ján": "Júlia & Ján",
+  "Svadobné oznámenie Júlie Platkovej a Jána Škvaru, 22. októbra 2027 o 14:00 v Plavnici": "Júlia Platková and Ján Škvara, 22 October 2027 at 2:00 pm in Plavnica, Slovakia",
+  "Otvoriť pozvánku": "Open invitation",
+  "Pokračovať": "Continue",
+  "Berieme sa": "We’re getting married",
+  "22. októbra 2027": "22 October 2027",
+  "Piatok · 14:00 · Plavnica": "Friday · 2:00 pm · Plavnica",
+  "Júlia a Ján pri západe slnka": "Júlia and Ján at sunset",
+  "Náš príbeh": "Our story",
+  "Pozvánka": "Invitation",
+  "Program": "Schedule",
+  "Júlia a Ján pri mori": "Júlia and Ján by the sea",
+  "Zásnubný prsteň": "Engagement ring",
+  "„Náhoda to nebola, Boh nás priviedol k sebe a začal písať náš príbeh.“": "“It was no coincidence. God brought us together and began writing our story.”",
+  "Teraz si povieme áno. Budeme radi, keď pri tom budete s nami.": "We’d love to have you by our side as we say “I do.”",
+  "Piatok · 22. októbra 2027": "Friday · 22 October 2027",
+  "Náš svadobný deň": "Our wedding day",
+  "14:00 · Plavnica": "2:00 pm · Plavnica, Slovakia",
+  "Obrad": "Ceremony",
+  "Rímskokatolícky kostol": "Roman Catholic Church of",
+  "Sedembolestnej Panny Márie": "Our Lady of Sorrows",
+  "Mapa obradu ↗": "Ceremony map ↗",
+  "16:30 · Rytro, Poľsko": "4:30 pm · Rytro, Poland",
+  "Hostina": "Reception",
+  "Mapa hostiny ↗": "Reception map ↗",
+  "＋ Pridať do kalendára": "＋ Add to calendar",
+  "Vstupná hala Willa Poprad v Rytre so schodiskom a žltými kreslami": "The lobby at Willa Poprad in Rytro",
+  "Pozvanie k svadobnému stolu": "Wedding reception",
+  "Budete pri tom?": "Will you join us?",
+  "Dajte nám, prosím, vedieť do": "Please let us know by",
+  "22. septembra 2027": "22 September 2027",
+  ", či sa k nám pridáte.": " if you can join us.",
+  "Naša pozvánka": "Our invitation",
+  "Zväčšiť pozvánku": "Enlarge invitation",
+  "Svadobné oznámenie Júlie a Jána na výšku": "Júlia and Ján’s wedding invitation",
+  "Stiahnuť pozvánku": "Download invitation",
+  "Kým si povieme áno": "Until we say “I do”",
+  "Dní": "Days",
+  "Hodín": "Hours",
+  "Minút": "Minutes",
+  "Sekúnd": "Seconds",
+  "Tešíme sa na vás.": "We can’t wait to see you.",
+  "Otvoriť obálku znova ↑": "Open the envelope again ↑",
+  "Pozvánku vytvoril Ing. Ján Škvara – otvoriť digitálnu vizitku v novej karte": "Invitation by Ing. Ján Škvara – open digital business card in a new tab",
+  "Pozvánku vytvoril": "Invitation by",
+  "Zavrieť": "Close",
+  "Svadobný obrad": "Wedding ceremony",
+  "22. októbra 2027 · 14:00 – 15:00": "22 October 2027 · 2:00–3:00 pm",
+  "Kostol Sedembolestnej Panny Márie": "Church of Our Lady of Sorrows",
+  "Plavnica": "Plavnica, Slovakia",
+  "Apple Kalendár": "Apple Calendar",
+  "Google Kalendár": "Google Calendar",
+  "Otvorte pozvánku v Safari. V náhľade udalosti klepnite na Pridať a potvrďte uloženie.": "Open the invitation in Safari. Tap Add in the event preview and confirm.",
+  "Náhľad pozvánky": "Invitation preview",
+  "Ak obrázok nevidíte v galérii, podržte prst na pozvánke a vyberte uloženie obrázka.": "If you can’t find the image in your gallery, press and hold the invitation and select Save Image.",
+  "Stiahnuť PNG do súborov": "Save PNG to Files",
+  "V ponuke vyberte Uložiť obrázok, Fotky alebo Galériu.": "Choose Save Image, Photos or Gallery from the menu.",
+  "Jazyk": "Language"
+};
+let lang = new URLSearchParams(location.search).get('lang');
+if (!['sk', 'en'].includes(lang)) {
+  lang = 'sk';
+  try {
+    if (localStorage.getItem('jj-lang') === 'en') lang = 'en';
+  } catch {}
+}
+const t = k => lang === 'en' ? vocab[k] ?? k : k;
+const setters = [],
+  walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+while (walker.nextNode()) {
+  const node = walker.currentNode;
+  if (node.parentNode.tagName === 'SCRIPT' || node.parentElement.closest('.message')) continue;
+  const text = node.data,
+    key = text.trim();
+  if (Object.hasOwn(vocab, key)) setters.push(() => node.data = text.replace(key, t(key)));
+}
+for (const a of ['alt', 'aria-label']) all('[' + a + ']').forEach(el => {
+  const k = el.getAttribute(a);
+  if (vocab[k]) setters.push(() => el.setAttribute(a, t(k)));
+});
+const pageTitle = document.title;
+
+// Úvodná obálka
+const cover = $('#cover'),
+  openBtn = $('#open'),
+  motion = matchMedia('(prefers-reduced-motion: reduce)');
+const proceed = $('#go'),
+  original = $('.letter');
+function start() {
+  window.scrollTo({
+    top: 0,
+    behavior: 'instant'
+  });
+  cover.classList.remove('opening', 'opened');
+  $('.continue').hidden = true;
+  openBtn.hidden = false;
+  document.body.classList.remove('live');
+  cover.showModal();
+}
+function showCard() {
+  cover.classList.remove('opening');
+  cover.classList.add('opened');
+  $('.continue').hidden = false;
+  proceed.focus({
+    preventScroll: true
+  });
+}
+function enter() {
+  if (openBtn.hidden) return;
+  openBtn.hidden = true;
+  if (motion.matches) {
+    showCard();
+    return;
+  }
+  cover.classList.add('opening');
+  setTimeout(showCard, 2460);
+}
+function finish() {
+  cover.close();
+  document.body.classList.add('live');
+  $('h1').focus({
+    preventScroll: true
+  });
+}
+openBtn.onclick = enter;
+proceed.onclick = finish;
+cover.oncancel = e => {
+  e.preventDefault();
+  if (cover.classList.contains('opened')) finish();else enter();
+};
+$('#again').onclick = start;
+$('#download').href = $('#announcement').src;
+start();
+
+// Zobrazenie sekcií pri posúvaní
+if ('IntersectionObserver' in window) {
+  const obs = new IntersectionObserver(items => items.forEach(x => {
+    if (x.isIntersecting) {
+      x.target.classList.add('seen');
+      obs.unobserve(x.target);
+    }
+  }), {
+    threshold: .05
+  });
+  all('.show').forEach(el => obs.observe(el));
+  document.body.classList.add('js');
+}
+all('.pop').forEach(d => {
+  d.querySelector('.close').onclick = () => d.close();
+  d.onclick = e => {
+    if (e.target === d && e.clientX < d.getBoundingClientRect().left || e.target === d && e.clientX > d.getBoundingClientRect().right) d.close();
+  };
+});
+
+// Google a Apple kalendár
+const calendarDialog = $('#calendarDialog'),
+  appleEvent = $('#appleEvent');
+const calendarText = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Julia a Jan//Svadba//SK\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nBEGIN:VEVENT\r\nUID:jan-julia-22102027@example.local\r\nSEQUENCE:3\r\nDTSTAMP:20261220T165000Z\r\nDTSTART:20271022T120000Z\r\nDTEND:20271022T130000Z\r\nSUMMARY:Svadobný obrad Júlie a Jána\r\nLOCATION:Kostol Sedembolestnej Panny Márie\\, Plavnica\r\nDESCRIPTION:Hostina o 16:30 – Willa Poprad\\, Rytro\\, Poľsko\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n";
+let calendarURL;
+const google = $('#googleEvent'),
+  googleSK = google.href;
+function calendars() {
+  const url = new URL(googleSK);
+  let text = calendarText;
+  if (lang === 'en') {
+    const title = 'Wedding of Júlia and Ján',
+      place = 'Church of Our Lady of Sorrows, Plavnica, Slovakia',
+      info = 'Reception at 4:30 pm – Willa Poprad, Rytro, Poland';
+    const esc = s => s.replaceAll(',', '\\,');
+    text = text.slice(0, text.indexOf('SUMMARY:')) + 'SUMMARY:' + title + '\r\nLOCATION:' + esc(place) + '\r\nDESCRIPTION:' + esc(info) + '\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n';
+    for (const [k, v] of Object.entries({
+      text: title,
+      location: place,
+      details: info
+    })) url.searchParams.set(k, v);
+  }
+  google.href = url.href;
+  if (calendarURL) URL.revokeObjectURL(calendarURL);
+  calendarURL = URL.createObjectURL(new Blob([text], {
+    type: 'text/calendar;charset=utf-8'
+  }));
+  appleEvent.href = calendarURL;
+}
+const isApple = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
+if (!isApple) $('#calendarOptions').prepend($('#googleEvent'));
+$('#appleTip').hidden = !isApple;
+$('#calendarBtn').onclick = () => calendarDialog.showModal();
+
+// Oznámenia, náhľad a stiahnutie PNG
+const preview = $('#preview');
+const portrait = $('#announcement'),
+  signs = all('.hero h1 img,.front h2 img');
+const assets = {
+  sk: {
+    wide: original.src,
+    oznam: portrait.src,
+    sign: signs[0].src
+  },
+  en: {
+    "wide": "./images/en-sirka.png",
+    "oznam": "./images/en-vyska.png",
+    "sign": "./images/mena.svg"
+  }
+};
+const names = {
+  sk: {
+    oznam: 'Pozvanka_Julia_a_Jan_A6.png'
+  },
+  en: {
+    oznam: 'Invitation_EN_portrait.png'
+  }
+};
+function setFile(link, key) {
+  link.href = assets[lang][key];
+  link.download = names[lang][key];
+}
+let selection = 'oznam';
+function previewImage() {
+  const img = preview.querySelector('img'),
+    link = preview.querySelector('a');
+  img.src = assets[lang][selection];
+  img.alt = selection === 'oznam' ? portrait.alt : t('Pozvanie k svadobnému stolu');
+  setFile(link, selection);
+  preview.querySelector('.save-note').textContent = '';
+}
+all('[data-img]').forEach(b => b.onclick = () => {
+  selection = b.dataset.img;
+  previewImage();
+  preview.showModal();
+});
+const touchDevice = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 0;
+async function imageFile(link) {
+  const response = await fetch(link.href);
+  if (!response.ok) throw Error('PNG');
+  const blob = await response.blob();
+  if (!blob.type.startsWith('image/png')) throw Error('PNG');
+  return new File([blob], link.download, {
+    type: 'image/png'
+  });
+}
+function savePng(link) {
+  const a = document.createElement('a');
+  a.href = link.href;
+  a.download = link.download;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+function helpSave(note, link) {
+  note.textContent = t('Ak obrázok nevidíte v galérii, podržte prst na pozvánke a vyberte uloženie obrázka.');
+  const direct = document.createElement('button');
+  direct.type = 'button';
+  direct.textContent = t('Stiahnuť PNG do súborov');
+  direct.onclick = () => savePng(link);
+  note.appendChild(direct);
+}
+for (const link of [$('#download'), preview.querySelector('a')]) {
+  const note = document.createElement('div');
+  note.className = 'save-note';
+  note.setAttribute('role', 'status');
+  link.after(note);
+  link.addEventListener('click', async event => {
+    if (!touchDevice || !navigator.share || !navigator.canShare || link.protocol === 'file:') return;
+    event.preventDefault();
+    try {
+      const data = {
+        files: [await imageFile(link)]
+      };
+      if (navigator.share && navigator.canShare && navigator.canShare(data)) {
+        note.textContent = t('V ponuke vyberte Uložiť obrázok, Fotky alebo Galériu.');
+        await navigator.share(data);
+        note.textContent = '';
+      } else {
+        savePng(link);
+        helpSave(note, link);
+      }
+    } catch (err) {
+      if (err.name !== 'AbortError') {
+        savePng(link);
+        helpSave(note, link);
+      }
+    }
+  });
+}
+
+// Prepínanie jazykov
+const onlinePage = ['http:', 'https:'].includes(location.protocol);
+function applyLanguage() {
+  document.documentElement.lang = lang;
+  document.title = t(pageTitle);
+  setters.forEach(f => f());
+  all('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  signs.forEach(i => i.src = assets[lang].sign);
+  original.src = assets[lang].wide;
+  portrait.src = assets[lang].oznam;
+  setFile($('#download'), 'oznam');
+  all('.save-note').forEach(el => el.textContent = '');
+  if (preview.open) previewImage();
+  calendars();
+}
+applyLanguage();
+all('[data-lang]').forEach(btn => btn.onclick = () => {
+  lang = btn.dataset.lang;
+  applyLanguage();
+  try {
+    localStorage.setItem('jj-lang', lang);
+  } catch {}
+  if (onlinePage) {
+    const u = new URL(location.href);
+    u.searchParams.set('lang', lang);
+    history.replaceState(null, '', u.href);
+  }
+});
+
+// Odpočítavanie do obradu
+function tick() {
+  const left = Math.ceil((Date.parse('2027-10-22T14:00:00+02:00') - Date.now()) / 1000);
+  if (left <= 0) {
+    $('.count').hidden = true;
+    $('#until').textContent = t('22. októbra 2027');
+    $('footer h2').textContent = t('Júlia a Ján');
+    return;
+  }
+  const values = [Math.floor(left / 86400), Math.floor(left / 3600) % 24, Math.floor(left / 60) % 60, left % 60];
+  all('.count b').forEach((el, i) => el.textContent = String(values[i]).padStart(2, '0'));
+  setTimeout(tick, 1000);
+}
+tick();
+</script>
 
 </body>
 </html>
