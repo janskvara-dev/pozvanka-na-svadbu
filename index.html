@@ -1138,8 +1138,7 @@ blockquote {
     gap: 14px 28px;
 }
 
-.thanks h2,
-.files h2 {
+.thanks h2 {
     margin: 18px 0 40px;
 }
 
@@ -1234,30 +1233,125 @@ blockquote {
    ========================================= */
 
 .files {
-    background: #efe1cd;
-    padding: 85px 5%;
+    overflow: hidden;
+    position: relative;
+    isolation: isolate;
+    padding: clamp(80px, 7vw, 124px) 7%;
+    background: radial-gradient(ellipse at 68% 42%, #faf0dc, #ede0cc 65%, #e6d6c1);
+}
+
+.files::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("./images/grain.svg");
+    opacity: .105;
+    pointer-events: none;
+}
+
+.keepsake {
+    max-width: 1140px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 7%;
+    grid-template-areas: "print text" "print links";
+    grid-template-rows: auto auto;
+    align-items: center;
+}
+
+.keepsake-text {
+    grid-area: text;
+    align-self: end;
+}
+
+.keepsake-text svg {
+    display: block;
+    margin: 0 auto 22px;
+    width: 110px;
+    color: #966c46;
+}
+
+.files h2 {
+    margin: 0 auto 20px;
+    font-size: clamp(40px, 5vw, 76px);
+    font-style: italic;
+}
+
+.keepsake-text p {
+    margin: auto;
+    max-width: 33ch;
+    font: 400 clamp(21px, 1.8vw, 28px)/1.38 CG, Georgia, serif;
+    text-wrap: balance;
+}
+
+.keepsake-links {
+    grid-area: links;
+    align-self: start;
+    margin-top: 32px;
+}
+
+.keepsake-links svg {
+    width: 17px;
+    height: 17px;
 }
 
 .prints {
-    width: min(100%, 430px, 45rem);
+    grid-area: print;
+    position: relative;
+    width: min(81%, 430px);
     margin: auto;
 }
 
+.prints::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #fbf3e5;
+    box-shadow: 0 16px 36px #58391f23;
+    transform: rotate(-6deg);
+}
+
+.sprig {
+    position: absolute;
+    width: 47%;
+    height: auto;
+    color: #926b43;
+    pointer-events: none;
+}
+
+.sprig-top { left: -28%; top: -8%; }
+.sprig-bottom { right: -25%; bottom: -8%; transform: rotate(180deg); }
+
 .prints button {
+    position: relative;
     width: 100%;
     display: block;
-
-    box-shadow: 0 12px 32px #4e342825;
-
+    cursor: zoom-in;
+    box-shadow: 0 8px 26px #50342230, 0 1px 5px #50342218;
     transition: transform .4s;
 }
 
-.prints button:hover {
-    transform: translateY(-4px);
+@media (hover: hover) {
+    .prints button:hover { transform: translateY(-5px); }
 }
 
-.prints a {
-    margin-top: 32px;
+@media (max-width: 800px) {
+    .keepsake {
+        grid-template-areas: "text" "print" "links";
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+        gap: 48px;
+    }
+
+    .keepsake-text svg { width: 84px; margin-bottom: 14px; }
+    .files h2 { margin-bottom: 14px; }
+    .prints { width: min(88%, 410px); }
+    .sprig { width: 36%; }
+    .sprig-top { left: -16%; top: -6%; }
+    .sprig-bottom { right: -16%; bottom: -6%; }
+    .keepsake-links { margin: 0; }
 }
 
 /* =========================================
@@ -2252,25 +2346,60 @@ footer button {
      OZNÁMENIE NA STIAHNUTIE
 ========================================= -->
 
-<section id="subory" class="files">
-    <div class="show">
-        <h2>Naše oznámenie</h2>
+<section id="subory" class="files" aria-labelledby="keepsake-title">
+    <div class="keepsake show">
+        <div class="keepsake-text">
+            <svg viewBox="0 0 120 76" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+                <path d="M24 28 60 4 96 28V70H24Z M24 28 60 53 96 28 M24 70 51 47 M96 70 69 47"/>
+                <path d="M60 40C56 36 44 29 51 23Q56 19 60 25Q65 19 70 24C75 30 64 37 60 40Z" fill="currentColor"/>
+                <path d="M6 39H16 M10 28 17 31 M10 50 17 47 M104 39H114 M103 31 110 28 M103 47 110 50"/>
+            </svg>
+            <h2 id="keepsake-title">Na pamiatku</h2>
+            <p>Posielame vám kúsok nášho príbehu a s ním aj jedno veľké objatie.</p>
+        </div>
+
         <figure class="prints">
-            <button data-img="oznam"
-                    type="button"
-                    aria-label="Zväčšiť oznámenie">
-                <img src="./images/sk-vyska.png"
-                     id="announcement"
+            <svg class="sprig sprig-top" viewBox="0 0 180 250" aria-hidden="true">
+                <g id="olive-branch" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linecap="round">
+                    <path d="M145 242C30 189 69 75 28 27 M89 192Q41 160 21 103 M63 132Q77 97 108 70 M55 88Q31 75 15 50"/>
+                    <g id="olive-leaf">
+                        <path d="M0 0Q-16 -23 1 -54Q15 -23 0 0Z" fill="currentColor" fill-opacity=".12"/>
+                        <path d="M0 0Q-2 -18 1 -42" stroke-width=".7"/>
+                    </g>
+                    <use href="#olive-leaf" transform="translate(40 50) rotate(-35) scale(.93)"/>
+                    <use href="#olive-leaf" transform="translate(52 83) rotate(12)"/>
+                    <use href="#olive-leaf" transform="translate(33 74) rotate(-42) scale(.72)"/>
+                    <use href="#olive-leaf" transform="translate(63 126) rotate(-39)"/>
+                    <use href="#olive-leaf" transform="translate(94 84) rotate(32) scale(1.25)"/>
+                    <use href="#olive-leaf" transform="translate(76 107) rotate(6) scale(.8)"/>
+                    <use href="#olive-leaf" transform="translate(69 150) rotate(52) scale(1.25)"/>
+                    <use href="#olive-leaf" transform="translate(37 137) rotate(-26) scale(.87)"/>
+                    <use href="#olive-leaf" transform="translate(63 171) rotate(-65) scale(1.1)"/>
+                    <use href="#olive-leaf" transform="translate(89 193) rotate(23)"/>
+                    <use href="#olive-leaf" transform="translate(111 221) rotate(-73) scale(1.35)"/>
+                </g>
+            </svg>
+            <svg class="sprig sprig-bottom" viewBox="0 0 180 250" aria-hidden="true">
+                <use href="#olive-branch"/>
+            </svg>
+            <button data-img="oznam" type="button" aria-label="Zväčšiť oznámenie">
+                <img src="./images/sk-vyska.png" id="announcement"
                      alt="Svadobné oznámenie Júlie a Jána na výšku">
             </button>
-            <a class="pill"
-               id="download"
+        </figure>
+
+        <div class="keepsake-links">
+            <a class="pill" id="download" href="./images/sk-vyska.png"
                download="Oznamenie_Julia_a_Jan_A6.png">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3V16M6 10l6 6 6-6M3 16v5h18v-5"/>
+                </svg>
                 Stiahnuť oznámenie
             </a>
-        </figure>
+        </div>
     </div>
-
 </section>
 
 <!-- ========================================
@@ -2424,7 +2553,8 @@ const vocab = {
   "Ďakujeme": "Thank you",
   "Každý z vás má v našom príbehu svoje miesto. Ďakujeme za všetky chvíle, ktoré sme spolu prežili. Aj preto sa dnes s vami delíme o našu radosť.": "Each of you has a place in our story. Thank you for all the moments we’ve shared. That’s why we wanted to share this happy news with you.",
   "S láskou, Júlia a Ján": "With love, Júlia and Ján",
-  "Naše oznámenie": "Our announcement",
+  "Na pamiatku": "A little keepsake",
+  "Posielame vám kúsok nášho príbehu a s ním aj jedno veľké objatie.": "We’re sending you a little piece of our story, along with a big hug.",
   "Zväčšiť oznámenie": "Enlarge announcement",
   "Svadobné oznámenie Júlie a Jána na výšku": "Júlia and Ján’s wedding announcement",
   "Stiahnuť oznámenie": "Download announcement",
