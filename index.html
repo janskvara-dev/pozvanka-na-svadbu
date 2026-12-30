@@ -28,7 +28,7 @@ if (location.hash) {
 <meta property="og:locale" content="sk_SK">
 <meta property="og:url" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/">
 <meta property="og:title" content="Júlia a Ján · 22. októbra 2027">
-<meta property="og:description" content="Berieme sa! Budeme radi, keď pri tom budete s nami.">
+<meta property="og:description" content="Berieme sa! S radosťou vám oznamujeme, že 22. októbra 2027 si v Plavnici povieme áno.">
 <meta property="og:image" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/images/julia-jan.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -37,7 +37,7 @@ if (location.hash) {
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Júlia a Ján · 22. októbra 2027">
-<meta name="twitter:description" content="Berieme sa! Budeme radi, keď pri tom budete s nami.">
+<meta name="twitter:description" content="Berieme sa! S radosťou vám oznamujeme, že 22. októbra 2027 si v Plavnici povieme áno.">
 <meta name="twitter:image" content="https://janskvara-dev.github.io/pozvanka-na-svadbu/images/julia-jan.jpg">
 
 <meta name="theme-color" content="#F8EFE1">
@@ -47,7 +47,7 @@ if (location.hash) {
 <style>
 /* =========================================
    JÚLIA & JÁN
-   SVADOBNÁ POZVÁNKA 22.10.2027
+   SVADOBNÉ OZNÁMENIE 22.10.2027
    ========================================= */
 
 /* FONTY */
@@ -523,7 +523,7 @@ dialog::backdrop {
 }
 
 /* =========================================
-   OTVORENIE POZVÁNKY
+   OTVORENIE OZNÁMENIA
    ========================================= */
 
 #open {
@@ -695,7 +695,7 @@ dialog::backdrop {
 
 }
 
-/* VYTIAHNUTIE POZVÁNKY */
+/* VYTIAHNUTIE OZNÁMENIA */
 
 .opening .letter {
     visibility: hidden;
@@ -1009,41 +1009,142 @@ blockquote {
    ========================================= */
 
 .plan {
-    padding: 95px 5%;
-    background: var(--ink);
+    position: relative;
+    isolation: isolate;
+    padding: clamp(68px, 6vw, 106px) 5%;
     color: var(--paper);
+    background: radial-gradient(ellipse at 22% 36%, #694838, var(--ink) 57%, #40291f);
 }
 
-.plan h2,
-.reception h2,
+.plan::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("./images/grain.svg");
+    opacity: .075;
+    pointer-events: none;
+}
+
+.ceremony {
+    max-width: 1220px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 46% 54%;
+    align-items: center;
+}
+
+.month {
+    width: min(80%, 410px);
+    margin: auto;
+}
+
+.month-title {
+    font: italic 400 clamp(38px, 4vw, 58px)/1.1 CG, Georgia, serif;
+    margin-bottom: 26px;
+}
+
+.month-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    row-gap: 5px;
+    align-items: center;
+    font: 400 clamp(21px, 2vw, 28px)/1 CG, Georgia, serif;
+}
+
+.month-grid > span {
+    display: grid;
+    place-items: center;
+    position: relative;
+    min-height: clamp(36px, 3.4vw, 49px);
+}
+
+.month-grid .weekday {
+    color: var(--sand);
+    font: 11px/1.5 Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    border-bottom: 1px solid #dcc7a852;
+    margin-bottom: 7px;
+}
+
+.month-grid .chosen {
+    font-style: italic;
+    color: #fff5dc;
+}
+
+.chosen svg {
+    position: absolute;
+    width: 111%;
+    height: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -46%) rotate(-8deg);
+    color: #f0c78d;
+}
+
+.ceremony-info {
+    position: relative;
+    padding: 8px 0 8px 7%;
+}
+
+.ceremony-info::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(transparent, #dcc7a88c 35% 65%, transparent);
+}
+
+.rings {
+    display: block;
+    margin: 0 auto 15px;
+    width: 102px;
+    color: var(--sand);
+}
+
+.plan h2 {
+    margin: 0 auto 22px;
+    font-size: clamp(40px, 4.65vw, 74px);
+    text-wrap: balance;
+}
+
+.plan h2 em {
+    color: #f0d2a7;
+    white-space: nowrap;
+}
+
+.ceremony-info time {
+    display: block;
+    font: 400 clamp(21px, 1.85vw, 29px)/1.3 CG, Georgia, serif;
+    color: #ffe4c0;
+    text-wrap: balance;
+}
+
+.ceremony-info p {
+    margin: 12px auto 28px;
+    color: #fbefdf;
+    font-size: clamp(15px, 1.2vw, 18px);
+    text-wrap: balance;
+}
+
+.ceremony-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px 28px;
+}
+
+.thanks h2,
 .files h2 {
     margin: 18px 0 40px;
 }
 
-.plan .tag,
 .count .tag {
     color: var(--sand);
-}
-
-.schedule {
-    max-width: 1020px;
-    margin: 0 auto 48px;
-
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-}
-
-.schedule article {
-    padding: 22px;
-}
-
-.schedule article + article {
-    border-left: 1px solid #dcc7a866;
-}
-
-.schedule p {
-    margin: 18px auto;
-    color: #f8efe1d9;
 }
 
 .plan .pill {
@@ -1052,87 +1153,84 @@ blockquote {
 }
 
 /* =========================================
-   POZVANIE K SVADOBNÉMU STOLU
+   POĎAKOVANIE
    ========================================= */
 
-.reception {
-    display: grid;
-    grid-template-columns: 44% 56%;
-    align-items: stretch;
+.thanks {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    text-align: center;
+    background: radial-gradient(ellipse, #fffaf1, var(--paper) 75%);
 }
 
-.reception > div {
-    padding: 100px 7%;
-    align-self: center;
-}
-
-.reception h2 {
-    margin-bottom: 20px;
-}
-
-.reception .photo {
-    min-height: min(53vw, 820px);
-}
-
-.reception .photo img {
-    object-position: center 55%;
-    animation: none;
-}
-
-/* SLOVENSKÁ A ANGLICKÁ VERZIA */
-
-.reception .message[lang] {
-    display: none;
-}
-
-html:lang(sk) .reception .message[lang="sk"],
-html:lang(en) .reception .message[lang="en"] {
-    display: block;
-}
-
-.reception .message p {
-    max-width: 470px;
-    margin: 0 auto 18px;
-    text-wrap: pretty;
-}
-
-.reception .message h3 {
-    font-size: clamp(34px, 3.4vw, 48px);
-    margin: 0 0 20px;
-}
-
-.reception .message h3::before {
+.thanks::before {
     content: "";
-    display: block;
-    width: 75px;
-
-    border-top: var(--fine);
-
-    margin: 32px auto;
+    position: absolute;
+    inset: 0;
+    background: url("./images/grain.svg");
+    opacity: .095;
+    pointer-events: none;
+    z-index: -1;
 }
 
-/* BÁSNIČKA */
+.thanks .watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    font: italic 400 min(36vw, 320px)/1 CG, Georgia, serif;
+    color: var(--ink);
+    opacity: .055;
+    pointer-events: none;
+    user-select: none;
+    z-index: -1;
+}
 
-.reception .message .verse {
-    font-family: CG, Georgia, serif;
-    font-style: italic;
-    font-weight: 400;
-    font-size: clamp(18px, 1.52vw, 25px);
-    line-height: 1.45;
+.thanks .watermark span {
+    font-size: .58em;
+    vertical-align: .13em;
+}
 
+.thanks > div {
+    padding: clamp(58px, 6vw, 96px) 6%;
+}
+
+.thanks h2 {
+    margin: 0 auto 22px;
+    max-width: 20ch;
     text-wrap: balance;
-
-    margin-bottom: 0;
-    max-width: 590px;
+    font-size: clamp(36px, 5vw, 76px);
 }
 
-.reception .verse span {
+.thanks .ornament {
     display: block;
-    margin-top: 12px;
+    width: min(45vw, 200px);
+    height: auto;
+    margin: 0 auto 28px;
+    color: #a17b51;
+}
+
+.thanks .ornament:last-child {
+    margin: 32px auto 0;
+    transform: rotate(180deg);
+}
+
+.thanks p {
+    max-width: 48ch;
+    margin: 0 auto;
+    line-height: 1.8;
+    text-wrap: balance;
+}
+
+.thanks .signature {
+    margin-top: 24px;
+    font: italic 400 clamp(24px, 2.4vw, 36px)/1.3 CG, Georgia, serif;
 }
 
 /* =========================================
-   POZVÁNKA NA STIAHNUTIE
+   OZNÁMENIE NA STIAHNUTIE
    ========================================= */
 
 .files {
@@ -1202,6 +1300,43 @@ footer::before {
         ),
         url("./images/zaver.png")
         53.2% 36% / cover no-repeat;
+}
+
+/* Na počítači ponecháme stred dvojice na 53,2 % fotografie.
+   Zrkadlené okraje vyplnia priestor po stranách bez zmeny výšky. */
+@media (min-width: 1024px) {
+    footer::before {
+        left: 0;
+        width: 100%;
+        background: linear-gradient(
+            180deg,
+            rgba(48, 30, 23, .63),
+            rgba(36, 25, 18, .79)
+        );
+    }
+
+    .footer-photo {
+        position: absolute;
+        z-index: -2;
+        pointer-events: none;
+        inset: 0 auto 0 3.184%;
+        width: 88%;
+        background: url("./images/zaver.png") 53.2% 36% / cover no-repeat;
+    }
+
+    .footer-photo::before,
+    .footer-photo::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 100%;
+        background: inherit;
+        transform: scaleX(-1);
+    }
+
+    .footer-photo::before { right: calc(100% - 1px); }
+    .footer-photo::after  { left: calc(100% - 1px); }
 }
 
 /* ODPOČÍTAVANIE */
@@ -1542,7 +1677,7 @@ footer button {
     user-select: auto;
 }
 
-/* ULOŽENIE POZVÁNKY */
+/* ULOŽENIE OZNÁMENIA */
 
 .save-note {
     margin: 12px auto 16px;
@@ -1695,9 +1830,7 @@ footer button {
     }
 
     .hero,
-    .story,
-    .reception,
-    .schedule {
+    .story {
         grid-template-columns: 1fr;
     }
 
@@ -1740,33 +1873,38 @@ footer button {
     }
 
     .plan,
-    .files,
-    .reception > div {
-        padding: 62px 6%;
+    .files {
+        padding: 56px 6%;
     }
 
-    .schedule article + article {
-        border: 0;
-        border-top: 1px solid #dcc7a866;
+    .ceremony {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
     }
 
-    .schedule article {
-        padding: 30px 0;
+    .month {
+        width: min(100%, 340px);
     }
 
-    .schedule {
-        margin-bottom: 20px;
+    .month-title {
+        margin-bottom: 10px;
+    }
+
+    .ceremony-info {
+        padding: 0;
+    }
+
+    .ceremony-info::before {
+        display: none;
     }
 
     .plan h2 {
-        margin-bottom: 8px;
+        font-size: clamp(34px, 9.6vw, 54px);
+        margin-bottom: 16px;
     }
 
-    .reception .photo {
-        height: auto;
-        min-height: 0;
-        aspect-ratio: 3 / 4;
-        width: 100%;
+    .ceremony-links {
+        flex-direction: column;
     }
 
     .pop {
@@ -1910,12 +2048,12 @@ footer button {
                 </div>
             </div>
 
-            <!-- POZVÁNKA NA ŠÍRKU -->
+            <!-- OZNÁMENIE NA ŠÍRKU -->
             <img class="letter"
                  src="./images/sk-sirka.png"
                  alt="Svadobné oznámenie Júlie Platkovej a Jána Škvaru, 22. októbra 2027 o 14:00 v Plavnici">
             <button type="button" id="open">
-                <span>Otvoriť pozvánku</span>
+                <span>Otvoriť oznámenie</span>
             </button>
         </div>
         <div class="continue" hidden>
@@ -1968,9 +2106,9 @@ footer button {
      NAVIGÁCIA
 ========================================= -->
 
-<nav aria-label="Pozvánka">
-    <a href="#program">Program</a>
-    <a href="#subory">Pozvánka</a>
+<nav aria-label="Oznámenie">
+    <a href="#program">Obrad</a>
+    <a href="#subory">Oznámenie</a>
     <div class="langs" role="group" aria-label="Jazyk">
         <button type="button"
                 lang="sk"
@@ -2001,7 +2139,7 @@ footer button {
         </div>
 
         <blockquote>„Náhoda to nebola, Boh nás priviedol k sebe a začal písať náš príbeh.“</blockquote>
-        <p>Teraz si povieme áno. Budeme radi, keď pri tom budete s nami.</p>
+        <p>A teraz si pred Bohom sľúbime lásku a vernosť na celý život.</p>
     </div>
 
 </section>
@@ -2010,122 +2148,125 @@ footer button {
      SVADOBNÝ PROGRAM
 ========================================= -->
 
-<section class="plan" id="program">
-    <div class="show">
-        <div class="tag">Piatok · 22. októbra 2027</div>
-        <h2>Náš svadobný deň</h2>
-        <div class="schedule">
-            <article>
-                <div class="tag">14:00 · Plavnica</div>
-                <h3>Obrad</h3>
-                <p>Rímskokatolícky kostol<br>Sedembolestnej Panny Márie</p>
-                <a class="line"
-                   href="https://maps.app.goo.gl/8ZGg7NubkTofsJgt9"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Mapa obradu ↗
-                </a>
-            </article>
-            <article>
-                <div class="tag">16:30 · Rytro, Poľsko</div>
-                <h3>Hostina</h3>
-                <p>Willa Poprad</p>
-                <a class="line"
-                   href="https://maps.app.goo.gl/joBCbVMmpRNu33jD9"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Mapa hostiny ↗
-                </a>
-            </article>
+<section class="plan" id="program" aria-labelledby="ceremony-title">
+    <div class="ceremony show">
+        <!-- Ozdobný kalendár. Celý dátum je uvedený aj v prvku time. -->
+        <div class="month" aria-hidden="true">
+            <div class="month-title">Október 2027</div>
+            <div class="month-grid">
+                <span class="weekday">Po</span>
+                <span class="weekday">Ut</span>
+                <span class="weekday">St</span>
+                <span class="weekday">Št</span>
+                <span class="weekday">Pi</span>
+                <span class="weekday">So</span>
+                <span class="weekday">Ne</span>
+                <span style="grid-column: 5">1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>4</span>
+                <span>5</span>
+                <span>6</span>
+                <span>7</span>
+                <span>8</span>
+                <span>9</span>
+                <span>10</span>
+                <span>11</span>
+                <span>12</span>
+                <span>13</span>
+                <span>14</span>
+                <span>15</span>
+                <span>16</span>
+                <span>17</span>
+                <span>18</span>
+                <span>19</span>
+                <span>20</span>
+                <span>21</span>
+                <span class="chosen">22
+                    <svg viewBox="0 0 64 58" fill="none" stroke="currentColor" stroke-width="1.6">
+                        <path d="M34 54 C26 47 3 33 3 18 C3 1 23 -2 32 13 C42 -3 62 3 61 19 C60 32 42 46 29 55"/>
+                    </svg>
+                </span>
+                <span>23</span>
+                <span>24</span>
+                <span>25</span>
+                <span>26</span>
+                <span>27</span>
+                <span>28</span>
+                <span>29</span>
+                <span>30</span>
+                <span>31</span>
+            </div>
         </div>
-        <button type="button"
-                class="pill"
-                id="calendarBtn"
-                aria-haspopup="dialog"
-                aria-controls="calendarDialog">
-            ＋ Pridať do kalendára
-        </button>
-    </div>
 
+        <div class="ceremony-info">
+            <svg class="rings" viewBox="0 0 120 74" fill="none" stroke="currentColor"
+                 stroke-width="1.55" stroke-linecap="round" aria-hidden="true">
+                <circle cx="46" cy="42" r="25"/>
+                <circle cx="74" cy="42" r="25"/>
+                <path d="M25 42a21 21 0 0 0 21 21 M95 42a21 21 0 0 1-21 21"/>
+                <path d="M60 4v10 M49 7l4 7 M71 7l-4 7 M8 42h6 M106 42h6"/>
+            </svg>
+            <h2 id="ceremony-title">Tu si povieme <em>áno</em></h2>
+            <time datetime="2027-10-22T14:00:00+02:00">Piatok 22. októbra 2027 o 14:00</time>
+            <p>Rímskokatolícky kostol<br>Sedembolestnej Panny Márie v Plavnici</p>
+            <div class="ceremony-links">
+                <a class="line" href="https://maps.app.goo.gl/8ZGg7NubkTofsJgt9"
+                   target="_blank" rel="noopener noreferrer">Mapa obradu ↗</a>
+                <button type="button" class="pill" id="calendarBtn"
+                        aria-haspopup="dialog" aria-controls="calendarDialog">
+                    ＋ Pridať do kalendára
+                </button>
+            </div>
+        </div>
+    </div>
 </section>
 
 <!-- ========================================
-     POZVANIE K SVADOBNÉMU STOLU
+     POĎAKOVANIE
 ========================================= -->
 
-<section class="reception" id="ucast">
-    <figure class="photo">
-        <img src="./images/willa.webp"
-             loading="lazy"
-             alt="Vstupná hala Willa Poprad v Rytre so schodiskom a žltými kreslami">
-    </figure>
+<section class="thanks" id="podakovanie">
+    <span class="watermark" aria-hidden="true">J <span>&amp;</span> J</span>
     <div class="show">
+        <svg class="ornament" viewBox="0 0 200 26" aria-hidden="true">
+            <g id="flourish" fill="none" stroke="currentColor" stroke-linecap="round">
+                <path id="scroll-left" d="M2 17 C26 17 44 14 63 8 C89 0 85 23 72 17 C63 12 82 5 94 16"/>
+                <use href="#scroll-left" transform="translate(200 0) scale(-1 1)"/>
+                <path d="M100 6 Q101 11 105 13 Q101 15 100 20 Q99 15 95 13 Q99 11 100 6Z" fill="currentColor"/>
+            </g>
+        </svg>
 
-        <!-- SLOVENSKÁ VERZIA -->
-        <div class="message" lang="sk">
-            <h2>Pozvanie k svadobnému stolu</h2>
-            <p>Oslávte s nami náš veľký deň!</p>
-            <p>
-                Účasť nám, prosím, potvrďte osobne alebo
-                telefonicky do <strong>22. septembra 2027</strong>.
-            </p>
-            <h3>Naše malé želanie</h3>
-            <p class="verse">
-                <span>
-                    Kvietky nech si v záhradke kvitnú pre radosť,<br>
-                    žreby tiež nám netreba, šťastia máme dosť.
-                </span>
-                <span>
-                    Ak nám chcete darček dať,<br>
-                    pomôžte nám domček dostavať.
-                </span>
-            </p>
-        </div>
+        <h2>Ďakujeme</h2>
+        <p>Každý z vás má v našom príbehu svoje miesto. Ďakujeme za všetky chvíle, ktoré sme spolu prežili. Aj preto sa dnes s vami delíme o našu radosť.</p>
+        <p class="signature">S láskou, Júlia a Ján</p>
 
-        <!-- ANGLICKÁ VERZIA -->
-        <div class="message" lang="en">
-            <h2>Wedding reception</h2>
-            <p>Come celebrate our big day with us!</p>
-            <p>
-                Please RSVP by
-                <strong>22 September 2027</strong>,
-                in person or by phone.
-            </p>
-            <h3>A little wish</h3>
-            <p class="verse">
-                <span>
-                    Let flowers bloom beneath the sun,<br>
-                    no lottery tickets — we’ve already won!
-                </span>
-                <span>
-                    A gift, however big or small,<br>
-                    would help us build our home, wall by wall.
-                </span>
-            </p>
-        </div>
+        <svg class="ornament" viewBox="0 0 200 26" aria-hidden="true">
+            <use href="#flourish"/>
+        </svg>
     </div>
 
 </section>
 
 <!-- ========================================
-     POZVÁNKA NA STIAHNUTIE
+     OZNÁMENIE NA STIAHNUTIE
 ========================================= -->
 
 <section id="subory" class="files">
     <div class="show">
-        <h2>Naša pozvánka</h2>
+        <h2>Naše oznámenie</h2>
         <figure class="prints">
             <button data-img="oznam"
                     type="button"
-                    aria-label="Zväčšiť pozvánku">
+                    aria-label="Zväčšiť oznámenie">
                 <img src="./images/sk-vyska.png"
                      id="announcement"
                      alt="Svadobné oznámenie Júlie a Jána na výšku">
             </button>
             <a class="pill"
                id="download"
-               download="Pozvanka_Julia_a_Jan_A6.png">
-                Stiahnuť pozvánku
+               download="Oznamenie_Julia_a_Jan_A6.png">
+                Stiahnuť oznámenie
             </a>
         </figure>
     </div>
@@ -2137,6 +2278,7 @@ footer button {
 ========================================= -->
 
 <footer>
+    <span class="footer-photo" aria-hidden="true"></span>
     <div class="tag" id="until">
         Kým si povieme áno
     </div>
@@ -2158,7 +2300,7 @@ footer button {
             <span class="tag">Sekúnd</span>
         </div>
     </div>
-    <h2>Tešíme sa na vás.</h2>
+    <h2>Júlia a Ján</h2>
     <button class="line" id="again">
         Otvoriť obálku znova ↑
     </button>
@@ -2168,7 +2310,7 @@ footer button {
        href="https://janskvara-dev.github.io/"
        target="_blank"
        rel="noopener noreferrer"
-       aria-label="Pozvánku vytvoril Ing. Ján Škvara – otvoriť digitálnu vizitku v novej karte">
+       aria-label="Oznámenie vytvoril Ing. Ján Škvara – otvoriť digitálnu vizitku v novej karte">
         <span class="js-signature" aria-hidden="true">
             <span class="js-orbit"
                   aria-hidden="true"></span>
@@ -2183,7 +2325,7 @@ footer button {
         </span>
         <span class="credit-copy">
 
-            <small>Pozvánku vytvoril</small>
+            <small>Oznámenie vytvoril</small>
             <strong>Ing. Ján Škvara</strong>
         </span>
     </a>
@@ -2218,28 +2360,28 @@ footer button {
         </a>
         <a class="pill"
            id="googleEvent"
-           href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Svadobn%C3%BD+obrad+J%C3%BAlie+a+J%C3%A1na&amp;dates=20271022T120000Z%2F20271022T130000Z&amp;ctz=Europe%2FBratislava&amp;location=Kostol+Sedembolestnej+Panny+M%C3%A1rie%2C+Plavnica&amp;details=Hostina+o+16%3A30+%E2%80%93+Willa+Poprad%2C+Rytro%2C+Po%C4%BEsko"
+           href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Svadobn%C3%BD+obrad+J%C3%BAlie+a+J%C3%A1na&amp;dates=20271022T120000Z%2F20271022T130000Z&amp;ctz=Europe%2FBratislava&amp;location=Kostol+Sedembolestnej+Panny+M%C3%A1rie%2C+Plavnica"
            target="_blank"
            rel="noopener noreferrer">
             Google Kalendár
         </a>
     </div>
-    <p id="appleTip" hidden>Otvorte pozvánku v Safari. V náhľade udalosti klepnite na Pridať a potvrďte uloženie.</p>
+    <p id="appleTip" hidden>Otvorte oznámenie v Safari. V náhľade udalosti klepnite na Pridať a potvrďte uloženie.</p>
 
 </dialog>
 
 <!-- ========================================
-     ZVÄČŠENÝ NÁHĽAD POZVÁNKY
+     ZVÄČŠENÝ NÁHĽAD OZNÁMENIA
 ========================================= -->
 
 <dialog id="preview"
         class="pop"
-        aria-label="Náhľad pozvánky">
+        aria-label="Náhľad oznámenia">
     <button class="close"
             aria-label="Zavrieť">×</button>
-    <img alt="Pozvánka">
-    <a class="line" download="Pozvanka.png">
-        Stiahnuť pozvánku
+    <img alt="Oznámenie">
+    <a class="line" download="Oznamenie.png">
+        Stiahnuť oznámenie
     </a>
 
 </dialog>
@@ -2253,52 +2395,47 @@ const $ = s => document.querySelector(s),
 // Preklady pre anglickú verziu
 const vocab = {
   "Júlia a Ján · 22. október 2027": "Júlia & Ján · 22 October 2027",
-  "Svadobné oznámenie": "Wedding invitation",
+  "Svadobné oznámenie": "Wedding announcement",
   "Júlia a Ján": "Júlia & Ján",
   "Svadobné oznámenie Júlie Platkovej a Jána Škvaru, 22. októbra 2027 o 14:00 v Plavnici": "Júlia Platková and Ján Škvara, 22 October 2027 at 2:00 pm in Plavnica, Slovakia",
-  "Otvoriť pozvánku": "Open invitation",
+  "Otvoriť oznámenie": "Open announcement",
   "Pokračovať": "Continue",
   "Berieme sa": "We’re getting married",
   "22. októbra 2027": "22 October 2027",
   "Piatok · 14:00 · Plavnica": "Friday · 2:00 pm · Plavnica",
   "Júlia a Ján pri západe slnka": "Júlia and Ján at sunset",
   "Náš príbeh": "Our story",
-  "Pozvánka": "Invitation",
-  "Program": "Schedule",
+  "Oznámenie": "Announcement",
   "Júlia a Ján pri mori": "Júlia and Ján by the sea",
   "Zásnubný prsteň": "Engagement ring",
   "„Náhoda to nebola, Boh nás priviedol k sebe a začal písať náš príbeh.“": "“It was no coincidence. God brought us together and began writing our story.”",
-  "Teraz si povieme áno. Budeme radi, keď pri tom budete s nami.": "We’d love to have you by our side as we say “I do.”",
-  "Piatok · 22. októbra 2027": "Friday · 22 October 2027",
-  "Náš svadobný deň": "Our wedding day",
-  "14:00 · Plavnica": "2:00 pm · Plavnica, Slovakia",
+  "A teraz si pred Bohom sľúbime lásku a vernosť na celý život.": "Now, before God, we will promise to love and cherish each other for life.",
+  "Október 2027": "October 2027",
+  "Po": "Mo", "Ut": "Tu", "St": "We", "Št": "Th",
+  "Pi": "Fr", "So": "Sa", "Ne": "Su",
+  "Tu si povieme": "Where we’ll say",
+  "áno": "“I do”",
+  "Piatok 22. októbra 2027 o 14:00": "Friday, 22 October 2027 at 2:00 pm",
   "Obrad": "Ceremony",
   "Rímskokatolícky kostol": "Roman Catholic Church of",
-  "Sedembolestnej Panny Márie": "Our Lady of Sorrows",
+  "Sedembolestnej Panny Márie v Plavnici": "Our Lady of Sorrows in Plavnica, Slovakia",
   "Mapa obradu ↗": "Ceremony map ↗",
-  "16:30 · Rytro, Poľsko": "4:30 pm · Rytro, Poland",
-  "Hostina": "Reception",
-  "Mapa hostiny ↗": "Reception map ↗",
   "＋ Pridať do kalendára": "＋ Add to calendar",
-  "Vstupná hala Willa Poprad v Rytre so schodiskom a žltými kreslami": "The lobby at Willa Poprad in Rytro",
-  "Pozvanie k svadobnému stolu": "Wedding reception",
-  "Budete pri tom?": "Will you join us?",
-  "Dajte nám, prosím, vedieť do": "Please let us know by",
-  "22. septembra 2027": "22 September 2027",
-  ", či sa k nám pridáte.": " if you can join us.",
-  "Naša pozvánka": "Our invitation",
-  "Zväčšiť pozvánku": "Enlarge invitation",
-  "Svadobné oznámenie Júlie a Jána na výšku": "Júlia and Ján’s wedding invitation",
-  "Stiahnuť pozvánku": "Download invitation",
+  "Ďakujeme": "Thank you",
+  "Každý z vás má v našom príbehu svoje miesto. Ďakujeme za všetky chvíle, ktoré sme spolu prežili. Aj preto sa dnes s vami delíme o našu radosť.": "Each of you has a place in our story. Thank you for all the moments we’ve shared. That’s why we wanted to share this happy news with you.",
+  "S láskou, Júlia a Ján": "With love, Júlia and Ján",
+  "Naše oznámenie": "Our announcement",
+  "Zväčšiť oznámenie": "Enlarge announcement",
+  "Svadobné oznámenie Júlie a Jána na výšku": "Júlia and Ján’s wedding announcement",
+  "Stiahnuť oznámenie": "Download announcement",
   "Kým si povieme áno": "Until we say “I do”",
   "Dní": "Days",
   "Hodín": "Hours",
   "Minút": "Minutes",
   "Sekúnd": "Seconds",
-  "Tešíme sa na vás.": "We can’t wait to see you.",
   "Otvoriť obálku znova ↑": "Open the envelope again ↑",
-  "Pozvánku vytvoril Ing. Ján Škvara – otvoriť digitálnu vizitku v novej karte": "Invitation by Ing. Ján Škvara – open digital business card in a new tab",
-  "Pozvánku vytvoril": "Invitation by",
+  "Oznámenie vytvoril Ing. Ján Škvara – otvoriť digitálnu vizitku v novej karte": "Announcement by Ing. Ján Škvara – open digital business card in a new tab",
+  "Oznámenie vytvoril": "Announcement by",
   "Zavrieť": "Close",
   "Svadobný obrad": "Wedding ceremony",
   "22. októbra 2027 · 14:00 – 15:00": "22 October 2027 · 2:00–3:00 pm",
@@ -2306,9 +2443,9 @@ const vocab = {
   "Plavnica": "Plavnica, Slovakia",
   "Apple Kalendár": "Apple Calendar",
   "Google Kalendár": "Google Calendar",
-  "Otvorte pozvánku v Safari. V náhľade udalosti klepnite na Pridať a potvrďte uloženie.": "Open the invitation in Safari. Tap Add in the event preview and confirm.",
-  "Náhľad pozvánky": "Invitation preview",
-  "Ak obrázok nevidíte v galérii, podržte prst na pozvánke a vyberte uloženie obrázka.": "If you can’t find the image in your gallery, press and hold the invitation and select Save Image.",
+  "Otvorte oznámenie v Safari. V náhľade udalosti klepnite na Pridať a potvrďte uloženie.": "Open the announcement in Safari. Tap Add in the event preview and confirm.",
+  "Náhľad oznámenia": "Announcement preview",
+  "Ak obrázok nevidíte v galérii, podržte prst na oznámení a vyberte uloženie obrázka.": "If you can’t find the image in your gallery, press and hold the announcement and select Save Image.",
   "Stiahnuť PNG do súborov": "Save PNG to Files",
   "V ponuke vyberte Uložiť obrázok, Fotky alebo Galériu.": "Choose Save Image, Photos or Gallery from the menu.",
   "Jazyk": "Language"
@@ -2411,7 +2548,7 @@ all('.pop').forEach(d => {
 // Google a Apple kalendár
 const calendarDialog = $('#calendarDialog'),
   appleEvent = $('#appleEvent');
-const calendarText = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Julia a Jan//Svadba//SK\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nBEGIN:VEVENT\r\nUID:jan-julia-22102027@example.local\r\nSEQUENCE:3\r\nDTSTAMP:20261220T165000Z\r\nDTSTART:20271022T120000Z\r\nDTEND:20271022T130000Z\r\nSUMMARY:Svadobný obrad Júlie a Jána\r\nLOCATION:Kostol Sedembolestnej Panny Márie\\, Plavnica\r\nDESCRIPTION:Hostina o 16:30 – Willa Poprad\\, Rytro\\, Poľsko\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n";
+const calendarText = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Julia a Jan//Svadba//SK\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nBEGIN:VEVENT\r\nUID:jan-julia-22102027@example.local\r\nSEQUENCE:4\r\nDTSTAMP:20261220T165000Z\r\nDTSTART:20271022T120000Z\r\nDTEND:20271022T130000Z\r\nSUMMARY:Svadobný obrad Júlie a Jána\r\nLOCATION:Kostol Sedembolestnej Panny Márie\\, Plavnica\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n";
 let calendarURL;
 const google = $('#googleEvent'),
   googleSK = google.href;
@@ -2420,14 +2557,12 @@ function calendars() {
   let text = calendarText;
   if (lang === 'en') {
     const title = 'Wedding of Júlia and Ján',
-      place = 'Church of Our Lady of Sorrows, Plavnica, Slovakia',
-      info = 'Reception at 4:30 pm – Willa Poprad, Rytro, Poland';
+      place = 'Church of Our Lady of Sorrows, Plavnica, Slovakia';
     const esc = s => s.replaceAll(',', '\\,');
-    text = text.slice(0, text.indexOf('SUMMARY:')) + 'SUMMARY:' + title + '\r\nLOCATION:' + esc(place) + '\r\nDESCRIPTION:' + esc(info) + '\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n';
+    text = text.slice(0, text.indexOf('SUMMARY:')) + 'SUMMARY:' + title + '\r\nLOCATION:' + esc(place) + '\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n';
     for (const [k, v] of Object.entries({
       text: title,
-      location: place,
-      details: info
+      location: place
     })) url.searchParams.set(k, v);
   }
   google.href = url.href;
@@ -2460,10 +2595,10 @@ const assets = {
 };
 const names = {
   sk: {
-    oznam: 'Pozvanka_Julia_a_Jan_A6.png'
+    oznam: 'Oznamenie_Julia_a_Jan_A6.png'
   },
   en: {
-    oznam: 'Invitation_EN_portrait.png'
+    oznam: 'Announcement_EN_portrait.png'
   }
 };
 function setFile(link, key) {
@@ -2475,7 +2610,7 @@ function previewImage() {
   const img = preview.querySelector('img'),
     link = preview.querySelector('a');
   img.src = assets[lang][selection];
-  img.alt = selection === 'oznam' ? portrait.alt : t('Pozvanie k svadobnému stolu');
+  img.alt = portrait.alt;
   setFile(link, selection);
   preview.querySelector('.save-note').textContent = '';
 }
@@ -2503,7 +2638,7 @@ function savePng(link) {
   a.remove();
 }
 function helpSave(note, link) {
-  note.textContent = t('Ak obrázok nevidíte v galérii, podržte prst na pozvánke a vyberte uloženie obrázka.');
+  note.textContent = t('Ak obrázok nevidíte v galérii, podržte prst na oznámení a vyberte uloženie obrázka.');
   const direct = document.createElement('button');
   direct.type = 'button';
   direct.textContent = t('Stiahnuť PNG do súborov');
